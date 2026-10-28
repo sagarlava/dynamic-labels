@@ -2960,6 +2960,41 @@
         "plural": "类型",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "负责人",
+        "plural": "负责人",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "自动化",
+        "plural": "自动化",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "仪表间隔",
+        "plural": "仪表间隔",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "周期性",
+        "plural": "周期性",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "系统",
+        "plural": "系统",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3187,7 +3222,52 @@
       "years": "年",
       "yet": "尚未",
       "youWouldLikeToCreate": "您想创建的",
-      "yourSelectionsWillStay": "在您离开此页之前，您的选择将保留。"
+      "yourSelectionsWillStay": "在您离开此页之前，您的选择将保留。",
+      "addDefaultMeterValuesFor": "为这些添加默认仪表值",
+      "afterOneYear": "1 年后",
+      "afterSixMonths": "6 个月后",
+      "afterThreeYears": "3 年后",
+      "afterTwoYears": "2 年后",
+      "cycleDifferentEachQuarter": "每季度不同维护（每年重复）",
+      "cycleMinor2MonthsMajor4Months": "小修每 2 个月，大修每 4 个月",
+      "cycleMinor2MonthsMajor6Months": "小修每 2 个月，大修每 6 个月",
+      "cycleMinor2YearsMajor4Years": "小修每 2 年，大修每 4 年",
+      "cycleMonThu": "每周一和周四",
+      "dayUpper": "天",
+      "everyDay": "每天",
+      "everyFortnightly": "每两周",
+      "everyMonth": "每月",
+      "everyQuarter": "每季度",
+      "everySixMonths": "每 6 个月",
+      "everyThreeYears": "每 3 年",
+      "everyWeek": "每周",
+      "everyYear": "每年",
+      "first": "第一",
+      "interval": "间隔",
+      "lastSiteVisit": "上次现场访问",
+      "meterIntervalNotSet": "未设置仪表间隔",
+      "monthUpper": "月",
+      "neverEnd": "永不结束",
+      "noDefaultMeterValue": "列表中的项没有默认仪表值，无法添加到此计划。",
+      "onDate": "在日期",
+      "oneDay": "1 天",
+      "oneMonth": "1 个月",
+      "oneOrMoreUpper": "一个或多个",
+      "overwriteAssetInterval": "此计划的间隔与",
+      "overwriteThe": "覆盖",
+      "second": "第二",
+      "sevenDays": "7 天",
+      "specificDateOfTheMonth": "每月特定日期",
+      "specificDayOfTheMonth": "每月特定日",
+      "specificDayOfTheWeek": "每周特定日",
+      "third": "第三",
+      "threeDays": "3 天",
+      "toAddThemToThisPlan": "以将它们添加到此",
+      "toMatchThePlan": "以匹配计划",
+      "twoWeeks": "2 周",
+      "useTheMaintenanceFreq": "使用每个上设置的维护频率",
+      "weekUpper": "周",
+      "yearUpper": "年"
     },
     "validationFE": {
       "enterValueOfOne": "请输入 1 或更大的值。",
@@ -3196,7 +3276,9 @@
       "confirmChangeStatusToDraft": "确定要将状态改为草稿吗？",
       "confirmRemove": "确定要移除",
       "confirmRemoveAutomation": "确定要移除此自动化吗？",
-      "fromThis": "从此"
+      "fromThis": "从此",
+      "generatedSuccessfully": "生成成功",
+      "startDateMustBeTodayOrLater": "激活计划前，请将开始日期改为当前日期或未来日期"
     }
   },
   "contracts": {

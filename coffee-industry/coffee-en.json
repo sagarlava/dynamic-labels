@@ -2737,6 +2737,41 @@
         "plural": "Types",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Assignee",
+        "plural": "Assignees",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automation",
+        "plural": "Automations",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Meter Interval",
+        "plural": "Meter Intervals",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Recurring",
+        "plural": "Recurring",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "System",
+        "plural": "Systems",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -2964,7 +2999,52 @@
       "years": "Year(s)",
       "yet": "yet",
       "youWouldLikeToCreate": "you would like to create",
-      "yourSelectionsWillStay": "Your selections will stay until you leave this page."
+      "yourSelectionsWillStay": "Your selections will stay until you leave this page.",
+      "addDefaultMeterValuesFor": "Add default meter values for these",
+      "afterOneYear": "After 1 Year",
+      "afterSixMonths": "After 6 Months",
+      "afterThreeYears": "After 3 Years",
+      "afterTwoYears": "After 2 Years",
+      "cycleDifferentEachQuarter": "Different maintenance each quarter (repeats yearly)",
+      "cycleMinor2MonthsMajor4Months": "Minor every 2 months, Major every 4 months",
+      "cycleMinor2MonthsMajor6Months": "Minor every 2 months, Major every 6 months",
+      "cycleMinor2YearsMajor4Years": "Minor every 2 Years, Major every 4 years",
+      "cycleMonThu": "Every Monday and Thursday",
+      "dayUpper": "Day",
+      "everyDay": "Every Day",
+      "everyFortnightly": "Every Fortnightly",
+      "everyMonth": "Every Month",
+      "everyQuarter": "Every Quarter",
+      "everySixMonths": "Every 6 Months",
+      "everyThreeYears": "Every 3 Years",
+      "everyWeek": "Every Week",
+      "everyYear": "Every Year",
+      "first": "First",
+      "interval": "interval",
+      "lastSiteVisit": "Last site visit",
+      "meterIntervalNotSet": "Meter interval is not set",
+      "monthUpper": "Month",
+      "neverEnd": "Never End",
+      "noDefaultMeterValue": "in this list do not have a default meter value and cannot be added to this plan.",
+      "onDate": "On Date",
+      "oneDay": "1 day",
+      "oneMonth": "1 month",
+      "oneOrMoreUpper": "One or more",
+      "overwriteAssetInterval": "This plan's interval doesn't match the",
+      "overwriteThe": "Overwrite the",
+      "second": "Second",
+      "sevenDays": "7 days",
+      "specificDateOfTheMonth": "Specific date of the month",
+      "specificDayOfTheMonth": "Specific day of the month",
+      "specificDayOfTheWeek": "Specific day of the Week",
+      "third": "Third",
+      "threeDays": "3 days",
+      "toAddThemToThisPlan": "to add them to this",
+      "toMatchThePlan": "to match the plan",
+      "twoWeeks": "2 weeks",
+      "useTheMaintenanceFreq": "Use the maintenance frequency set on each",
+      "weekUpper": "Week",
+      "yearUpper": "Year"
     },
     "validationFE": {
       "enterValueOfOne": "Enter a value of 1 or greater.",
@@ -2973,7 +3053,9 @@
       "confirmChangeStatusToDraft": "Are you sure you want to change status to draft?",
       "confirmRemove": "Are you sure you want to remove",
       "confirmRemoveAutomation": "Are you sure you want to remove this automation?",
-      "fromThis": "from this"
+      "fromThis": "from this",
+      "generatedSuccessfully": "Generated Successfully",
+      "startDateMustBeTodayOrLater": "Please change the start date to current date or future date before activating the plan"
     }
   },
   "contracts": {

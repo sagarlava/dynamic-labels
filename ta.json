@@ -2952,6 +2952,41 @@
         "plural": "வகைகள்",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "ஒதுக்கப்பட்டவர்",
+        "plural": "ஒதுக்கப்பட்டவர்கள்",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "தானியக்கம்",
+        "plural": "தானியக்கங்கள்",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "மீட்டர் இடைவெளி",
+        "plural": "மீட்டர் இடைவெளிகள்",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "தொடர்ச்சியான",
+        "plural": "தொடர்ச்சியான",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "கணினி",
+        "plural": "கணினிகள்",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3179,7 +3214,52 @@
       "years": "ஆண்டு(கள்)",
       "yet": "இன்னும்",
       "youWouldLikeToCreate": "நீங்கள் உருவாக்க விரும்புவது",
-      "yourSelectionsWillStay": "இந்தப் பக்கத்தை விட்டு வெளியேறும் வரை உங்கள் தேர்வுகள் இருக்கும்."
+      "yourSelectionsWillStay": "இந்தப் பக்கத்தை விட்டு வெளியேறும் வரை உங்கள் தேர்வுகள் இருக்கும்.",
+      "addDefaultMeterValuesFor": "இவற்றுக்கு இயல்புநிலை மீட்டர் மதிப்புகளைச் சேர்க்கவும்",
+      "afterOneYear": "1 ஆண்டுக்குப் பிறகு",
+      "afterSixMonths": "6 மாதங்களுக்குப் பிறகு",
+      "afterThreeYears": "3 ஆண்டுகளுக்குப் பிறகு",
+      "afterTwoYears": "2 ஆண்டுகளுக்குப் பிறகு",
+      "cycleDifferentEachQuarter": "ஒவ்வொரு காலாண்டிலும் வேறுபட்ட பராமரிப்பு (ஆண்டுதோறும் மீண்டும்)",
+      "cycleMinor2MonthsMajor4Months": "சிறியது ஒவ்வொரு 2 மாதமும், பெரியது ஒவ்வொரு 4 மாதமும்",
+      "cycleMinor2MonthsMajor6Months": "சிறியது ஒவ்வொரு 2 மாதமும், பெரியது ஒவ்வொரு 6 மாதமும்",
+      "cycleMinor2YearsMajor4Years": "சிறியது ஒவ்வொரு 2 ஆண்டும், பெரியது ஒவ்வொரு 4 ஆண்டும்",
+      "cycleMonThu": "ஒவ்வொரு திங்களும் வியாழனும்",
+      "dayUpper": "நாள்",
+      "everyDay": "ஒவ்வொரு நாளும்",
+      "everyFortnightly": "ஒவ்வொரு இரண்டு வாரமும்",
+      "everyMonth": "ஒவ்வொரு மாதமும்",
+      "everyQuarter": "ஒவ்வொரு காலாண்டும்",
+      "everySixMonths": "ஒவ்வொரு 6 மாதமும்",
+      "everyThreeYears": "ஒவ்வொரு 3 ஆண்டும்",
+      "everyWeek": "ஒவ்வொரு வாரமும்",
+      "everyYear": "ஒவ்வொரு ஆண்டும்",
+      "first": "முதல்",
+      "interval": "இடைவெளி",
+      "lastSiteVisit": "கடைசி தள வருகை",
+      "meterIntervalNotSet": "மீட்டர் இடைவெளி அமைக்கப்படவில்லை",
+      "monthUpper": "மாதம்",
+      "neverEnd": "முடியாது",
+      "noDefaultMeterValue": "இந்தப் பட்டியலில் இயல்புநிலை மீட்டர் மதிப்பு இல்லை, இந்தத் திட்டத்தில் சேர்க்க முடியாது.",
+      "onDate": "தேதியில்",
+      "oneDay": "1 நாள்",
+      "oneMonth": "1 மாதம்",
+      "oneOrMoreUpper": "ஒன்று அல்லது அதற்கு மேல்",
+      "overwriteAssetInterval": "இந்தத் திட்டத்தின் இடைவெளி பொருந்தவில்லை",
+      "overwriteThe": "மேலெழுது",
+      "second": "இரண்டாவது",
+      "sevenDays": "7 நாட்கள்",
+      "specificDateOfTheMonth": "மாதத்தின் குறிப்பிட்ட தேதி",
+      "specificDayOfTheMonth": "மாதத்தின் குறிப்பிட்ட நாள்",
+      "specificDayOfTheWeek": "வாரத்தின் குறிப்பிட்ட நாள்",
+      "third": "மூன்றாவது",
+      "threeDays": "3 நாட்கள்",
+      "toAddThemToThisPlan": "இதில் சேர்க்க",
+      "toMatchThePlan": "திட்டத்துடன் பொருந்த",
+      "twoWeeks": "2 வாரங்கள்",
+      "useTheMaintenanceFreq": "ஒவ்வொன்றிலும் அமைக்கப்பட்ட பராமரிப்பு அதிர்வெண்ணைப் பயன்படுத்து",
+      "weekUpper": "வாரம்",
+      "yearUpper": "ஆண்டு"
     },
     "validationFE": {
       "enterValueOfOne": "1 அல்லது அதற்கு மேற்பட்ட மதிப்பை உள்ளிடவும்.",
@@ -3188,7 +3268,9 @@
       "confirmChangeStatusToDraft": "நிலையை வரைவாக மாற்ற விரும்புகிறீர்களா?",
       "confirmRemove": "அகற்ற விரும்புகிறீர்களா",
       "confirmRemoveAutomation": "இந்த தானியக்கத்தை அகற்ற விரும்புகிறீர்களா?",
-      "fromThis": "இதிலிருந்து"
+      "fromThis": "இதிலிருந்து",
+      "generatedSuccessfully": "வெற்றிகரமாக உருவாக்கப்பட்டது",
+      "startDateMustBeTodayOrLater": "திட்டத்தைச் செயல்படுத்துவதற்கு முன் தொடக்க தேதியை இன்றைய அல்லது எதிர்காலத் தேதியாக மாற்றவும்"
     }
   },
   "contracts": {

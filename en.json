@@ -2952,6 +2952,41 @@
         "plural": "Recurring Jobs",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "System",
+        "plural": "Systems",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Recurring",
+        "plural": "Recurring",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automation",
+        "plural": "Automations",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Assignee",
+        "plural": "Assignees",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Meter Interval",
+        "plural": "Meter Intervals",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3179,7 +3214,52 @@
       "createNewPlanWithSame": "Create a new plan with the same",
       "orStartWithNo": ", or start with no",
       "andLinkThemLater": "and link them later.",
-      "pm":"PM"
+      "pm":"PM",
+      "useTheMaintenanceFreq":"Use the maintenance frequency set on each",
+      "lastSiteVisit": "Last site visit",
+      "afterSixMonths": "After 6 Months",
+      "afterOneYear": "After 1 Year",
+      "afterTwoYears": "After 2 Years",
+      "afterThreeYears": "After 3 Years",
+      "neverEnd": "Never End",
+      "onDate": "On Date",
+      "everyDay": "Every Day",
+      "everyWeek": "Every Week",
+      "everyFortnightly": "Every Fortnightly",
+      "everyMonth": "Every Month",
+      "everyQuarter": "Every Quarter",
+      "everySixMonths": "Every 6 Months",
+      "everyYear": "Every Year",
+      "everyThreeYears": "Every 3 Years",
+      "cycleMonThu": "Every Monday and Thursday",
+      "cycleMinor2MonthsMajor4Months": "Minor every 2 months, Major every 4 months",
+      "cycleMinor2MonthsMajor6Months": "Minor every 2 months, Major every 6 months",
+      "cycleDifferentEachQuarter": "Different maintenance each quarter (repeats yearly)",
+      "cycleMinor2YearsMajor4Years": "Minor every 2 Years, Major every 4 years",
+      "first": "First",
+      "second": "Second",
+      "third": "Third",
+      "specificDateOfTheMonth": "Specific date of the month",
+      "specificDayOfTheMonth": "Specific day of the month",
+      "specificDayOfTheWeek": "Specific day of the Week",
+      "oneDay": "1 day",
+      "threeDays": "3 days",
+      "sevenDays": "7 days",
+      "twoWeeks": "2 weeks",
+      "oneMonth": "1 month",
+      "dayUpper": "Day",
+      "weekUpper": "Week",
+      "monthUpper": "Month",
+      "yearUpper": "Year",
+      "meterIntervalNotSet": "Meter interval is not set",
+      "oneOrMoreUpper": "One or more",
+      "noDefaultMeterValue": "in this list do not have a default meter value and cannot be added to this plan.",
+      "addDefaultMeterValuesFor": "Add default meter values for these",
+      "toAddThemToThisPlan": "to add them to this",
+      "overwriteAssetInterval": "This plan's interval doesn't match the",
+      "interval": "interval",
+      "overwriteThe": "Overwrite the",
+      "toMatchThePlan": "to match the plan"
     },
     "validationFE": {
       "enterValueOfOne": "Enter a value of 1 or greater.",
@@ -3188,7 +3268,9 @@
       "confirmRemove": "Are you sure you want to remove",
       "fromThis": "from this",
       "cannotBeUndone": "This cannot be undone.",
-      "confirmRemoveAutomation": "Are you sure you want to remove this automation?"
+      "confirmRemoveAutomation": "Are you sure you want to remove this automation?",
+      "startDateMustBeTodayOrLater": "Please change the start date to current date or future date before activating the plan",
+      "generatedSuccessfully": "Generated Successfully"
     }
   },
   "contracts": {

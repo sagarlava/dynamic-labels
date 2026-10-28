@@ -2952,6 +2952,41 @@
         "plural": "Types",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Assigné",
+        "plural": "Assignés",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automatisation",
+        "plural": "Automatisations",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Intervalle du compteur",
+        "plural": "Intervalles du compteur",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Récurrent",
+        "plural": "Récurrent",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "Système",
+        "plural": "Systèmes",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3179,7 +3214,52 @@
       "years": "Année(s)",
       "yet": "encore",
       "youWouldLikeToCreate": "que vous souhaitez créer",
-      "yourSelectionsWillStay": "Vos sélections resteront jusqu’à ce que vous quittiez cette page."
+      "yourSelectionsWillStay": "Vos sélections resteront jusqu’à ce que vous quittiez cette page.",
+      "addDefaultMeterValuesFor": "Ajoutez des valeurs de compteur par défaut pour ces",
+      "afterOneYear": "Après 1 an",
+      "afterSixMonths": "Après 6 mois",
+      "afterThreeYears": "Après 3 ans",
+      "afterTwoYears": "Après 2 ans",
+      "cycleDifferentEachQuarter": "Maintenance différente chaque trimestre (se répète chaque année)",
+      "cycleMinor2MonthsMajor4Months": "Mineure tous les 2 mois, Majeure tous les 4 mois",
+      "cycleMinor2MonthsMajor6Months": "Mineure tous les 2 mois, Majeure tous les 6 mois",
+      "cycleMinor2YearsMajor4Years": "Mineure tous les 2 ans, Majeure tous les 4 ans",
+      "cycleMonThu": "Tous les lundis et jeudis",
+      "dayUpper": "Jour",
+      "everyDay": "Tous les jours",
+      "everyFortnightly": "Toutes les deux semaines",
+      "everyMonth": "Tous les mois",
+      "everyQuarter": "Tous les trimestres",
+      "everySixMonths": "Tous les 6 mois",
+      "everyThreeYears": "Tous les 3 ans",
+      "everyWeek": "Toutes les semaines",
+      "everyYear": "Tous les ans",
+      "first": "Premier",
+      "interval": "intervalle",
+      "lastSiteVisit": "Dernière visite sur site",
+      "meterIntervalNotSet": "L’intervalle du compteur n’est pas défini",
+      "monthUpper": "Mois",
+      "neverEnd": "Sans fin",
+      "noDefaultMeterValue": "dans cette liste n’ont pas de valeur de compteur par défaut et ne peuvent pas être ajoutés à ce plan.",
+      "onDate": "À la date",
+      "oneDay": "1 jour",
+      "oneMonth": "1 mois",
+      "oneOrMoreUpper": "Un ou plusieurs",
+      "overwriteAssetInterval": "L’intervalle de ce plan ne correspond pas au",
+      "overwriteThe": "Écraser le",
+      "second": "Deuxième",
+      "sevenDays": "7 jours",
+      "specificDateOfTheMonth": "Date spécifique du mois",
+      "specificDayOfTheMonth": "Jour spécifique du mois",
+      "specificDayOfTheWeek": "Jour spécifique de la semaine",
+      "third": "Troisième",
+      "threeDays": "3 jours",
+      "toAddThemToThisPlan": "pour les ajouter à ce",
+      "toMatchThePlan": "pour correspondre au plan",
+      "twoWeeks": "2 semaines",
+      "useTheMaintenanceFreq": "Utiliser la fréquence de maintenance définie sur chaque",
+      "weekUpper": "Semaine",
+      "yearUpper": "Année"
     },
     "validationFE": {
       "enterValueOfOne": "Entrez une valeur de 1 ou plus.",
@@ -3188,7 +3268,9 @@
       "confirmChangeStatusToDraft": "Voulez-vous vraiment passer le statut en brouillon ?",
       "confirmRemove": "Voulez-vous vraiment retirer",
       "confirmRemoveAutomation": "Voulez-vous vraiment retirer cette automatisation ?",
-      "fromThis": "de ceci"
+      "fromThis": "de ceci",
+      "generatedSuccessfully": "Généré avec succès",
+      "startDateMustBeTodayOrLater": "Modifiez la date de début pour la date actuelle ou une date future avant d’activer le plan"
     }
   },
   "contracts": {

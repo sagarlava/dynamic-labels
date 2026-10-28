@@ -2952,6 +2952,41 @@
         "plural": "Tipos",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Asignado",
+        "plural": "Asignados",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automatización",
+        "plural": "Automatizaciones",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Intervalo del medidor",
+        "plural": "Intervalos del medidor",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Recurrente",
+        "plural": "Recurrente",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "Sistema",
+        "plural": "Sistemas",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3179,7 +3214,52 @@
       "years": "Año(s)",
       "yet": "aún",
       "youWouldLikeToCreate": "que desea crear",
-      "yourSelectionsWillStay": "Sus selecciones se conservarán hasta que salga de esta página."
+      "yourSelectionsWillStay": "Sus selecciones se conservarán hasta que salga de esta página.",
+      "addDefaultMeterValuesFor": "Agregue valores de medidor predeterminados para estos",
+      "afterOneYear": "Después de 1 año",
+      "afterSixMonths": "Después de 6 meses",
+      "afterThreeYears": "Después de 3 años",
+      "afterTwoYears": "Después de 2 años",
+      "cycleDifferentEachQuarter": "Mantenimiento diferente cada trimestre (se repite anualmente)",
+      "cycleMinor2MonthsMajor4Months": "Menor cada 2 meses, Mayor cada 4 meses",
+      "cycleMinor2MonthsMajor6Months": "Menor cada 2 meses, Mayor cada 6 meses",
+      "cycleMinor2YearsMajor4Years": "Menor cada 2 años, Mayor cada 4 años",
+      "cycleMonThu": "Cada lunes y jueves",
+      "dayUpper": "Día",
+      "everyDay": "Cada día",
+      "everyFortnightly": "Cada quincena",
+      "everyMonth": "Cada mes",
+      "everyQuarter": "Cada trimestre",
+      "everySixMonths": "Cada 6 meses",
+      "everyThreeYears": "Cada 3 años",
+      "everyWeek": "Cada semana",
+      "everyYear": "Cada año",
+      "first": "Primero",
+      "interval": "intervalo",
+      "lastSiteVisit": "Última visita al sitio",
+      "meterIntervalNotSet": "El intervalo del medidor no está definido",
+      "monthUpper": "Mes",
+      "neverEnd": "Sin fecha de fin",
+      "noDefaultMeterValue": "en esta lista no tienen un valor de medidor predeterminado y no se pueden agregar a este plan.",
+      "onDate": "En la fecha",
+      "oneDay": "1 día",
+      "oneMonth": "1 mes",
+      "oneOrMoreUpper": "Uno o más",
+      "overwriteAssetInterval": "El intervalo de este plan no coincide con el",
+      "overwriteThe": "Sobrescribir el",
+      "second": "Segundo",
+      "sevenDays": "7 días",
+      "specificDateOfTheMonth": "Fecha específica del mes",
+      "specificDayOfTheMonth": "Día específico del mes",
+      "specificDayOfTheWeek": "Día específico de la semana",
+      "third": "Tercero",
+      "threeDays": "3 días",
+      "toAddThemToThisPlan": "para agregarlos a este",
+      "toMatchThePlan": "para que coincida con el plan",
+      "twoWeeks": "2 semanas",
+      "useTheMaintenanceFreq": "Usar la frecuencia de mantenimiento definida en cada",
+      "weekUpper": "Semana",
+      "yearUpper": "Año"
     },
     "validationFE": {
       "enterValueOfOne": "Ingrese un valor de 1 o mayor.",
@@ -3188,7 +3268,9 @@
       "confirmChangeStatusToDraft": "¿Seguro que desea cambiar el estado a borrador?",
       "confirmRemove": "¿Seguro que desea eliminar",
       "confirmRemoveAutomation": "¿Seguro que desea eliminar esta automatización?",
-      "fromThis": "de este"
+      "fromThis": "de este",
+      "generatedSuccessfully": "Generado correctamente",
+      "startDateMustBeTodayOrLater": "Cambie la fecha de inicio a la fecha actual o a una fecha futura antes de activar el plan"
     }
   },
   "contracts": {

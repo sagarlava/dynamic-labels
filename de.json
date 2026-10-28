@@ -2952,6 +2952,41 @@
         "plural": "Typen",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Zugewiesen",
+        "plural": "Zugewiesene",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automatisierung",
+        "plural": "Automatisierungen",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Zählerintervall",
+        "plural": "Zählerintervalle",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Wiederkehrend",
+        "plural": "Wiederkehrend",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "System",
+        "plural": "Systeme",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3179,7 +3214,52 @@
       "years": "Jahr(e)",
       "yet": "noch",
       "youWouldLikeToCreate": "die Sie erstellen möchten",
-      "yourSelectionsWillStay": "Ihre Auswahl bleibt erhalten, bis Sie diese Seite verlassen."
+      "yourSelectionsWillStay": "Ihre Auswahl bleibt erhalten, bis Sie diese Seite verlassen.",
+      "addDefaultMeterValuesFor": "Fügen Sie Standard-Zählerwerte für diese hinzu",
+      "afterOneYear": "Nach 1 Jahr",
+      "afterSixMonths": "Nach 6 Monaten",
+      "afterThreeYears": "Nach 3 Jahren",
+      "afterTwoYears": "Nach 2 Jahren",
+      "cycleDifferentEachQuarter": "Unterschiedliche Wartung jedes Quartal (jährlich wiederholt)",
+      "cycleMinor2MonthsMajor4Months": "Kleinere alle 2 Monate, Größere alle 4 Monate",
+      "cycleMinor2MonthsMajor6Months": "Kleinere alle 2 Monate, Größere alle 6 Monate",
+      "cycleMinor2YearsMajor4Years": "Kleinere alle 2 Jahre, Größere alle 4 Jahre",
+      "cycleMonThu": "Jeden Montag und Donnerstag",
+      "dayUpper": "Tag",
+      "everyDay": "Jeden Tag",
+      "everyFortnightly": "Alle zwei Wochen",
+      "everyMonth": "Jeden Monat",
+      "everyQuarter": "Jedes Quartal",
+      "everySixMonths": "Alle 6 Monate",
+      "everyThreeYears": "Alle 3 Jahre",
+      "everyWeek": "Jede Woche",
+      "everyYear": "Jedes Jahr",
+      "first": "Erste",
+      "interval": "Intervall",
+      "lastSiteVisit": "Letzter Standortbesuch",
+      "meterIntervalNotSet": "Zählerintervall ist nicht festgelegt",
+      "monthUpper": "Monat",
+      "neverEnd": "Kein Enddatum",
+      "noDefaultMeterValue": "in dieser Liste haben keinen Standard-Zählerwert und können nicht zu diesem Plan hinzugefügt werden.",
+      "onDate": "Am Datum",
+      "oneDay": "1 Tag",
+      "oneMonth": "1 Monat",
+      "oneOrMoreUpper": "Ein oder mehrere",
+      "overwriteAssetInterval": "Das Intervall dieses Plans stimmt nicht mit dem",
+      "overwriteThe": "Überschreiben Sie den",
+      "second": "Zweite",
+      "sevenDays": "7 Tage",
+      "specificDateOfTheMonth": "Bestimmtes Datum des Monats",
+      "specificDayOfTheMonth": "Bestimmter Tag des Monats",
+      "specificDayOfTheWeek": "Bestimmter Wochentag",
+      "third": "Dritte",
+      "threeDays": "3 Tage",
+      "toAddThemToThisPlan": "um sie zu diesem hinzuzufügen",
+      "toMatchThePlan": "damit es dem Plan entspricht",
+      "twoWeeks": "2 Wochen",
+      "useTheMaintenanceFreq": "Die auf jedem festgelegte Wartungshäufigkeit verwenden",
+      "weekUpper": "Woche",
+      "yearUpper": "Jahr"
     },
     "validationFE": {
       "enterValueOfOne": "Geben Sie einen Wert von 1 oder größer ein.",
@@ -3188,7 +3268,9 @@
       "confirmChangeStatusToDraft": "Möchten Sie den Status wirklich auf Entwurf ändern?",
       "confirmRemove": "Möchten Sie wirklich entfernen",
       "confirmRemoveAutomation": "Möchten Sie diese Automatisierung wirklich entfernen?",
-      "fromThis": "von diesem"
+      "fromThis": "von diesem",
+      "generatedSuccessfully": "Erfolgreich erstellt",
+      "startDateMustBeTodayOrLater": "Ändern Sie das Startdatum auf das aktuelle oder ein zukünftiges Datum, bevor Sie den Plan aktivieren"
     }
   },
   "contracts": {

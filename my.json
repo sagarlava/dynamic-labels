@@ -2952,6 +2952,41 @@
         "plural": "Jenis",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Penerima Tugasan",
+        "plural": "Penerima Tugasan",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automasi",
+        "plural": "Automasi",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Selang Meter",
+        "plural": "Selang Meter",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Berulang",
+        "plural": "Berulang",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "Sistem",
+        "plural": "Sistem",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -3179,7 +3214,52 @@
       "years": "Tahun",
       "yet": "lagi",
       "youWouldLikeToCreate": "yang anda ingin cipta",
-      "yourSelectionsWillStay": "Pilihan anda akan kekal sehingga anda meninggalkan halaman ini."
+      "yourSelectionsWillStay": "Pilihan anda akan kekal sehingga anda meninggalkan halaman ini.",
+      "addDefaultMeterValuesFor": "Tambah nilai meter lalai untuk",
+      "afterOneYear": "Selepas 1 Tahun",
+      "afterSixMonths": "Selepas 6 Bulan",
+      "afterThreeYears": "Selepas 3 Tahun",
+      "afterTwoYears": "Selepas 2 Tahun",
+      "cycleDifferentEachQuarter": "Penyelenggaraan berbeza setiap suku tahun (berulang setiap tahun)",
+      "cycleMinor2MonthsMajor4Months": "Minor setiap 2 bulan, Major setiap 4 bulan",
+      "cycleMinor2MonthsMajor6Months": "Minor setiap 2 bulan, Major setiap 6 bulan",
+      "cycleMinor2YearsMajor4Years": "Minor setiap 2 Tahun, Major setiap 4 tahun",
+      "cycleMonThu": "Setiap Isnin dan Khamis",
+      "dayUpper": "Hari",
+      "everyDay": "Setiap Hari",
+      "everyFortnightly": "Setiap dua minggu",
+      "everyMonth": "Setiap Bulan",
+      "everyQuarter": "Setiap Suku Tahun",
+      "everySixMonths": "Setiap 6 Bulan",
+      "everyThreeYears": "Setiap 3 Tahun",
+      "everyWeek": "Setiap Minggu",
+      "everyYear": "Setiap Tahun",
+      "first": "Pertama",
+      "interval": "selang",
+      "lastSiteVisit": "Lawatan tapak terakhir",
+      "meterIntervalNotSet": "Selang meter belum ditetapkan",
+      "monthUpper": "Bulan",
+      "neverEnd": "Tidak Pernah Tamat",
+      "noDefaultMeterValue": "dalam senarai ini tidak mempunyai nilai meter lalai dan tidak boleh ditambah ke pelan ini.",
+      "onDate": "Pada Tarikh",
+      "oneDay": "1 hari",
+      "oneMonth": "1 bulan",
+      "oneOrMoreUpper": "Satu atau lebih",
+      "overwriteAssetInterval": "Selang pelan ini tidak sepadan dengan",
+      "overwriteThe": "Tulis ganti",
+      "second": "Kedua",
+      "sevenDays": "7 hari",
+      "specificDateOfTheMonth": "Tarikh khusus dalam bulan",
+      "specificDayOfTheMonth": "Hari khusus dalam bulan",
+      "specificDayOfTheWeek": "Hari khusus dalam minggu",
+      "third": "Ketiga",
+      "threeDays": "3 hari",
+      "toAddThemToThisPlan": "untuk menambahkannya ke",
+      "toMatchThePlan": "untuk sepadan dengan pelan",
+      "twoWeeks": "2 minggu",
+      "useTheMaintenanceFreq": "Guna kekerapan penyelenggaraan yang ditetapkan pada setiap",
+      "weekUpper": "Minggu",
+      "yearUpper": "Tahun"
     },
     "validationFE": {
       "enterValueOfOne": "Masukkan nilai 1 atau lebih.",
@@ -3188,7 +3268,9 @@
       "confirmChangeStatusToDraft": "Adakah anda pasti mahu menukar status kepada draf?",
       "confirmRemove": "Adakah anda pasti mahu mengalih keluar",
       "confirmRemoveAutomation": "Adakah anda pasti mahu mengalih keluar automasi ini?",
-      "fromThis": "daripada ini"
+      "fromThis": "daripada ini",
+      "generatedSuccessfully": "Berjaya Dijana",
+      "startDateMustBeTodayOrLater": "Tukar tarikh mula kepada tarikh semasa atau tarikh akan datang sebelum mengaktifkan pelan"
     }
   },
   "contracts": {
