@@ -2803,7 +2803,7 @@
       "giveYourPlanAName": "Give your plan a name.",
       "planWillBeActivatedOn": "Plan will be activated on",
       "whenToStartThePlan": "When to start the plan",
-      "jobsCreatedBetweenDates": "Jobs are created only between the start and end dates. If you leave the end as Never, the plan keeps running until you cancel it.",
+      "jobsCreatedBetweenDates": "Jobs are created only between the start and end dates. If you leave the end as Never End, the plan keeps running until you cancel it.",
       "startPlanFrom": "Start plan from",
       "enterStartDateToProceed": "Enter a start date to proceed.",
       "enterEndDateToProceed": "Enter a end date to proceed.",
@@ -3044,7 +3044,15 @@
       "twoWeeks": "2 weeks",
       "useTheMaintenanceFreq": "Use the maintenance frequency set on each",
       "weekUpper": "Week",
-      "yearUpper": "Year"
+      "yearUpper": "Year",
+      "autoRescheduleOverdueMaintenance": "Auto-reschedule overdue maintenance",
+      "markMaintenanceOverdueIfNotComplete": "Mark maintenance as overdue if not complete",
+      "afterDueDate": "after due date.",
+      "rescheduleMaintenanceTo": "Reschedule maintenance to",
+      "afterConsideredOverdue": "after considered overdue.",
+      "businessHours": "Business hours",
+      "scheduleJobOrdersUsing": "Schedule job orders using",
+      "theseAreMarkedWith": "These are marked with"
     },
     "validationFE": {
       "enterValueOfOne": "Enter a value of 1 or greater.",
@@ -3055,7 +3063,8 @@
       "confirmRemoveAutomation": "Are you sure you want to remove this automation?",
       "fromThis": "from this",
       "generatedSuccessfully": "Generated Successfully",
-      "startDateMustBeTodayOrLater": "Please change the start date to current date or future date before activating the plan"
+      "startDateMustBeTodayOrLater": "Please change the start date to current date or future date before activating the plan",
+      "maxCharactersLengthExceeded": "Maximum characters length of 255 exceeded."
     }
   },
   "contracts": {
@@ -7898,7 +7907,19 @@
       "noContactFoundForThisJobOrder": "No contact found for this Job Order",
       "noContactFoundForTheJobOrdersCustomer": "No contact found for the Job Order's Customer",
       "quickBooksCustomerRequired": "A Valid QuickBooks Customer is required to generate an invoice. Please ensure the customer information is complete and try again.",
-      "quickBooksProductsRequired": "At least one product is required to generate an invoice. Please add products to the job order and try again."
+      "quickBooksProductsRequired": "At least one product is required to generate an invoice. Please add products to the job order and try again.",
+      "jobOrderAssignedAndScheduledSuccessfully": "Job Order assigned and scheduled successfully",
+      "jobOrderCopiedSuccessfully": "Job Order copied successfully",
+      "failedToFetchJobOrderDetails": "Failed to fetch job order details",
+      "failedToFetchJobOrderActivity": "Failed to fetch job order activity",
+      "failedToMoveJobOrderToBacklog": "Failed to move job order to backlog",
+      "couldNotDetermineDropTime": "Could not determine drop time. Please try again.",
+      "couldNotDetermineDropDate": "Could not determine drop date. Please try again.",
+      "maximumTwoCcEmailsAllowed": "Maximum 2 CC email addresses allowed",
+      "jobSheetSentSuccessfully": "Job sheet sent successfully",
+      "errorSendingEmail": "Error sending email",
+      "noPdfReceived": "No PDF received",
+      "failedToGeneratePdf": "Failed to generate PDF"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status Not Found",
@@ -8038,7 +8059,53 @@
       "willBeAssigned": "will be assigned to group members in a round-robin order (shared among team members in turn).",
       "toAllAdded": "to all added",
       "noJobsScheduledFor": "No jobs scheduled for",
-      "scheduledToViewHere": "schedule to view them here"
+      "scheduledToViewHere": "schedule to view them here",
+      "updateAssigneeAndScheduledDate": "Update the assignee and scheduled date",
+      "assignedInRoundRobin": "will be assigned to group members in a round-robin order.",
+      "currentOrderDate": "Current Order date:",
+      "currentOrderDateSentence": "Current order date:",
+      "applyToAllAddedTasks": "Apply to all added tasks",
+      "changesUpdateEveryTask": "These changes will update every task in this order",
+      "rescheduleOrderDate": "Reschedule Order date",
+      "scheduleOrderDate": "Schedule Order date",
+      "newOrderDate": "New Order date",
+      "printJobSheet": "Print Job Sheet",
+      "reviewAndPrintJobSheet": "Review and print the job sheet for today",
+      "selectATechnician": "Select a Technician",
+      "selectTechniciansToPreview": "Select technicians and click apply to preview the job sheet",
+      "backlog": "Backlog",
+      "noDataFound": "No data found",
+      "noActivityFound": "No activity found",
+      "printJobSheets": "Print Job Sheets",
+      "moveToBacklog": "Move to Backlog",
+      "confirmUnassignAndMoveToBacklog": "Are you sure that you want to unassign this job and move it to the backlog?",
+      "reSchedule": "Re-Schedule",
+      "additionalOptions": "Additional Options",
+      "activities": "Activities",
+      "sortByJobType": "Sort by Job type",
+      "groupBy": "Group By",
+      "filterOptions": "Filter Options",
+      "refineYourSchedule": "Refine your schedule",
+      "groupingOptions": "Grouping Options",
+      "jobType": "Job Type",
+      "onlineStatus": "Online Status",
+      "requiredSkills": "Required Skills",
+      "technicianColorCodes": "Technician Color Codes",
+      "assignColorsToEachTechnician": "Assign colors to each technician",
+      "noUsersFound": "No users found",
+      "noTechniciansFound": "No technicians found",
+      "noEventsForThisDay": "No events for this day",
+      "selectUser": "Select user",
+      "selectGroup": "Select group",
+      "fifteenMin": "15 min",
+      "thirtyMin": "30 min",
+      "oneHr": "1 hr",
+      "twoHr": "2 hr",
+      "fourHr": "4 hr",
+      "eightHr": "8 hr",
+      "jobOrderTemplatesSelection": "Job Order Templates Selection",
+      "newJobOrder": "New Job Order",
+      "sitesHierarchy": "Site's Hierarchy"
     }
   },
   "inventory": {
@@ -27986,6 +28053,13 @@
           "plural": "Pricings",
           "setupEdit": false,
           "setupVisible": false
+        },
+        "customerPortalLabel": {
+          "original": "Customer Portal Label",
+          "singular": "Customer Portal Label",
+          "plural": "Customer Portal Labels",
+          "setupEdit": false,
+          "setupVisible": false
         }
       },
       "messages": {
@@ -28120,7 +28194,8 @@
         "buttonColourDesc": "Button background colour",
         "buttonFontColourDesc": "Button text colour. TIP: use high contrast vs button background",
         "fontFamilyDesc": "Font that is displayed in the customer portal",
-        "selectTheThemeColours": "Select the theme colours"
+        "selectTheThemeColours": "Select the theme colours",
+        "selectedColoursWillBeUsed": "Selected colours will be used in the customer portal"
       },
       "validationFE": {
         "activationFailed": "Activation failed. Please try again",
@@ -30047,6 +30122,56 @@
         "pleaseEnterNewStatus": "Please enter a new status name",
         "pleaseEnterNewFault": "Please enter a new fault name",
         "pleaseEnterNewResolution": "Please enter a new resolution name"
+      }
+    },
+    "cmms": {
+      "messages": {
+        "timeRange": "Time range",
+        "customDateRange": "Custom date range",
+        "lastYear": "Last Year",
+        "lastQuarter": "Last Quarter",
+        "last7Days": "Last 7 Days",
+        "next7Days": "Next 7 Days",
+        "nextQuarter": "Next Quarter",
+        "nextYear": "Next Year",
+        "startAndEndDateRequired": "Start and end date are required",
+        "overdueUpToToday": "Overdue up to today",
+        "dueInNext7Days": "Due in next 7 days",
+        "completedInLast7Days": "Completed in last 7 days",
+        "upcomingMaintenanceAcrossAllEquipment": "Upcoming maintenance across all equipment",
+        "upcomingComplianceAcrossAll": "Upcoming compliance across all",
+        "recentActivity": "Recent Activity",
+        "latestRecordCompletionsAndChanges": "Latest record completions and changes",
+        "noMaintenanceJobsFound": "No maintenance jobs found",
+        "noRecentActivityFound": "No recent activity found",
+        "noStatusData": "No status data",
+        "noOpenJobOrdersFound": "No open job orders found",
+        "noCertificationsFound": "No certifications found",
+        "noInspectionsFound": "No inspections found",
+        "noMaintenanceScheduled": "No maintenance scheduled",
+        "statusChangedTo": "Status changed to",
+        "by": "by",
+        "dueToday": "Due today",
+        "justNow": "Just now",
+        "openLinkInNewTab": "Open link in new tab",
+        "dayOverdue": "day overdue",
+        "daysOverdue": "days overdue",
+        "overdueIn": "Overdue in",
+        "day": "day",
+        "days": "days",
+        "minAgo": "Min ago",
+        "minsAgo": "Mins ago",
+        "hourAgo": "Hour ago",
+        "hoursAgo": "Hours ago",
+        "dayAgo": "Day ago",
+        "daysAgo": "Days ago",
+        "sun": "SUN",
+        "mon": "MON",
+        "tue": "TUE",
+        "wed": "WED",
+        "thu": "THU",
+        "fri": "FRI",
+        "sat": "SAT"
       }
     }
   }
