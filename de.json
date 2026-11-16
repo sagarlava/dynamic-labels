@@ -10741,7 +10741,8 @@
       "jobSheetSentSuccessfully": "Arbeitsblatt erfolgreich gesendet",
       "errorSendingEmail": "Fehler beim Senden der E-Mail",
       "noPdfReceived": "Kein PDF erhalten",
-      "failedToGeneratePdf": "PDF konnte nicht erstellt werden"
+      "failedToGeneratePdf": "PDF konnte nicht erstellt werden",
+      "colorSavedSuccessfully": "Farbe erfolgreich gespeichert"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status nicht gefunden",
@@ -10944,7 +10945,9 @@
       "eightHr": "8 Std.",
       "jobOrderTemplatesSelection": "Auswahl der Auftragsvorlagen",
       "newJobOrder": "Neuer Auftrag",
-      "sitesHierarchy": "Hierarchie des Standorts"
+      "sitesHierarchy": "Hierarchie des Standorts",
+      "viewProfile": "Profil anzeigen",
+      "selectGrouping": "Gruppierung auswählen"
     }
   },
   "inventory": {

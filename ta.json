@@ -10741,7 +10741,8 @@
       "jobSheetSentSuccessfully": "பணித்தாள் வெற்றிகரமாக அனுப்பப்பட்டது",
       "errorSendingEmail": "மின்னஞ்சல் அனுப்புவதில் பிழை",
       "noPdfReceived": "PDF எதுவும் பெறப்படவில்லை",
-      "failedToGeneratePdf": "PDF உருவாக்க முடியவில்லை"
+      "failedToGeneratePdf": "PDF உருவாக்க முடியவில்லை",
+      "colorSavedSuccessfully": "நிறம் வெற்றிகரமாக சேமிக்கப்பட்டது"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "நிலை கிடைக்கவில்லை",
@@ -10944,7 +10945,9 @@
       "eightHr": "8 மணி",
       "jobOrderTemplatesSelection": "பணி ஆணை வார்ப்புரு தேர்வு",
       "newJobOrder": "புதிய பணி ஆணை",
-      "sitesHierarchy": "சைட் படிநிலை"
+      "sitesHierarchy": "சைட் படிநிலை",
+      "viewProfile": "சுயவிவரத்தைக் காண்",
+      "selectGrouping": "குழுவாக்கலைத் தேர்ந்தெடு"
     }
   },
   "inventory": {

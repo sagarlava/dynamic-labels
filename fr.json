@@ -10741,7 +10741,8 @@
       "jobSheetSentSuccessfully": "Fiche d'intervention envoyée avec succès",
       "errorSendingEmail": "Erreur lors de l'envoi de l'e-mail",
       "noPdfReceived": "Aucun PDF reçu",
-      "failedToGeneratePdf": "Échec de la génération du PDF"
+      "failedToGeneratePdf": "Échec de la génération du PDF",
+      "colorSavedSuccessfully": "Couleur enregistrée avec succès"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Statut introuvable",
@@ -10944,7 +10945,9 @@
       "eightHr": "8 h",
       "jobOrderTemplatesSelection": "Sélection des modèles d'ordre de travail",
       "newJobOrder": "Nouvel ordre de travail",
-      "sitesHierarchy": "Hiérarchie du site"
+      "sitesHierarchy": "Hiérarchie du site",
+      "viewProfile": "Voir le profil",
+      "selectGrouping": "Sélectionner le regroupement"
     }
   },
   "inventory": {

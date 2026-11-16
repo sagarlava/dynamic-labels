@@ -10749,7 +10749,8 @@
       "jobSheetSentSuccessfully": "工作单已成功发送",
       "errorSendingEmail": "发送电子邮件时出错",
       "noPdfReceived": "未收到 PDF",
-      "failedToGeneratePdf": "生成 PDF 失败"
+      "failedToGeneratePdf": "生成 PDF 失败",
+      "colorSavedSuccessfully": "颜色已成功保存"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "未找到状态",
@@ -10952,7 +10953,9 @@
       "eightHr": "8 小时",
       "jobOrderTemplatesSelection": "工单模板选择",
       "newJobOrder": "新工单",
-      "sitesHierarchy": "站点层级"
+      "sitesHierarchy": "站点层级",
+      "viewProfile": "查看资料",
+      "selectGrouping": "选择分组"
     }
   },
   "inventory": {

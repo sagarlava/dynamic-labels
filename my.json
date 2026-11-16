@@ -10741,7 +10741,8 @@
       "jobSheetSentSuccessfully": "Helaian kerja berjaya dihantar",
       "errorSendingEmail": "Ralat menghantar e-mel",
       "noPdfReceived": "Tiada PDF diterima",
-      "failedToGeneratePdf": "Gagal menjana PDF"
+      "failedToGeneratePdf": "Gagal menjana PDF",
+      "colorSavedSuccessfully": "Warna berjaya disimpan"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status Tidak Dijumpai",
@@ -10944,7 +10945,9 @@
       "eightHr": "8 jam",
       "jobOrderTemplatesSelection": "Pemilihan templat pesanan kerja",
       "newJobOrder": "Pesanan kerja baharu",
-      "sitesHierarchy": "Hierarki tapak"
+      "sitesHierarchy": "Hierarki tapak",
+      "viewProfile": "Lihat profil",
+      "selectGrouping": "Pilih pengumpulan"
     }
   },
   "inventory": {

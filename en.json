@@ -10741,7 +10741,8 @@
       "jobSheetSentSuccessfully": "Job sheet sent successfully",
       "errorSendingEmail": "Error sending email",
       "noPdfReceived": "No PDF received",
-      "failedToGeneratePdf": "Failed to generate PDF"
+      "failedToGeneratePdf": "Failed to generate PDF",
+      "colorSavedSuccessfully": "Color saved successfully"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status Not Found",
@@ -10944,7 +10945,9 @@
       "eightHr": "8 hr",
       "jobOrderTemplatesSelection": "Job Order Templates Selection",
       "newJobOrder": "New Job Order",
-      "sitesHierarchy": "Site's Hierarchy"
+      "sitesHierarchy": "Site's Hierarchy",
+      "viewProfile": "View Profile",
+      "selectGrouping": "Select Grouping"
     }
   },
   "inventory": {
