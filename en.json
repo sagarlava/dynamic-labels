@@ -2749,6 +2749,244 @@
         "plural": "Fixed",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "name": {
+        "original": "Name",
+        "singular": "Name",
+        "plural": "Names",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "status": {
+        "original": "Status",
+        "singular": "Status",
+        "plural": "Status",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "lastModifiedBy": {
+        "original": "Last Modified By",
+        "singular": "Last Modified By",
+        "plural": "Last Modified By",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "lastModifiedDate": {
+        "original": "Last Modified Date",
+        "singular": "Last Modified Date",
+        "plural": "Last Modified Date",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "createdBy": {
+        "original": "Created By",
+        "singular": "Created By",
+        "plural": "Created By",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "createdDate": {
+        "original": "Created Date",
+        "singular": "Created Date",
+        "plural": "Created Date",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "type": {
+        "original": "Type",
+        "singular": "Type",
+        "plural": "Types",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "startDate": {
+        "original": "Start Date",
+        "singular": "Start Date",
+        "plural": "Start Date",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "endDate": {
+        "original": "End Date",
+        "singular": "End Date",
+        "plural": "End Date",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "createdOn": {
+        "original": "Created On",
+        "singular": "Created On",
+        "plural": "Created On",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "searchByName": {
+        "original": "Search by Name",
+        "singular": "Search by Name",
+        "plural": "Search by Name",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "multiple": {
+        "original": "Multiple",
+        "singular": "Multiple",
+        "plural": "Multiple",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "autoApply": {
+        "original": "Auto-Apply",
+        "singular": "Auto-Apply",
+        "plural": "Auto-Apply",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "serialNo": {
+        "original": "Serial No.",
+        "singular": "Serial No.",
+        "plural": "Serial Nos.",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "lastMaintenance": {
+        "original": "Last Maintenance",
+        "singular": "Last Maintenance",
+        "plural": "Last Maintenances",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "nextMaintenance": {
+        "original": "Next Maintenance",
+        "singular": "Next Maintenance",
+        "plural": "Next Maintenances",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "date": {
+        "original": "Date",
+        "singular": "Date",
+        "plural": "Dates",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "cycleMonth": {
+        "original": "Cycle Month",
+        "singular": "Cycle Month",
+        "plural": "Cycle Months",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "lastMaintenanceMeter": {
+        "original": "Last Maintenance Meter",
+        "singular": "Last Maintenance Meter",
+        "plural": "Last Maintenance Meters",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "maintenanceTemplate": {
+        "original": "Maintenance Template",
+        "singular": "Maintenance Template",
+        "plural": "Maintenance Templates",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "trigger": {
+        "original": "Trigger",
+        "singular": "Trigger",
+        "plural": "Triggers",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "adjustDate": {
+        "original": "Adjust Date",
+        "singular": "Adjust Date",
+        "plural": "Adjust Dates",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "nextInterval": {
+        "original": "Next Interval",
+        "singular": "Next Interval",
+        "plural": "Next Intervals",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterReading": {
+        "original": "Meter Reading",
+        "singular": "Meter Reading",
+        "plural": "Meter Readings",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "lastMaintenanceDate": {
+        "original": "Last Maintenance Date",
+        "singular": "Last Maintenance Date",
+        "plural": "Last Maintenance Dates",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "lastMaintenanceStatus": {
+        "original": "Last Maintenance Status",
+        "singular": "Last Maintenance Status",
+        "plural": "Last Maintenance Statuses",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "nextMaintenanceStatus": {
+        "original": "Next Maintenance Status",
+        "singular": "Next Maintenance Status",
+        "plural": "Next Maintenance Statuses",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "preventiveMaintenanceType": {
+        "original": "Preventive Maintenance Type",
+        "singular": "Preventive Maintenance Type",
+        "plural": "Preventive Maintenance Types",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurringJob": {
+        "original": "Recurring Jobs",
+        "singular": "Recurring Job",
+        "plural": "Recurring Jobs",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "system": {
+        "original": "System",
+        "singular": "System",
+        "plural": "Systems",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "recurring": {
+        "original": "Recurring",
+        "singular": "Recurring",
+        "plural": "Recurring",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "automation": {
+        "original": "Automation",
+        "singular": "Automation",
+        "plural": "Automations",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "assignee": {
+        "original": "Assignee",
+        "singular": "Assignee",
+        "plural": "Assignees",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "meterInterval": {
+        "original": "Meter Interval",
+        "singular": "Meter Interval",
+        "plural": "Meter Intervals",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "messages": {
@@ -2780,7 +3018,7 @@
       "giveYourPlanAName": "Give your plan a name.",
       "planWillBeActivatedOn": "Plan will be activated on",
       "whenToStartThePlan": "When to start the plan",
-      "jobsCreatedBetweenDates": "Jobs are created only between the start and end dates. If you leave the end as Never, the plan keeps running until you cancel it.",
+      "jobsCreatedBetweenDates": "Jobs are created only between the start and end dates. If you leave the end as Never End, the plan keeps running until you cancel it.",
       "startPlanFrom": "Start plan from",
       "enterStartDateToProceed": "Enter a start date to proceed.",
       "enterEndDateToProceed": "Enter a end date to proceed.",
@@ -2899,10 +3137,149 @@
       "multiple": "multiple",
       "toThisMaintenancePlanInBulk": "to this maintenance plan in bulk.",
       "autoApplyToNew": "Auto-apply to",
-      "setConditionsToAutoApply": "Set the conditions to auto-apply this plan to"
+      "setConditionsToAutoApply": "Set the conditions to auto-apply this plan to",
+      "numberShortForm": "No.",
+      "numberOfShortForm": "No. of",
+      "youWouldLikeToCreate": "you would like to create",
+      "draftStatusDesc": "Configuration is saved, but no jobs are created or run. Everything is still fully editable.",
+      "scheduledStatusDesc": "Start/end dates are set, but it hasn't started yet. It will activate on the start date; edits are still allowed.",
+      "activeStatusDesc": "Jobs are being created/run as planned; changes only affect future jobs.",
+      "expiredStatusDesc": "The end date has passed. No new jobs are created; existing/past jobs remain for reference.",
+      "cancelledStatusDesc": "Stopped manually. All future jobs are immediately halted, regardless of dates.",
+      "setHowOftenMaintenanceHappens": "Set how often the maintenance happens, pick the job template, and decide when to generate",
+      "howOftenMaintenanceRepeated": "How often should the maintenance be repeated?",
+      "pickJobTemplateForMaintenance": "Pick the job template to be generated for the maintenance",
+      "beforeReschedulingThenReschedule": "before rescheduling, then reschedule the job",
+      "planDoesntHaveAny": "This plan doesn't have any",
+      "yet": "yet",
+      "manuallyOrSetUpAutomation": "manually or set up automation to get this plan up and running",
+      "autoApplyConditions": "Auto-apply conditions",
+      "setAutomation": "Set Automation",
+      "automaticallyApply": "Automatically apply",
+      "useTriggersToAutoApply": "Use triggers to automatically apply this",
+      "forChosen": "for chosen",
+      "selectAdvancedTrigger": "Select ‘Advanced trigger’ to configure advanced conditions.",
+      "needComplexLogic": "Need complex logic?",
+      "entryWhich": "Entry: Which",
+      "shouldThis": "should this",
+      "automaticallyApplyTo": "automatically apply to?",
+      "fieldexWillApplyThis": "FieldEx will apply this",
+      "forNew": "for new",
+      "matchAllConditionsExisting": "that match all conditions below. Existing",
+      "areNotChanged": "are not changed.",
+      "exitWhenShould": "Exit: When should",
+      "beRemovedFromThe": "be removed from the",
+      "when": "When",
+      "is": "is",
+      "which": "Which",
+      "shouldThisApplyTo": "should this apply to?",
+      "meetConditionsGetMaintenance": "that meet the conditions below will get this",
+      "willBeAdded": "will be added",
+      "willBeAddedToThe": "will be added to the",
+      "previewSelection": "Preview selection",
+      "setTheConditions": "Set the conditions",
+      "inBulk": "in bulk",
+      "useFiltersOrSearchToFind": "Use the filters or search to find",
+      "thenTickCheckboxesTo": ", then tick the checkboxes to",
+      "oneOrMore": "one or more",
+      "fineTuneSelection": "You can fine-tune your selection before confirming.",
+      "filterTheList": "Filter the list",
+      "selected": "selected",
+      "tip": "Tip",
+      "filtersSafeToChange": "You can safely change filters after selecting",
+      "yourSelectionsWillStay": "Your selections will stay until you leave this page.",
+      "adjustNextMaintenanceDate": "Adjust next maintenance date",
+      "chooseNewDateForNextMaintenance": "Choose a new date for the next scheduled maintenance. This will not change past visits.",
+      "currentNextDate": "Current next date:",
+      "newNextMaintenanceDate": "New next maintenance date",
+      "onlyFutureDatesAllowed": "Only future dates are allowed. Future",
+      "willBeRescheduled": "will be rescheduled to this date.",
+      "showActiveOnly": "Show active only",
+      "theContract": "The contract:",
+      "isLinkedToThisRecord": "is linked to this Maintenance Record.",
+      "addedTo": "added to",
+      "willBeDisplayedHere": "will be displayed here.",
+      "notApplicable": "N/A",
+      "loadingMorePlans": "Loading more plans...",
+      "last": "Last",
+      "next": "Next",
+      "weeks": "Week(s)",
+      "months": "Month(s)",
+      "years": "Year(s)",
+      "days": "Day(s)",
+      "createNewPlanSameConfig": "Create a new plan using the same configuration as the original. Update the date range and choose whether to copy all the data.",
+      "cloningFrom": "Cloning from:",
+      "planDetails": "Plan Details",
+      "doYouWantToCloneLinked": "Do you want to clone the linked",
+      "createNewPlanWithSame": "Create a new plan with the same",
+      "orStartWithNo": ", or start with no",
+      "andLinkThemLater": "and link them later.",
+      "pm": "PM",
+      "useTheMaintenanceFreq": "Use the maintenance frequency set on each",
+      "lastSiteVisit": "Last site visit",
+      "afterSixMonths": "After 6 Months",
+      "afterOneYear": "After 1 Year",
+      "afterTwoYears": "After 2 Years",
+      "afterThreeYears": "After 3 Years",
+      "neverEnd": "Never End",
+      "onDate": "On Date",
+      "everyDay": "Every Day",
+      "everyWeek": "Every Week",
+      "everyFortnightly": "Every Fortnightly",
+      "everyMonth": "Every Month",
+      "everyQuarter": "Every Quarter",
+      "everySixMonths": "Every 6 Months",
+      "everyYear": "Every Year",
+      "everyThreeYears": "Every 3 Years",
+      "cycleMonThu": "Every Monday and Thursday",
+      "cycleMinor2MonthsMajor4Months": "Minor every 2 months, Major every 4 months",
+      "cycleMinor2MonthsMajor6Months": "Minor every 2 months, Major every 6 months",
+      "cycleDifferentEachQuarter": "Different maintenance each quarter (repeats yearly)",
+      "cycleMinor2YearsMajor4Years": "Minor every 2 Years, Major every 4 years",
+      "first": "First",
+      "second": "Second",
+      "third": "Third",
+      "specificDateOfTheMonth": "Specific date of the month",
+      "specificDayOfTheMonth": "Specific day of the month",
+      "specificDayOfTheWeek": "Specific day of the Week",
+      "oneDay": "1 day",
+      "threeDays": "3 days",
+      "sevenDays": "7 days",
+      "twoWeeks": "2 weeks",
+      "oneMonth": "1 month",
+      "dayUpper": "Day",
+      "weekUpper": "Week",
+      "monthUpper": "Month",
+      "yearUpper": "Year",
+      "meterIntervalNotSet": "Meter interval is not set",
+      "oneOrMoreUpper": "One or more",
+      "noDefaultMeterValue": "in this list do not have a default meter value and cannot be added to this plan.",
+      "addDefaultMeterValuesFor": "Add default meter values for these",
+      "toAddThemToThisPlan": "to add them to this",
+      "overwriteAssetInterval": "This plan's interval doesn't match the",
+      "interval": "interval",
+      "overwriteThe": "Overwrite the",
+      "toMatchThePlan": "to match the plan",
+      "autoRescheduleOverdueMaintenance": "Auto-reschedule overdue maintenance",
+      "markMaintenanceOverdueIfNotComplete": "Mark maintenance as overdue if not complete",
+      "afterDueDate": "after due date.",
+      "rescheduleMaintenanceTo": "Reschedule maintenance to",
+      "afterConsideredOverdue": "after considered overdue.",
+      "businessHours": "Business hours",
+      "scheduleJobOrdersUsing": "Schedule job orders using",
+      "theseAreMarkedWith": "These are marked with"
     },
     "validationFE": {
-      "enterValueOfOne": "Enter a value of 1 or greater."
+      "enterValueOfOne": "Enter a value of 1 or greater.",
+      "confirmCancelPlan": "Are you sure you want to cancel this plan?",
+      "confirmChangeStatusToDraft": "Are you sure you want to change status to draft?",
+      "confirmRemove": "Are you sure you want to remove",
+      "fromThis": "from this",
+      "cannotBeUndone": "This cannot be undone.",
+      "confirmRemoveAutomation": "Are you sure you want to remove this automation?",
+      "startDateMustBeTodayOrLater": "Please change the start date to current date or future date before activating the plan",
+      "generatedSuccessfully": "Generated Successfully",
+      "maxCharactersLengthExceeded": "Maximum characters length of 255 exceeded."
     }
   },
   "contracts": {
@@ -6360,6 +6737,13 @@
         "plural": "General Details",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "sec1": {
+        "original": "Scheduling actions & filters",
+        "singular": "Scheduling actions & filters",
+        "plural": "Scheduling actions & filters",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "fields": {
@@ -6413,6 +6797,69 @@
         "plural": "End Date",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "assignTo": {
+        "original": "Assign To",
+        "singular": "Assign To",
+        "plural": "Assign To",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "allFrequencies": {
+        "original": "All Frequencies",
+        "singular": "All Frequencies",
+        "plural": "All Frequencies",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "daily": {
+        "original": "Daily",
+        "singular": "Daily",
+        "plural": "Daily",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "weekly": {
+        "original": "Weekly",
+        "singular": "Weekly",
+        "plural": "Weekly",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "monthly": {
+        "original": "Monthly",
+        "singular": "Monthly",
+        "plural": "Monthly",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "quarterly": {
+        "original": "Quarterly",
+        "singular": "Quarterly",
+        "plural": "Quarterly",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "yearly": {
+        "original": "Yearly",
+        "singular": "Yearly",
+        "plural": "Yearly",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "currentUser": {
+        "original": "Current User",
+        "singular": "Current User",
+        "plural": "Current Users",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "newUser": {
+        "original": "New User",
+        "singular": "New User",
+        "plural": "New Users",
+        "setupEdit": false,
+        "setupVisible": false
       }
     },
     "tooltips": {
@@ -6451,10 +6898,20 @@
       "areIncluded": "are included",
       "datesWithDot": "Dates with a dot have",
       "clickOneToView": "click one to view it on the right",
-      "scheduledForThisDate": "scheduled for this date will appear below once assigned"
+      "scheduledForThisDate": "scheduled for this date will appear below once assigned",
+      "selectDateRangeRemoveScheduledJobs": "Select a date range to remove the scheduled jobs within it",
+      "pleaseSelectA": "Please select a",
+      "toSearchA": "to search for a",
+      "transferAssignedJobs": "Transfer assigned jobs from one user to another",
+      "bulkReAssignJobs": "Bulk Re-Assign Jobs for"
     },
     "validationFE": {
-      "onlyTextNumberAllowed": "Only alphabets and numbers are allowed"
+      "onlyTextNumberAllowed": "Only alphabets and numbers are allowed",
+      "noJobsScheduledFor": "No jobs scheduled for",
+      "scheduleToView": "schedule to view them here",
+      "thisActionWillDelete": "This action will delete",
+      "withTheStatuses": "with the 'New' or 'Scheduled' statuses",
+      "haveBeenGeneratedSuccessfully": "have been generated successfully"
     }
   },
   "salesOrder": {
@@ -10272,7 +10729,19 @@
       "noContactFoundForThisJobOrder": "No contact found for this Job Order",
       "noContactFoundForTheJobOrdersCustomer": "No contact found for the Job Order's Customer",
       "quickBooksCustomerRequired": "A Valid QuickBooks Customer is required to generate an invoice. Please ensure the customer information is complete and try again.",
-      "quickBooksProductsRequired": "At least one product is required to generate an invoice. Please add products to the job order and try again."      
+      "quickBooksProductsRequired": "At least one product is required to generate an invoice. Please add products to the job order and try again.",
+      "jobOrderAssignedAndScheduledSuccessfully": "Job Order assigned and scheduled successfully",
+      "jobOrderCopiedSuccessfully": "Job Order copied successfully",
+      "failedToFetchJobOrderDetails": "Failed to fetch job order details",
+      "failedToFetchJobOrderActivity": "Failed to fetch job order activity",
+      "failedToMoveJobOrderToBacklog": "Failed to move job order to backlog",
+      "couldNotDetermineDropTime": "Could not determine drop time. Please try again.",
+      "couldNotDetermineDropDate": "Could not determine drop date. Please try again.",
+      "maximumTwoCcEmailsAllowed": "Maximum 2 CC email addresses allowed",
+      "jobSheetSentSuccessfully": "Job sheet sent successfully",
+      "errorSendingEmail": "Error sending email",
+      "noPdfReceived": "No PDF received",
+      "failedToGeneratePdf": "Failed to generate PDF"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status Not Found",
@@ -10429,7 +10898,53 @@
       "stillOnSite": "Still on site",
       "minuteShort": "min",
       "hourShort": "h",
-      "minuteAbbr": "m"
+      "minuteAbbr": "m",
+      "updateAssigneeAndScheduledDate": "Update the assignee and scheduled date",
+      "assignedInRoundRobin": "will be assigned to group members in a round-robin order.",
+      "currentOrderDate": "Current Order date:",
+      "currentOrderDateSentence": "Current order date:",
+      "applyToAllAddedTasks": "Apply to all added tasks",
+      "changesUpdateEveryTask": "These changes will update every task in this order",
+      "rescheduleOrderDate": "Reschedule Order date",
+      "scheduleOrderDate": "Schedule Order date",
+      "newOrderDate": "New Order date",
+      "printJobSheet": "Print Job Sheet",
+      "reviewAndPrintJobSheet": "Review and print the job sheet for today",
+      "selectATechnician": "Select a Technician",
+      "selectTechniciansToPreview": "Select technicians and click apply to preview the job sheet",
+      "backlog": "Backlog",
+      "noDataFound": "No data found",
+      "noActivityFound": "No activity found",
+      "printJobSheets": "Print Job Sheets",
+      "moveToBacklog": "Move to Backlog",
+      "confirmUnassignAndMoveToBacklog": "Are you sure that you want to unassign this job and move it to the backlog?",
+      "reSchedule": "Re-Schedule",
+      "additionalOptions": "Additional Options",
+      "activities": "Activities",
+      "sortByJobType": "Sort by Job type",
+      "groupBy": "Group By",
+      "filterOptions": "Filter Options",
+      "refineYourSchedule": "Refine your schedule",
+      "groupingOptions": "Grouping Options",
+      "jobType": "Job Type",
+      "onlineStatus": "Online Status",
+      "requiredSkills": "Required Skills",
+      "technicianColorCodes": "Technician Color Codes",
+      "assignColorsToEachTechnician": "Assign colors to each technician",
+      "noUsersFound": "No users found",
+      "noTechniciansFound": "No technicians found",
+      "noEventsForThisDay": "No events for this day",
+      "selectUser": "Select user",
+      "selectGroup": "Select group",
+      "fifteenMin": "15 min",
+      "thirtyMin": "30 min",
+      "oneHr": "1 hr",
+      "twoHr": "2 hr",
+      "fourHr": "4 hr",
+      "eightHr": "8 hr",
+      "jobOrderTemplatesSelection": "Job Order Templates Selection",
+      "newJobOrder": "New Job Order",
+      "sitesHierarchy": "Site's Hierarchy"
     }
   },
   "inventory": {
@@ -16081,6 +16596,55 @@
         "original": "Download Error Report",
         "singular": "Download Error Report",
         "plural": "Download Error Report",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "allow": {
+        "original": "Allow",
+        "singular": "Allow",
+        "plural": "Allows",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "takeMeThere": {
+        "original": "Take Me There",
+        "singular": "Take Me There",
+        "plural": "Take Me There",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "on": {
+        "original": "On",
+        "singular": "On",
+        "plural": "On",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "off": {
+        "original": "Off",
+        "singular": "Off",
+        "plural": "Off",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "expand": {
+        "original": "Expand",
+        "singular": "Expand",
+        "plural": "Expands",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "collapse": {
+        "original": "Collapse",
+        "singular": "Collapse",
+        "plural": "Collapses",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "previous": {
+        "original": "Previous",
+        "singular": "Previous",
+        "plural": "Previous",
         "setupEdit": false,
         "setupVisible": false
       }
@@ -27236,7 +27800,7 @@
           "sixHours": "6 hours",
           "eightHours": "8 hours"
         },
-        "validationFE":{
+        "validationFE": {
           "unableToLoadAssignmentRule": "Unable to load assignment rule"
         }
       }
@@ -29937,10 +30501,10 @@
         "justSendsEmailOrInAppAlertWhenConditionsMatchNoSuffix": "just sends an email or in-app alert when conditions match.",
         "remindersEscalationsStatusAlerts": "reminders, escalations, status alerts",
         "triggerSettingsConfiguredPreviousStep": "Trigger settings are configured in the previous step. Review them there before saving.",
-        "whenShouldThe":"When should the",
-        "start":"start",
-        "set":"Set",
-        "action":"actions",
+        "whenShouldThe": "When should the",
+        "start": "start",
+        "set": "Set",
+        "action": "actions",
         "chooseSingleMomentToTriggerWorkflow": "Choose the single moment that should trigger this",
         "conditionsConfiguredPreviousStepReview": "Conditions are configured in the previous step. Review them there before saving.",
         "to": "To",
@@ -29954,7 +30518,7 @@
         "sendAnInAppNotification": "Send an in-app notification",
         "showNotificationInsideFieldExToRightPeople": "Show a notification inside FieldEx to the right people.",
         "addEmailOrInAppNotificationBelow": "Add an email or in-app notification below so the right people know when this workflow runs. You can add more than one.",
-        "optionalNoteWorkflowExist":"Optional note why this workflow exists, for your future self and teammates."
+        "optionalNoteWorkflowExist": "Optional note why this workflow exists, for your future self and teammates."
       }
     },
     "templates": {
@@ -30306,6 +30870,386 @@
             "maximumFiveColumnsAdded": "Maximum 5 columns can be added"
           }
         }
+      }
+    },
+    "portal": {
+      "setupEdit": false,
+      "setupVisible": false,
+      "label": {
+        "original": "Portals",
+        "singular": "Portal",
+        "plural": "Portals",
+        "setupEdit": false,
+        "setupVisible": false
+      },
+      "sections": {
+        "setupEdit": false,
+        "setupVisible": false,
+        "sec0": {
+          "original": "General Details",
+          "singular": "General Details",
+          "plural": "General Details",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "sec1": {
+          "original": "Domain",
+          "singular": "Domain",
+          "plural": "Domain",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "sec2": {
+          "original": "Branding",
+          "singular": "Branding",
+          "plural": "Branding",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "sec3": {
+          "original": "Modules",
+          "singular": "Module",
+          "plural": "Modules",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "sec4": {
+          "original": "Configuration",
+          "singular": "Configuration",
+          "plural": "Configurations",
+          "setupEdit": false,
+          "setupVisible": false
+        }
+      },
+      "fields": {
+        "setupEdit": false,
+        "setupVisible": false,
+        "label": {
+          "original": "Label",
+          "singular": "Label",
+          "plural": "Labels",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "status": {
+          "original": "Status",
+          "singular": "Status",
+          "plural": "Statuses",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "code": {
+          "original": "Code",
+          "singular": "Code",
+          "plural": "Codes",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "color": {
+          "original": "Color",
+          "singular": "Color",
+          "plural": "Colors",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "colorCode": {
+          "original": "Color Code",
+          "singular": "Color Code",
+          "plural": "Color Codes",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "default": {
+          "original": "Default",
+          "singular": "Default",
+          "plural": "Defaults",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "available": {
+          "original": "Available",
+          "singular": "Available",
+          "plural": "Available",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "action": {
+          "original": "Action",
+          "singular": "Action",
+          "plural": "Actions",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "reorder": {
+          "original": "Reorder",
+          "singular": "Reorder",
+          "plural": "Reorders",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "branding": {
+          "original": "Branding",
+          "singular": "Branding",
+          "plural": "Branding",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "logo": {
+          "original": "Logo",
+          "singular": "Logo",
+          "plural": "Logos",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "headerColour": {
+          "original": "Header Colour",
+          "singular": "Header Colour",
+          "plural": "Header Colours",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "headerFontColour": {
+          "original": "Header Font Colour",
+          "singular": "Header Font Colour",
+          "plural": "Header Font Colours",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "sidebarColour": {
+          "original": "Sidebar Colour",
+          "singular": "Sidebar Colour",
+          "plural": "Sidebar Colours",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "sidebarFontColour": {
+          "original": "Sidebar Font Colour",
+          "singular": "Sidebar Font Colour",
+          "plural": "Sidebar Font Colours",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "buttonColour": {
+          "original": "Button Colour",
+          "singular": "Button Colour",
+          "plural": "Button Colours",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "buttonFontColour": {
+          "original": "Button Font Colour",
+          "singular": "Button Font Colour",
+          "plural": "Button Font Colours",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "fontFamily": {
+          "original": "Font Family",
+          "singular": "Font Family",
+          "plural": "Font Families",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "portalIdentity": {
+          "original": "Portal Identity",
+          "singular": "Portal Identity",
+          "plural": "Portal Identities",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "moduleVisibility": {
+          "original": "Module Visibility",
+          "singular": "Module Visibility",
+          "plural": "Module Visibilities",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "configuration": {
+          "original": "Configurations",
+          "singular": "Configuration",
+          "plural": "Configurations",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "portal": {
+          "original": "Portals",
+          "singular": "Portal",
+          "plural": "Portals",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "subdomain": {
+          "original": "Subdomains",
+          "singular": "Subdomain",
+          "plural": "Subdomains",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "price": {
+          "original": "Prices",
+          "singular": "Price",
+          "plural": "Prices",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "pricing": {
+          "original": "Pricing",
+          "singular": "Pricing",
+          "plural": "Pricings",
+          "setupEdit": false,
+          "setupVisible": false
+        },
+        "customerPortalLabel": {
+          "original": "Customer Portal Label",
+          "singular": "Customer Portal Label",
+          "plural": "Customer Portal Labels",
+          "setupEdit": false,
+          "setupVisible": false
+        }
+      },
+      "messages": {
+        "the": "The",
+        "givesEachOfYour": "gives each of your",
+        "dedicatedBrandedPage": "a dedicated, branded web page where they can independently track",
+        "andBrowseTheirRegistered": "and browse their registered",
+        "withoutCallingYourTeam": "without calling your team.",
+        "eachPortalLivesOnUniqueUrl": "Each portal lives on a unique URL (e.g. drewbar.fieldex.com), is fully branded per",
+        "urlExample": "e.g. drewbar.fieldex.com",
+        "youControlWhatTheySee": "and you control exactly what they can see.",
+        "allowYour": "Allow your",
+        "to": "to",
+        "throughASharedPortal": "through a shared portal",
+        "and": "and",
+        "enableAccessFor": "Enable portal access for all your",
+        "whatHappensWhenYouActivate": "What happens when you activate",
+        "portalFeatureEnabled": "Portal feature is enabled for your organisation",
+        "youWillBeTaken": "You will be taken to the configuration page to set up branding, modules, and",
+        "settings": "settings",
+        "how": "How",
+        "getAccess": "get access",
+        "goToThe": "Go to the",
+        "tabAndOpenA": "tab and open a",
+        "record": "record",
+        "addA": "Add a",
+        "toThe": "to the",
+        "enablePortalAccess": "enable portal access",
+        "forThat": "for that",
+        "fromThe": "From the",
+        "recordYouCanAlso": "record you can also",
+        "resetTheirPassword": "reset their password",
+        "or": "or",
+        "revokePortalAccess": "revoke portal access",
+        "atAnyTime": "at any time",
+        "availableStatuses": "Available Statuses",
+        "addNewStatusesIfRequired": "Add new statuses if required by entering the name, code, and color code.",
+        "note": "Note:",
+        "newlyCreatedStatusesWillBe": "Newly created statuses will be visible but not set as",
+        "available": "available",
+        "forOtherJobOrderTypes": "for other job order types.",
+        "addStatus": "Add Status",
+        "dragStatusHandlesToReorder": "Drag the status handles to reorder them. Toggle statuses as",
+        "toIncludeThemForThisType": "to include them for this job order type. Choose a unique color for statuses and set one status as the default value for this type.",
+        "youAreInEditMode": "You are in edit mode. Please save before navigating to other tabs.",
+        "logoColoursAndFont": "Logo, colours, and font shown in the customer-facing portal",
+        "appearsInPortalHeader": "Appears in the portal header. Use SVG or PNG with transparent background. Max 1 MB.",
+        "maximumFileSize": "Maximum file size is 1MB",
+        "recommendedSize": "Recommended ( 40px X 40 px) OR ( 160px X 40 px)",
+        "selectThemeColours": "Select the theme colours",
+        "primaryThemeNavBar": "Primary theme navigation bar",
+        "textInPortalHeader": "Text in the portal header",
+        "sideMenuBarColour": "Side menu bar colour",
+        "sideMenuFontColour": "Side menu font colour",
+        "buttonBackgroundColour": "Button background colour",
+        "buttonTextColour": "Button text colour. TIP: use high contrast vs button background",
+        "fontDisplayedInPortal": "Font that is displayed in the customer portal",
+        "selectAFont": "Select a font",
+        "pricingTypesTemplatesRescheduling": "pricing, types, templates, and rescheduling",
+        "selectWhichTypesOf": "Select which types of",
+        "areVisibleTo": "are visible to",
+        "inThePortal": "in the portal.",
+        "allow": "Allow",
+        "toReschedule": "to reschedule",
+        "canRequestNewDate": "can request a new date for open or upcoming",
+        "directlyFromThePortal": "directly from the portal.",
+        "list": "list",
+        "displayThePartsUsedIn": "Display the parts used in completed",
+        "onThe": "on the",
+        "detailView": "detail view.",
+        "prices": "prices",
+        "showUnitCostAndTotalPrice": "Show unit cost and total price for each part. Requires \"Show\".",
+        "toBeOn": "to be on.",
+        "statusLabelsShownFor": "status labels shown for",
+        "configureTheLabelsOfStatus": "Configure the labels of the status shown in the",
+        "portal": "portal.",
+        "subdomainWhereAll": "Subdomain where all",
+        "accessThePortal": "access the portal",
+        "setupPortalSubdomain": "Setup portal subdomain",
+        "theSharedUrlWhereAll": "The shared URL where all your",
+        "logInEachCustomer": "log in. Each customer sees only their own data.",
+        "lowercaseLettersNumbersHyphens": "Lowercase letters, numbers, and hyphens only.",
+        "isAvailable": "is available",
+        "controlWhichSection": "Control which section",
+        "canAccessInThePortal": "can access in the portal",
+        "alwaysOn": "Always On",
+        "showThePreventive": "Show the preventive",
+        "scheduleAndPmHistory": "schedule and PM history in the portal.",
+        "toBrowseTheirRegistered": "to browse their registered",
+        "listAndView": "list and view",
+        "details": "details.",
+        "whatIs": "What is",
+        "enableAndManagePortals": "Enable and manage self-service portals for your",
+        "descThe": "The",
+        "descPortalGivesEach": "Portal gives each of your",
+        "descDedicatedPage": "a dedicated, branded web page where they can independently track",
+        "descBrowseRegistered": ", and browse their registered",
+        "descUniqueUrl": "— without calling your team. Each portal lives on a unique URL (e.g. drewbar.fieldex.com), is fully branded per",
+        "descYouControl": ", and you control exactly what they can see",
+        "throughSharedPortal": "through a shared portal",
+        "editModeSaveBeforeNavigating": "You are in edit mode. Please save before navigating to other tabs",
+        "canAccessInPortal": "can access in the portal",
+        "canViewCreateTrackAll": "can view, create and track all",
+        "moduleAlwaysEnabled": ". This module is always enabled and cannot be turned off",
+        "on": "On",
+        "off": "Off",
+        "toBrowseRegistered": "to browse their registered",
+        "isNotAvailable": "is not available",
+        "sharedUrlWhereAllYour": "The shared URL where all your",
+        "logIn": "log in",
+        "each": "Each",
+        "customerOwnData": "sees only their own data",
+        "subdomainFormatHint": "Lowercase letters, numbers, and hyphens only",
+        "andRescheduling": "and rescheduling",
+        "shown": "shown",
+        "which": "which",
+        "of": "of",
+        "thatAreAvailableFor": "that are available for",
+        "areAvailableForCreation": "are available for creation",
+        "ableToSelectFromList": "will be able to select from the list",
+        "directlyFromPortal": "directly from the portal",
+        "displayPartsUsedIn": "Display the parts used in completed",
+        "unitCostRequires": "unit cost and total price for each part",
+        "requires": "Requires",
+        "theLabelsOfStatusShownIn": "the labels of the status shown in the",
+        "brandingDesc": "Logo, colours, and font shown in the customer-facing portal",
+        "logoDesc": "Appears in the portal header. Use SVG or PNG with transparent background. Max 1 MB.",
+        "headerColourDesc": "Primary theme navigation bar",
+        "headerFontColourDesc": "Text in the portal header",
+        "sidebarColourDesc": "Side menu bar colour",
+        "sidebarFontColourDesc": "Side menu font colour",
+        "buttonColourDesc": "Button background colour",
+        "buttonFontColourDesc": "Button text colour. TIP: use high contrast vs button background",
+        "fontFamilyDesc": "Font that is displayed in the customer portal",
+        "selectTheThemeColours": "Select the theme colours",
+        "selectedColoursWillBeUsed": "Selected colours will be used in the customer portal"
+      },
+      "validationFE": {
+        "activationFailed": "Activation failed. Please try again",
+        "hasBeenActivatedSuccessfully": "has been activated successfully",
+        "onlyPngAndSvgAllowed": "Only PNG and SVG image files are allowed",
+        "failedToSave": "failed to save",
+        "pleaseTryAgain": "Please try again",
+        "hasBeenSaved": "has been saved successfully",
+        "recommendedImg": "Recommended ( 40px X 40 px) OR ( 160px X 40 px)"
       }
     },
     "validationBE": {
@@ -33391,6 +34335,56 @@
         "pleaseEnterNewStatus": "Please enter a new status name",
         "pleaseEnterNewFault": "Please enter a new fault name",
         "pleaseEnterNewResolution": "Please enter a new resolution name"
+      }
+    },
+    "cmms": {
+      "messages": {
+        "timeRange": "Time range",
+        "customDateRange": "Custom date range",
+        "lastYear": "Last Year",
+        "lastQuarter": "Last Quarter",
+        "last7Days": "Last 7 Days",
+        "next7Days": "Next 7 Days",
+        "nextQuarter": "Next Quarter",
+        "nextYear": "Next Year",
+        "startAndEndDateRequired": "Start and end date are required",
+        "overdueUpToToday": "Overdue up to today",
+        "dueInNext7Days": "Due in next 7 days",
+        "completedInLast7Days": "Completed in last 7 days",
+        "upcomingMaintenanceAcrossAllEquipment": "Upcoming maintenance across all equipment",
+        "upcomingComplianceAcrossAll": "Upcoming compliance across all",
+        "recentActivity": "Recent Activity",
+        "latestRecordCompletionsAndChanges": "Latest record completions and changes",
+        "noMaintenanceJobsFound": "No maintenance jobs found",
+        "noRecentActivityFound": "No recent activity found",
+        "noStatusData": "No status data",
+        "noOpenJobOrdersFound": "No open job orders found",
+        "noCertificationsFound": "No certifications found",
+        "noInspectionsFound": "No inspections found",
+        "noMaintenanceScheduled": "No maintenance scheduled",
+        "statusChangedTo": "Status changed to",
+        "by": "by",
+        "dueToday": "Due today",
+        "justNow": "Just now",
+        "openLinkInNewTab": "Open link in new tab",
+        "dayOverdue": "day overdue",
+        "daysOverdue": "days overdue",
+        "overdueIn": "Overdue in",
+        "day": "day",
+        "days": "days",
+        "minAgo": "Min ago",
+        "minsAgo": "Mins ago",
+        "hourAgo": "Hour ago",
+        "hoursAgo": "Hours ago",
+        "dayAgo": "Day ago",
+        "daysAgo": "Days ago",
+        "sun": "SUN",
+        "mon": "MON",
+        "tue": "TUE",
+        "wed": "WED",
+        "thu": "THU",
+        "fri": "FRI",
+        "sat": "SAT"
       }
     }
   },
