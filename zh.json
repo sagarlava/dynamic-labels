@@ -1146,7 +1146,14 @@
       "serialNumberContain": "序列号只能包含字母和数字。",
       "temporarySerialNumberGenerationFailed": "临时序列号生成失败。请再试一次。",
       "warrantyEndDateMustBeGreater": "保修结束日期必须晚于开始日期。",
-      "warrantyStartDateMustBeEarlier": "保修开始日期应早于结束日期。"
+      "warrantyStartDateMustBeEarlier": "保修开始日期应早于结束日期。",
+      "checklistRecordGeneratedSuccessfully": "检查清单记录已成功生成。",
+      "couldNotRenderQrCodes": "无法生成二维码。",
+      "invalidFileType": "文件类型无效！",
+      "max100Characters": "最多 100 个字符。",
+      "noPermissionToCreateJobOrder": "没有创建工作订单的权限",
+      "onlyPdfDocxJpgAllowed": "仅允许扩展名为 *.pdf、*.docx、*.jpg 的文件。",
+      "onlyLettersNumbersSpacesDashes": "仅允许字母、数字、空格和连字符。"
     },
     "validationBE": {
       "assetIdNotFound": "未找到 ID",
@@ -1505,7 +1512,12 @@
       "youCanCheckOnceOneFilterSelected": "只有在选择至少一个筛选条件后才能勾选此项。所有已筛选的资产将被选中。注意：一次最多只能导出500个资产。",
       "alsoUpdateComponentStatus": "同时更新组件状态",
       "wouldYouAlsoUpdateFields": "您是否还要更新此中的相应字段",
-      "component": "组件"
+      "component": "组件",
+      "setupAutomatedInspectionTracking": "设置自动检查跟踪。记录会按每个计划生成，并在到期日前提醒相关人员。",
+      "expandAnyRowToSeeRecords": "a. 展开任意行以查看其记录；点击“标记完成”以关闭一条",
+      "complianceStatusUpdatesAutomatically": "b. 顶部的合规状态会根据逾期记录自动更新",
+      "useAllRecordsAtTheBottom": "c. 使用底部的“所有记录”在所有类型中搜索、筛选或审计。",
+      "warrantStartDate": "保修开始日期"
     }
   },
   "analytic": {
@@ -6151,7 +6163,11 @@
       "changeOwner": "更改所有者",
       "areYouSureWantToMakeOwner": "您确定要更改所有者吗？",
       "generateJobOrderForThisTask": "将为此任务生成工作单",
-      "selectDateRange": "请选择日期范围"
+      "selectDateRange": "请选择日期范围",
+      "selectDay": "选择日期",
+      "selectStartLocationAndTime": "选择开始地点和时间",
+      "selectTeams": "选择团队",
+      "taskSchedulingMovedToJobScheduler": "任务排程已移至工作订单计划器。任务排程视图将于"
     }
   },
   "site": {
@@ -6616,7 +6632,12 @@
       "pleaseCreateSelect": "请创建/选择一个",
       "defineTheBuilding": "定义建筑结构",
       "defineTheLevels": "定义建筑物的楼层",
-      "defineTheAreas": "定义级别内的区域"
+      "defineTheAreas": "定义级别内的区域",
+      "areasWithSchedulesExportRows": "已有排程的区域会导出这些行，以便您查看或编辑。",
+      "everyAreaGetsOneBlankRow": "每个区域获得一行空白，用于干净地重新设置。",
+      "needFixingBeforeYouCanContinue": "需要修复才能继续 — 或勾选方框以跳过它们。",
+      "selectArea": "选择区域",
+      "selectBlocks": "选择区块"
     }
   },
   "bulkSchedule": {
@@ -6911,7 +6932,9 @@
       "pleaseSelectA": "请选择一个",
       "selectDateRangeRemoveScheduledJobs": "选择日期范围以移除其中的已排程工作",
       "toSearchA": "以搜索",
-      "transferAssignedJobs": "将已指派的工作从一个用户转移到另一个用户"
+      "transferAssignedJobs": "将已指派的工作从一个用户转移到另一个用户",
+      "pleaseSelectCustomerToSearchContract": "请选择客户以搜索合同",
+      "pleaseSelectCustomerToSearchSite": "请选择客户以搜索站点"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "只允许字母和数字",
@@ -6919,7 +6942,8 @@
       "noJobsScheduledFor": "没有为此安排的工作",
       "scheduleToView": "排程后即可在此查看",
       "thisActionWillDelete": "此操作将删除",
-      "withTheStatuses": "状态为“新建”或“已排程”"
+      "withTheStatuses": "状态为“新建”或“已排程”",
+      "jobOrdersGeneratedSuccessfully": "工作订单已成功生成。"
     }
   },
   "salesOrder": {
@@ -10750,7 +10774,9 @@
       "errorSendingEmail": "发送电子邮件时出错",
       "noPdfReceived": "未收到 PDF",
       "failedToGeneratePdf": "生成 PDF 失败",
-      "colorSavedSuccessfully": "颜色已成功保存"
+      "colorSavedSuccessfully": "颜色已成功保存",
+      "failedToGenerateInvoiceInQuickBooks": "在 QuickBooks 中生成发票失败",
+      "recipientEmailRequired": "收件人电子邮件为必填项"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "未找到状态",
@@ -10955,7 +10981,23 @@
       "newJobOrder": "新工单",
       "sitesHierarchy": "站点层级",
       "viewProfile": "查看资料",
-      "selectGrouping": "选择分组"
+      "selectGrouping": "选择分组",
+      "addBriefDescriptionOfReason": "添加生成原因的简短说明",
+      "bulkDownloadForms": "批量下载表单",
+      "confirmDt": "确认 DT",
+      "enterEmailAddresses": "输入电子邮件地址...",
+      "enterRecipientName": "输入收件人姓名",
+      "finlyGettingYourSummary": "请稍候，Finly 正在获取您的摘要",
+      "noOwnerAssigned": "未指定负责人",
+      "removeName": "移除名称",
+      "repeatJobOnThisAsset": "在此资产上重复工作",
+      "requestToCancel": "请求取消",
+      "requestToClose": "请求关闭",
+      "selectAContact": "选择联系人...",
+      "selectARecipient": "选择收件人...",
+      "selectBinToUtilizePartsFrom": "选择用于领用零件的库位",
+      "viewPreviousJobOrder": "查看上一张工作订单",
+      "generateInvoiceForQuickBooks": "为 QuickBooks 生成发票"
     }
   },
   "inventory": {
@@ -14298,7 +14340,13 @@
       "complianceStatus": "顶部的合规状态根据逾期记录自动更新",
       "useAllRecords": "使用底部的'所有记录'进行搜索、筛选或审计所有",
       "sendCompleteNotification": "发送完成通知",
-      "recordingCompletion": "记录完成情况，针对"
+      "recordingCompletion": "记录完成情况，针对",
+      "configureACertification": "1. 配置认证",
+      "clickConfigureCertification": "a. 点击“配置认证”以定义新类型",
+      "chooseHowOftenRecordRepeats": "c. 选择记录应重复的频率 — 每 3、6、12 个月或自定义",
+      "setTheAuthorityStep": "d. 设置机构（例如 TÜV SÜD）以及应通知的人员",
+      "addUpTo3Reminders": "e. 最多添加 3 个提醒（例如在每个到期日前 60、30 和 7 天）",
+      "configureCertificate": "配置证书"
     },
     "validationFE": {
       "recordsAre": "条记录已逾期",
@@ -14422,7 +14470,12 @@
       "complianceStatus": "顶部的合规状态根据逾期记录自动更新",
       "useAllRecords": "使用底部的'所有记录'进行搜索、筛选或审计所有",
       "showing": "显示",
-      "of": "共"
+      "of": "共",
+      "configureAnInspection": "1. 配置检查",
+      "clickConfigureInspection": "a. 点击“配置检查”以定义新类型",
+      "selectTheLinkedChecklist": "c. 选择此检查关联的检查清单",
+      "chooseHowOftenRecordRepeatsStepD": "d. 选择记录应重复的频率 — 每 3、6、12 个月或自定义",
+      "configureInspection": "配置检查"
     },
     "validationFE": {
       "recordsAre": "条记录已逾期",
@@ -17505,7 +17558,8 @@
       "another": "另一个",
       "current": "当前",
       "wazeIsNotInstalled": "Waze 未安装",
-      "googleMapsNotInstalled": "Google 地图未安装"
+      "googleMapsNotInstalled": "Google 地图未安装",
+      "noRecordsAvailableTitle": "没有可用记录"
     },
     "currency": {
       "australianDollar": "AUD",

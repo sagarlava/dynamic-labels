@@ -1146,7 +1146,14 @@
       "serialNumberContain": "Die Seriennummer darf nur Buchstaben und Zahlen enthalten.",
       "temporarySerialNumberGenerationFailed": "Die vorübergehende Seriennummerngenerierung ist fehlgeschlagen. Bitte versuchen Sie es erneut.",
       "warrantyEndDateMustBeGreater": "Das Garantie-Enddatum muss nach dem Startdatum liegen.",
-      "warrantyStartDateMustBeEarlier": "Das Garantie-Startdatum sollte vor dem Enddatum liegen."
+      "warrantyStartDateMustBeEarlier": "Das Garantie-Startdatum sollte vor dem Enddatum liegen.",
+      "checklistRecordGeneratedSuccessfully": "Checklisten-Datensatz wurde erfolgreich erstellt.",
+      "couldNotRenderQrCodes": "QR-Codes konnten nicht dargestellt werden.",
+      "invalidFileType": "Ungültiger Dateityp!",
+      "max100Characters": "Maximal 100 Zeichen.",
+      "noPermissionToCreateJobOrder": "Keine Berechtigung, einen Auftrag zu erstellen",
+      "onlyPdfDocxJpgAllowed": "Nur Dateien mit den Erweiterungen *.pdf, *.docx und *.jpg sind erlaubt.",
+      "onlyLettersNumbersSpacesDashes": "Nur Buchstaben, Zahlen, Leerzeichen und Bindestriche sind erlaubt."
     },
     "validationBE": {
       "assetIdNotFound": "Id nicht gefunden",
@@ -1497,7 +1504,12 @@
       "youCanCheckOnceOneFilterSelected": "Sie können dies nur auswählen, wenn Sie mindestens einen Filter ausgewählt haben. Alle gefilterten Assets werden ausgewählt. Hinweis: Es können jeweils nur 500 Assets exportiert werden.",
       "alsoUpdateComponentStatus": "Komponentenstatus ebenfalls aktualisieren",
       "wouldYouAlsoUpdateFields": "Möchten Sie auch die entsprechenden Felder in diesem aktualisieren",
-      "component": "Komponente"
+      "component": "Komponente",
+      "setupAutomatedInspectionTracking": "Richten Sie die automatische Inspektionsverfolgung ein. Datensätze werden zu jedem Zeitplan erstellt, und Erinnerungen gehen vor den Fälligkeitsterminen an die richtigen Personen.",
+      "expandAnyRowToSeeRecords": "a. Erweitern Sie eine Zeile, um die Datensätze direkt zu sehen; klicken Sie auf „Als abgeschlossen markieren“, um einen zu schließen",
+      "complianceStatusUpdatesAutomatically": "b. Der Compliance-Status oben wird anhand überfälliger Datensätze automatisch aktualisiert",
+      "useAllRecordsAtTheBottom": "c. Verwenden Sie unten „Alle Datensätze“, um über alle Typen zu suchen, zu filtern oder zu prüfen.",
+      "warrantStartDate": "Garantie-Startdatum"
     }
   },
   "analytic": {
@@ -6143,7 +6155,11 @@
       "changeOwner": "Eigentümer ändern",
       "areYouSureWantToMakeOwner": "Sind Sie sicher, dass Sie den Eigentümer ändern möchten?",
       "generateJobOrderForThisTask": "Ein Arbeitsauftrag wird für diese Aufgabe erstellt",
-      "selectDateRange": "Bitte wählen Sie einen Datumsbereich aus"
+      "selectDateRange": "Bitte wählen Sie einen Datumsbereich aus",
+      "selectDay": "Tag auswählen",
+      "selectStartLocationAndTime": "Startort und Uhrzeit auswählen",
+      "selectTeams": "Teams auswählen",
+      "taskSchedulingMovedToJobScheduler": "Die Aufgabenplanung wurde in den Auftragsplaner verschoben. Die Ansicht Aufgabenplan wird entfernt am"
     }
   },
   "site": {
@@ -6608,7 +6624,12 @@
       "pleaseCreateSelect": "Bitte erstellen/wählen Sie ein",
       "defineTheBuilding": "Definieren Sie die Gebäudestruktur",
       "defineTheLevels": "Definieren Sie die Ebenen im Gebäude",
-      "defineTheAreas": "Definieren Sie die Bereiche innerhalb des Levels"
+      "defineTheAreas": "Definieren Sie die Bereiche innerhalb des Levels",
+      "areasWithSchedulesExportRows": "Bereiche, die bereits Pläne haben, exportieren diese Zeilen, damit Sie sie prüfen oder bearbeiten können.",
+      "everyAreaGetsOneBlankRow": "Jeder Bereich erhält eine leere Zeile, für einen sauberen Neustart.",
+      "needFixingBeforeYouCanContinue": "müssen behoben werden, bevor Sie fortfahren können — oder aktivieren Sie das Kontrollkästchen, um sie zu überspringen.",
+      "selectArea": "Bereich auswählen",
+      "selectBlocks": "Blöcke auswählen"
     }
   },
   "bulkSchedule": {
@@ -6903,7 +6924,9 @@
       "pleaseSelectA": "Bitte wählen Sie einen",
       "selectDateRangeRemoveScheduledJobs": "Wählen Sie einen Datumsbereich, um die darin geplanten Aufträge zu entfernen",
       "toSearchA": "um einen zu suchen",
-      "transferAssignedJobs": "Zugewiesene Aufträge von einem Benutzer zu einem anderen übertragen"
+      "transferAssignedJobs": "Zugewiesene Aufträge von einem Benutzer zu einem anderen übertragen",
+      "pleaseSelectCustomerToSearchContract": "Bitte wählen Sie einen Kunden, um einen Vertrag zu suchen",
+      "pleaseSelectCustomerToSearchSite": "Bitte wählen Sie einen Kunden, um einen Standort zu suchen"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Nur Buchstaben und Zahlen sind erlaubt",
@@ -6911,7 +6934,8 @@
       "noJobsScheduledFor": "Keine Aufträge geplant für",
       "scheduleToView": "planen, um sie hier anzuzeigen",
       "thisActionWillDelete": "Diese Aktion löscht",
-      "withTheStatuses": "mit den Status 'Neu' oder 'Geplant'"
+      "withTheStatuses": "mit den Status 'Neu' oder 'Geplant'",
+      "jobOrdersGeneratedSuccessfully": "Aufträge wurden erfolgreich erstellt."
     }
   },
   "salesOrder": {
@@ -10742,7 +10766,9 @@
       "errorSendingEmail": "Fehler beim Senden der E-Mail",
       "noPdfReceived": "Kein PDF erhalten",
       "failedToGeneratePdf": "PDF konnte nicht erstellt werden",
-      "colorSavedSuccessfully": "Farbe erfolgreich gespeichert"
+      "colorSavedSuccessfully": "Farbe erfolgreich gespeichert",
+      "failedToGenerateInvoiceInQuickBooks": "Rechnung in QuickBooks konnte nicht erstellt werden",
+      "recipientEmailRequired": "E-Mail des Empfängers ist erforderlich"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status nicht gefunden",
@@ -10947,7 +10973,23 @@
       "newJobOrder": "Neuer Auftrag",
       "sitesHierarchy": "Hierarchie des Standorts",
       "viewProfile": "Profil anzeigen",
-      "selectGrouping": "Gruppierung auswählen"
+      "selectGrouping": "Gruppierung auswählen",
+      "addBriefDescriptionOfReason": "Fügen Sie eine kurze Beschreibung des Grunds für die Erstellung hinzu",
+      "bulkDownloadForms": "Formulare gesammelt herunterladen",
+      "confirmDt": "DT bestätigen",
+      "enterEmailAddresses": "E-Mail-Adressen eingeben...",
+      "enterRecipientName": "Empfängername eingeben",
+      "finlyGettingYourSummary": "Einen Moment, Finly erstellt Ihre Zusammenfassung",
+      "noOwnerAssigned": "Kein Verantwortlicher zugewiesen",
+      "removeName": "Name entfernen",
+      "repeatJobOnThisAsset": "Auftrag für diese Anlage wiederholen",
+      "requestToCancel": "Stornierung anfordern",
+      "requestToClose": "Abschluss anfordern",
+      "selectAContact": "Kontakt auswählen...",
+      "selectARecipient": "Empfänger auswählen...",
+      "selectBinToUtilizePartsFrom": "Behälter auswählen, aus dem Teile verwendet werden",
+      "viewPreviousJobOrder": "Vorherigen Auftrag anzeigen",
+      "generateInvoiceForQuickBooks": "Rechnung für QuickBooks erstellen"
     }
   },
   "inventory": {
@@ -14290,7 +14332,13 @@
       "complianceStatus": "Der Konformitätsstatus oben wird automatisch basierend auf überfälligen Datensätzen aktualisiert",
       "useAllRecords": "Verwenden Sie 'Alle Datensätze' unten, um alle zu suchen, zu filtern oder zu prüfen",
       "sendCompleteNotification": "Abschlussbenachrichtigung senden",
-      "recordingCompletion": "Abschluss erfassen für"
+      "recordingCompletion": "Abschluss erfassen für",
+      "configureACertification": "1. Eine Zertifizierung konfigurieren",
+      "clickConfigureCertification": "a. Klicken Sie auf „Zertifizierung konfigurieren“, um einen neuen Typ zu definieren",
+      "chooseHowOftenRecordRepeats": "c. Wählen Sie, wie oft der Datensatz wiederholt werden soll — alle 3, 6, 12 Monate oder benutzerdefiniert",
+      "setTheAuthorityStep": "d. Legen Sie die Stelle fest (z. B. TÜV SÜD) und wer benachrichtigt werden soll",
+      "addUpTo3Reminders": "e. Fügen Sie bis zu 3 Erinnerungen hinzu (z. B. 60, 30 und 7 Tage vor jedem Fälligkeitsdatum)",
+      "configureCertificate": "Zertifikat konfigurieren"
     },
     "validationFE": {
       "recordsAre": "Datensätze sind überfällig",
@@ -14414,7 +14462,12 @@
       "complianceStatus": "Der Konformitätsstatus oben wird automatisch basierend auf überfälligen Datensätzen aktualisiert",
       "useAllRecords": "Verwenden Sie 'Alle Datensätze' unten, um alle zu suchen, zu filtern oder zu prüfen",
       "showing": "Anzeigen",
-      "of": "von"
+      "of": "von",
+      "configureAnInspection": "1. Eine Inspektion konfigurieren",
+      "clickConfigureInspection": "a. Klicken Sie auf „Inspektion konfigurieren“, um einen neuen Typ zu definieren",
+      "selectTheLinkedChecklist": "c. Wählen Sie die verknüpfte Checkliste für diese Inspektion",
+      "chooseHowOftenRecordRepeatsStepD": "d. Wählen Sie, wie oft der Datensatz wiederholt werden soll — alle 3, 6, 12 Monate oder benutzerdefiniert",
+      "configureInspection": "Inspektion konfigurieren"
     },
     "validationFE": {
       "recordsAre": "Datensätze sind überfällig",
@@ -17497,7 +17550,8 @@
       "another": "einen anderen",
       "current": "Aktuell",
       "wazeIsNotInstalled": "Waze ist nicht installiert",
-      "googleMapsNotInstalled": "Google Maps ist nicht installiert"
+      "googleMapsNotInstalled": "Google Maps ist nicht installiert",
+      "noRecordsAvailableTitle": "Keine Datensätze verfügbar"
     },
     "currency": {
       "australianDollar": "AUD",

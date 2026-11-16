@@ -1146,7 +1146,14 @@
       "serialNumberContain": "Serial Number must be contain only letters and numbers.",
       "temporarySerialNumberGenerationFailed": "Temporary Serial Number generation failed. Please try again.",
       "warrantyEndDateMustBeGreater": "Warranty end date must be greater than the start date",
-      "warrantyStartDateMustBeEarlier": "Warranty start date should be earlier than the end date"
+      "warrantyStartDateMustBeEarlier": "Warranty start date should be earlier than the end date",
+      "checklistRecordGeneratedSuccessfully": "Checklist record has been generated successfully.",
+      "couldNotRenderQrCodes": "Could not render QR codes.",
+      "invalidFileType": "Invalid File Type!",
+      "max100Characters": "Max 100 characters.",
+      "noPermissionToCreateJobOrder": "No permission to create job order",
+      "onlyPdfDocxJpgAllowed": "Only files with extensions *.pdf, *.docx, *.jpg are allowed.",
+      "onlyLettersNumbersSpacesDashes": "Only letters, numbers, spaces, and dashes are allowed."
     },
     "validationBE": {
       "assetIdNotFound": "Id not found",
@@ -1497,7 +1504,12 @@
       "youCanCheckOnceOneFilterSelected": "You can only check this when you have selected at least one filter. All filtered assets will be selected. Note: Only 500 assets can be exported at a time.",
       "alsoUpdateComponentStatus": "Also update component statuses",
       "wouldYouAlsoUpdateFields": "Would you also like up to update the respective fields in this",
-      "component": "component"
+      "component": "component",
+      "setupAutomatedInspectionTracking": "Set up automated inspection tracking. Records are generated on each schedule, and reminders go to the right people before due dates.",
+      "expandAnyRowToSeeRecords": "a. Expand any row to see its records inline; click “Mark Complete” to close one",
+      "complianceStatusUpdatesAutomatically": "b. The compliance status at the top updates automatically based on overdue records",
+      "useAllRecordsAtTheBottom": "c. Use “All Records” at the bottom to search, filter, or audit across all types.",
+      "warrantStartDate": "Warrant Start Date"
     }
   },
   "analytic": {
@@ -6143,7 +6155,11 @@
       "changeOwner": "Change Owner",
       "areYouSureWantToMakeOwner": "Are you sure you want to change the owner?",
       "generateJobOrderForThisTask": " A Job order will be generated for this task",
-      "selectDateRange": "Please select a date range"
+      "selectDateRange": "Please select a date range",
+      "selectDay": "Select Day",
+      "selectStartLocationAndTime": "Select start location and time",
+      "selectTeams": "Select Teams",
+      "taskSchedulingMovedToJobScheduler": "Task scheduling has moved to the Job Scheduler. The Task Schedule view will be removed on"
     }
   },
   "site": {
@@ -6608,7 +6624,12 @@
       "pleaseCreateSelect": "Please create/select a",
       "defineTheBuilding": "Define the building structure",
       "defineTheLevels": "Define the levels in the building",
-      "defineTheAreas": "Define the areas within the level"
+      "defineTheAreas": "Define the areas within the level",
+      "areasWithSchedulesExportRows": "Areas that already have schedules export those rows so you can review or edit them.",
+      "everyAreaGetsOneBlankRow": "Every area gets one blank row, for a clean re-set.",
+      "needFixingBeforeYouCanContinue": "need fixing before you can continue — or check the box to skip them.",
+      "selectArea": "Select Area",
+      "selectBlocks": "Select Blocks"
     }
   },
   "bulkSchedule": {
@@ -6903,7 +6924,9 @@
       "pleaseSelectA": "Please select a",
       "toSearchA": "to search for a",
       "transferAssignedJobs": "Transfer assigned jobs from one user to another",
-      "bulkReAssignJobs": "Bulk Re-Assign Jobs for"
+      "bulkReAssignJobs": "Bulk Re-Assign Jobs for",
+      "pleaseSelectCustomerToSearchContract": "Please select a customer to search for a contract",
+      "pleaseSelectCustomerToSearchSite": "Please select a customer to search for a site"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Only alphabets and numbers are allowed",
@@ -6911,7 +6934,8 @@
       "scheduleToView": "schedule to view them here",
       "thisActionWillDelete": "This action will delete",
       "withTheStatuses": "with the 'New' or 'Scheduled' statuses",
-      "haveBeenGeneratedSuccessfully": "have been generated successfully"
+      "haveBeenGeneratedSuccessfully": "have been generated successfully",
+      "jobOrdersGeneratedSuccessfully": "Job Orders have been generated successfully."
     }
   },
   "salesOrder": {
@@ -10742,7 +10766,9 @@
       "errorSendingEmail": "Error sending email",
       "noPdfReceived": "No PDF received",
       "failedToGeneratePdf": "Failed to generate PDF",
-      "colorSavedSuccessfully": "Color saved successfully"
+      "colorSavedSuccessfully": "Color saved successfully",
+      "failedToGenerateInvoiceInQuickBooks": "Failed to generate invoice in QuickBooks",
+      "recipientEmailRequired": "Recipient email is required"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status Not Found",
@@ -10947,7 +10973,23 @@
       "newJobOrder": "New Job Order",
       "sitesHierarchy": "Site's Hierarchy",
       "viewProfile": "View Profile",
-      "selectGrouping": "Select Grouping"
+      "selectGrouping": "Select Grouping",
+      "addBriefDescriptionOfReason": "Add a brief description of the reason for generation",
+      "bulkDownloadForms": "Bulk Download Forms",
+      "confirmDt": "Confirm DT",
+      "enterEmailAddresses": "Enter email addresses...",
+      "enterRecipientName": "Enter Recipient Name",
+      "finlyGettingYourSummary": "Just a second, Finly is getting your summary",
+      "noOwnerAssigned": "No Owner Assigned",
+      "removeName": "Remove name",
+      "repeatJobOnThisAsset": "Repeat job on this asset",
+      "requestToCancel": "Request to Cancel",
+      "requestToClose": "Request to Close",
+      "selectAContact": "Select a contact...",
+      "selectARecipient": "Select a recipient...",
+      "selectBinToUtilizePartsFrom": "Select Bin to Utilize Parts From",
+      "viewPreviousJobOrder": "View previous job order",
+      "generateInvoiceForQuickBooks": "Generate Invoice for QuickBooks"
     }
   },
   "inventory": {
@@ -14290,7 +14332,13 @@
       "complianceStatus": "The compliance status at the top updates automatically based on overdue records",
       "useAllRecords": "Use “All Records” at the bottom to search, filter, or audit across all",
       "sendCompleteNotification": "Send a completion notification",
-      "recordingCompletion": "Recording completion for"
+      "recordingCompletion": "Recording completion for",
+      "configureACertification": "1. Configure a certification",
+      "clickConfigureCertification": "a. Click \"Configure Certification\" to define a new type",
+      "chooseHowOftenRecordRepeats": "c. Choose how often the record should repeat — every 3, 6, 12 months, or custom",
+      "setTheAuthorityStep": "d. Set the authority (e.g., TÜV SÜD) and who should be notified",
+      "addUpTo3Reminders": "e. Add up to 3 reminders (e.g., 60, 30, and 7 days before each due date)",
+      "configureCertificate": "Configure Certificate"
     },
     "validationFE": {
       "recordsAre": "records are overdue",
@@ -14414,7 +14462,12 @@
       "complianceStatus": "The compliance status at the top updates automatically based on overdue records",
       "useAllRecords": "Use “All Records” at the bottom to search, filter, or audit across all",
       "showing": "Use “All Records” at the bottom to search, filter, or audit across all",
-      "of": "Use “All Records” at the bottom to search, filter, or audit across all"
+      "of": "Use “All Records” at the bottom to search, filter, or audit across all",
+      "configureAnInspection": "1. Configure an inspection",
+      "clickConfigureInspection": "a. Click \"Configure Inspection\" to define a new type",
+      "selectTheLinkedChecklist": "c. Select the linked checklist for this inspection",
+      "chooseHowOftenRecordRepeatsStepD": "d. Choose how often the record should repeat — every 3, 6, 12 months, or custom",
+      "configureInspection": "Configure Inspection"
     },
     "validationFE": {
       "recordsAre": "records are overdue",
@@ -17497,7 +17550,8 @@
       "current": "Current",
       "another": "another",
       "wazeIsNotInstalled": "Waze is not installed",
-      "googleMapsNotInstalled": "Google Maps is not installed"
+      "googleMapsNotInstalled": "Google Maps is not installed",
+      "noRecordsAvailableTitle": "No Records Available"
     },
     "currency": {
       "australianDollar": "AUD",

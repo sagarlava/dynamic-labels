@@ -1146,7 +1146,14 @@
       "serialNumberContain": "Nombor Siri hanya boleh mengandungi huruf dan nombor.",
       "temporarySerialNumberGenerationFailed": "Penjanaan Nombor Siri Sementara gagal. Sila cuba lagi.",
       "warrantyEndDateMustBeGreater": "Tarikh tamat waranti mesti melebihi tarikh mula.",
-      "warrantyStartDateMustBeEarlier": "Tarikh mula waranti harus lebih awal daripada tarikh tamat."
+      "warrantyStartDateMustBeEarlier": "Tarikh mula waranti harus lebih awal daripada tarikh tamat.",
+      "checklistRecordGeneratedSuccessfully": "Rekod senarai semak berjaya dijana.",
+      "couldNotRenderQrCodes": "Kod QR tidak dapat dipaparkan.",
+      "invalidFileType": "Jenis fail tidak sah!",
+      "max100Characters": "Maksimum 100 aksara.",
+      "noPermissionToCreateJobOrder": "Tiada kebenaran untuk mencipta tempahan kerja",
+      "onlyPdfDocxJpgAllowed": "Hanya fail dengan sambungan *.pdf, *.docx, *.jpg dibenarkan.",
+      "onlyLettersNumbersSpacesDashes": "Hanya huruf, nombor, ruang dan sengkang dibenarkan."
     },
     "validationBE": {
       "assetIdNotFound": "ID tidak dijumpai",
@@ -1497,7 +1504,12 @@
       "youCanCheckOnceOneFilterSelected": "Anda hanya boleh semak ini apabila anda telah memilih sekurang-kurangnya satu penapis. Semua aset yang ditapis akan dipilih. Nota: Hanya 500 aset boleh dieksport pada satu masa.",
       "alsoUpdateComponentStatus": "Juga kemas kini status komponen",
       "wouldYouAlsoUpdateFields": "Adakah anda juga mahu mengemas kini medan berkaitan dalam",
-      "component": "komponen"
+      "component": "komponen",
+      "setupAutomatedInspectionTracking": "Sediakan penjejakan pemeriksaan automatik. Rekod dijana pada setiap jadual, dan peringatan dihantar kepada orang yang betul sebelum tarikh tamat.",
+      "expandAnyRowToSeeRecords": "a. Kembangkan mana-mana baris untuk melihat rekodnya; klik “Tandakan Selesai” untuk menutup satu",
+      "complianceStatusUpdatesAutomatically": "b. Status pematuhan di atas dikemas kini secara automatik berdasarkan rekod tertunggak",
+      "useAllRecordsAtTheBottom": "c. Gunakan “Semua Rekod” di bawah untuk mencari, menapis atau mengaudit semua jenis.",
+      "warrantStartDate": "Tarikh mula waranti"
     }
   },
   "analytic": {
@@ -6143,7 +6155,11 @@
       "changeOwner": "Tukar pemilik",
       "areYouSureWantToMakeOwner": "Adakah anda pasti mahu menukar pemilik?",
       "generateJobOrderForThisTask": "Pesanan kerja akan dijana untuk tugas ini",
-      "selectDateRange": "Pilih Julat Tarikh"
+      "selectDateRange": "Pilih Julat Tarikh",
+      "selectDay": "Pilih Hari",
+      "selectStartLocationAndTime": "Pilih lokasi dan masa mula",
+      "selectTeams": "Pilih Pasukan",
+      "taskSchedulingMovedToJobScheduler": "Penjadualan tugas telah dipindahkan ke Penjadual Kerja. Paparan Jadual Tugas akan dialih keluar pada"
     }
   },
   "site": {
@@ -6608,7 +6624,12 @@
       "pleaseCreateSelect": "Sila buat/pilih a",
       "defineTheBuilding": "Tentukan struktur bangunan",
       "defineTheLevels": "Tentukan tahap dalam bangunan",
-      "defineTheAreas": "Tentukan kawasan dalam tahap"
+      "defineTheAreas": "Tentukan kawasan dalam tahap",
+      "areasWithSchedulesExportRows": "Kawasan yang sudah mempunyai jadual mengeksport baris tersebut supaya anda boleh menyemak atau mengeditnya.",
+      "everyAreaGetsOneBlankRow": "Setiap kawasan mendapat satu baris kosong, untuk tetapan semula yang bersih.",
+      "needFixingBeforeYouCanContinue": "perlu dibetulkan sebelum anda boleh meneruskan — atau tandakan kotak untuk melangkauinya.",
+      "selectArea": "Pilih Kawasan",
+      "selectBlocks": "Pilih Blok"
     }
   },
   "bulkSchedule": {
@@ -6903,7 +6924,9 @@
       "pleaseSelectA": "Sila pilih",
       "selectDateRangeRemoveScheduledJobs": "Pilih julat tarikh untuk membuang kerja berjadual di dalamnya",
       "toSearchA": "untuk mencari",
-      "transferAssignedJobs": "Pindahkan kerja yang ditugaskan dari satu pengguna ke pengguna lain"
+      "transferAssignedJobs": "Pindahkan kerja yang ditugaskan dari satu pengguna ke pengguna lain",
+      "pleaseSelectCustomerToSearchContract": "Sila pilih pelanggan untuk mencari kontrak",
+      "pleaseSelectCustomerToSearchSite": "Sila pilih pelanggan untuk mencari tapak"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Hanya abjad dan nombor dibenarkan",
@@ -6911,7 +6934,8 @@
       "noJobsScheduledFor": "Tiada kerja dijadualkan untuk",
       "scheduleToView": "jadualkan untuk melihatnya di sini",
       "thisActionWillDelete": "Tindakan ini akan memadam",
-      "withTheStatuses": "dengan status 'Baharu' atau 'Dijadualkan'"
+      "withTheStatuses": "dengan status 'Baharu' atau 'Dijadualkan'",
+      "jobOrdersGeneratedSuccessfully": "Tempahan kerja telah berjaya dijana."
     }
   },
   "salesOrder": {
@@ -10742,7 +10766,9 @@
       "errorSendingEmail": "Ralat menghantar e-mel",
       "noPdfReceived": "Tiada PDF diterima",
       "failedToGeneratePdf": "Gagal menjana PDF",
-      "colorSavedSuccessfully": "Warna berjaya disimpan"
+      "colorSavedSuccessfully": "Warna berjaya disimpan",
+      "failedToGenerateInvoiceInQuickBooks": "Gagal menjana invois dalam QuickBooks",
+      "recipientEmailRequired": "E-mel penerima diperlukan"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Status Tidak Dijumpai",
@@ -10947,7 +10973,23 @@
       "newJobOrder": "Pesanan kerja baharu",
       "sitesHierarchy": "Hierarki tapak",
       "viewProfile": "Lihat profil",
-      "selectGrouping": "Pilih pengumpulan"
+      "selectGrouping": "Pilih pengumpulan",
+      "addBriefDescriptionOfReason": "Tambah penerangan ringkas tentang sebab penjanaan",
+      "bulkDownloadForms": "Muat Turun Borang Pukal",
+      "confirmDt": "Sahkan DT",
+      "enterEmailAddresses": "Masukkan alamat e-mel...",
+      "enterRecipientName": "Masukkan nama penerima",
+      "finlyGettingYourSummary": "Sebentar, Finly sedang menyediakan ringkasan anda",
+      "noOwnerAssigned": "Tiada pemilik ditetapkan",
+      "removeName": "Buang nama",
+      "repeatJobOnThisAsset": "Ulang kerja pada aset ini",
+      "requestToCancel": "Mohon untuk Batal",
+      "requestToClose": "Mohon untuk Tutup",
+      "selectAContact": "Pilih kenalan...",
+      "selectARecipient": "Pilih penerima...",
+      "selectBinToUtilizePartsFrom": "Pilih tong untuk menggunakan alat ganti",
+      "viewPreviousJobOrder": "Lihat tempahan kerja sebelumnya",
+      "generateInvoiceForQuickBooks": "Jana Invois untuk QuickBooks"
     }
   },
   "inventory": {
@@ -14290,7 +14332,13 @@
       "complianceStatus": "Status pematuhan di bahagian atas dikemas kini secara automatik berdasarkan rekod yang tertunggak",
       "useAllRecords": "Gunakan 'Semua Rekod' di bahagian bawah untuk mencari, menapis, atau mengaudit semua",
       "sendCompleteNotification": "Hantar pemberitahuan penyelesaian",
-      "recordingCompletion": "Merekod penyelesaian untuk"
+      "recordingCompletion": "Merekod penyelesaian untuk",
+      "configureACertification": "1. Konfigurasikan pensijilan",
+      "clickConfigureCertification": "a. Klik \"Konfigurasi Pensijilan\" untuk mentakrif jenis baharu",
+      "chooseHowOftenRecordRepeats": "c. Pilih kekerapan rekod perlu diulang — setiap 3, 6, 12 bulan, atau tersuai",
+      "setTheAuthorityStep": "d. Tetapkan pihak berkuasa (cth., TÜV SÜD) dan siapa yang perlu dimaklumkan",
+      "addUpTo3Reminders": "e. Tambah sehingga 3 peringatan (cth., 60, 30 dan 7 hari sebelum setiap tarikh tamat)",
+      "configureCertificate": "Konfigurasi Sijil"
     },
     "validationFE": {
       "recordsAre": "rekod tertunggak",
@@ -14414,7 +14462,12 @@
       "complianceStatus": "Status pematuhan di bahagian atas dikemas kini secara automatik berdasarkan rekod yang tertunggak",
       "useAllRecords": "Gunakan 'Semua Rekod' di bahagian bawah untuk mencari, menapis, atau mengaudit semua",
       "showing": "Menunjukkan",
-      "of": "daripada"
+      "of": "daripada",
+      "configureAnInspection": "1. Konfigurasikan pemeriksaan",
+      "clickConfigureInspection": "a. Klik \"Konfigurasi Pemeriksaan\" untuk mentakrif jenis baharu",
+      "selectTheLinkedChecklist": "c. Pilih senarai semak yang dipautkan untuk pemeriksaan ini",
+      "chooseHowOftenRecordRepeatsStepD": "d. Pilih kekerapan rekod perlu diulang — setiap 3, 6, 12 bulan, atau tersuai",
+      "configureInspection": "Konfigurasi Pemeriksaan"
     },
     "validationFE": {
       "recordsAre": "rekod tertunggak",
@@ -17497,7 +17550,8 @@
       "another": "satu lagi",
       "current": "Semasa",
       "wazeIsNotInstalled": "Waze tidak dipasang",
-      "googleMapsNotInstalled": "Google Maps tidak dipasang"
+      "googleMapsNotInstalled": "Google Maps tidak dipasang",
+      "noRecordsAvailableTitle": "Tiada rekod tersedia"
     },
     "currency": {
       "australianDollar": "AUD",

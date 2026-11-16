@@ -1146,7 +1146,14 @@
       "serialNumberContain": "Le numéro de série doit contenir uniquement des lettres et des chiffres.",
       "temporarySerialNumberGenerationFailed": "La génération du numéro de série temporaire a échoué. Veuillez réessayer.",
       "warrantyEndDateMustBeGreater": "La date de fin de garantie doit être supérieure à la date de début",
-      "warrantyStartDateMustBeEarlier": "La date de début de la garantie doit être antérieure à la date de fin"
+      "warrantyStartDateMustBeEarlier": "La date de début de la garantie doit être antérieure à la date de fin",
+      "checklistRecordGeneratedSuccessfully": "L'enregistrement de la liste de contrôle a été généré avec succès.",
+      "couldNotRenderQrCodes": "Impossible d'afficher les codes QR.",
+      "invalidFileType": "Type de fichier non valide !",
+      "max100Characters": "100 caractères maximum.",
+      "noPermissionToCreateJobOrder": "Aucune autorisation pour créer un ordre de travail",
+      "onlyPdfDocxJpgAllowed": "Seuls les fichiers avec les extensions *.pdf, *.docx et *.jpg sont autorisés.",
+      "onlyLettersNumbersSpacesDashes": "Seuls les lettres, chiffres, espaces et tirets sont autorisés."
     },
     "validationBE": {
       "assetIdNotFound": "ID introuvable",
@@ -1497,7 +1504,12 @@
       "youCanCheckOnceOneFilterSelected": "Vous ne pouvez vérifier cela que lorsque vous avez sélectionné au moins un filtre. Tous les actifs filtrés seront sélectionnés. Remarque : Seuls 500 actifs peuvent être exportés à la fois.",
       "alsoUpdateComponentStatus": "Mettre également à jour les statuts des composants",
       "wouldYouAlsoUpdateFields": "Souhaitez-vous également mettre à jour les champs respectifs dans ce",
-      "component": "composant"
+      "component": "composant",
+      "setupAutomatedInspectionTracking": "Configurez le suivi automatique des inspections. Les enregistrements sont générés à chaque planification et les rappels sont envoyés aux bonnes personnes avant les échéances.",
+      "expandAnyRowToSeeRecords": "a. Développez une ligne pour voir ses enregistrements ; cliquez sur « Marquer comme terminé » pour en clôturer un",
+      "complianceStatusUpdatesAutomatically": "b. Le statut de conformité en haut se met à jour automatiquement selon les enregistrements en retard",
+      "useAllRecordsAtTheBottom": "c. Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les types.",
+      "warrantStartDate": "Date de début de garantie"
     }
   },
   "analytic": {
@@ -6143,7 +6155,11 @@
       "changeOwner": "Changer de propriétaire",
       "areYouSureWantToMakeOwner": "Êtes-vous sûr de vouloir changer de propriétaire ?",
       "generateJobOrderForThisTask": "Une commande de travail sera générée pour cette tâche",
-      "selectDateRange": "Veuillez sélectionner une plage de dates"
+      "selectDateRange": "Veuillez sélectionner une plage de dates",
+      "selectDay": "Sélectionner le jour",
+      "selectStartLocationAndTime": "Sélectionnez le lieu et l'heure de début",
+      "selectTeams": "Sélectionner les équipes",
+      "taskSchedulingMovedToJobScheduler": "La planification des tâches a été déplacée vers le planificateur d'ordres de travail. La vue Planification des tâches sera retirée le"
     }
   },
   "site": {
@@ -6608,7 +6624,12 @@
       "pleaseCreateSelect": "Veuillez créer/sélectionner un",
       "defineTheBuilding": "Définir la structure du bâtiment",
       "defineTheLevels": "Définir les niveaux dans le bâtiment",
-      "defineTheAreas": "Définir les zones au sein du niveau"
+      "defineTheAreas": "Définir les zones au sein du niveau",
+      "areasWithSchedulesExportRows": "Les zones qui ont déjà des planifications exportent ces lignes pour que vous puissiez les consulter ou les modifier.",
+      "everyAreaGetsOneBlankRow": "Chaque zone reçoit une ligne vide, pour une remise à zéro propre.",
+      "needFixingBeforeYouCanContinue": "doivent être corrigées avant de pouvoir continuer — ou cochez la case pour les ignorer.",
+      "selectArea": "Sélectionner la zone",
+      "selectBlocks": "Sélectionner les blocs"
     }
   },
   "bulkSchedule": {
@@ -6903,7 +6924,9 @@
       "pleaseSelectA": "Veuillez sélectionner un",
       "selectDateRangeRemoveScheduledJobs": "Sélectionnez une plage de dates pour supprimer les travaux planifiés qu’elle contient",
       "toSearchA": "pour rechercher un",
-      "transferAssignedJobs": "Transférer les travaux assignés d’un utilisateur à un autre"
+      "transferAssignedJobs": "Transférer les travaux assignés d’un utilisateur à un autre",
+      "pleaseSelectCustomerToSearchContract": "Veuillez sélectionner un client pour rechercher un contrat",
+      "pleaseSelectCustomerToSearchSite": "Veuillez sélectionner un client pour rechercher un site"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Seuls les lettres et les chiffres sont autorisés",
@@ -6911,7 +6934,8 @@
       "noJobsScheduledFor": "Aucun travail planifié pour",
       "scheduleToView": "planifiez pour les voir ici",
       "thisActionWillDelete": "Cette action supprimera",
-      "withTheStatuses": "avec les statuts « Nouveau » ou « Planifié »"
+      "withTheStatuses": "avec les statuts « Nouveau » ou « Planifié »",
+      "jobOrdersGeneratedSuccessfully": "Les ordres de travail ont été générés avec succès."
     }
   },
   "salesOrder": {
@@ -10742,7 +10766,9 @@
       "errorSendingEmail": "Erreur lors de l'envoi de l'e-mail",
       "noPdfReceived": "Aucun PDF reçu",
       "failedToGeneratePdf": "Échec de la génération du PDF",
-      "colorSavedSuccessfully": "Couleur enregistrée avec succès"
+      "colorSavedSuccessfully": "Couleur enregistrée avec succès",
+      "failedToGenerateInvoiceInQuickBooks": "Échec de la génération de la facture dans QuickBooks",
+      "recipientEmailRequired": "L'e-mail du destinataire est obligatoire"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Statut introuvable",
@@ -10947,7 +10973,23 @@
       "newJobOrder": "Nouvel ordre de travail",
       "sitesHierarchy": "Hiérarchie du site",
       "viewProfile": "Voir le profil",
-      "selectGrouping": "Sélectionner le regroupement"
+      "selectGrouping": "Sélectionner le regroupement",
+      "addBriefDescriptionOfReason": "Ajoutez une brève description du motif de génération",
+      "bulkDownloadForms": "Téléchargement groupé des formulaires",
+      "confirmDt": "Confirmer DT",
+      "enterEmailAddresses": "Saisissez des adresses e-mail...",
+      "enterRecipientName": "Saisissez le nom du destinataire",
+      "finlyGettingYourSummary": "Un instant, Finly prépare votre résumé",
+      "noOwnerAssigned": "Aucun responsable assigné",
+      "removeName": "Supprimer le nom",
+      "repeatJobOnThisAsset": "Répéter le travail sur cet actif",
+      "requestToCancel": "Demande d'annulation",
+      "requestToClose": "Demande de clôture",
+      "selectAContact": "Sélectionnez un contact...",
+      "selectARecipient": "Sélectionnez un destinataire...",
+      "selectBinToUtilizePartsFrom": "Sélectionner le bac d'où utiliser les pièces",
+      "viewPreviousJobOrder": "Voir l'ordre de travail précédent",
+      "generateInvoiceForQuickBooks": "Générer la facture pour QuickBooks"
     }
   },
   "inventory": {
@@ -14290,7 +14332,13 @@
       "complianceStatus": "Le statut de conformité en haut est mis à jour automatiquement en fonction des enregistrements en retard",
       "useAllRecords": "Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les enregistrements.",
       "sendCompleteNotification": "Envoyer une notification d'achèvement",
-      "recordingCompletion": "Fin de l'enregistrement pour"
+      "recordingCompletion": "Fin de l'enregistrement pour",
+      "configureACertification": "1. Configurer une certification",
+      "clickConfigureCertification": "a. Cliquez sur « Configurer la certification » pour définir un nouveau type",
+      "chooseHowOftenRecordRepeats": "c. Choisissez la fréquence de répétition de l'enregistrement — tous les 3, 6, 12 mois ou personnalisé",
+      "setTheAuthorityStep": "d. Définissez l'autorité (p. ex. TÜV SÜD) et qui doit être notifié",
+      "addUpTo3Reminders": "e. Ajoutez jusqu'à 3 rappels (p. ex. 60, 30 et 7 jours avant chaque échéance)",
+      "configureCertificate": "Configurer le certificat"
     },
     "validationFE": {
       "recordsAre": "les enregistrements sont en retard",
@@ -14414,7 +14462,12 @@
       "complianceStatus": "Le statut de conformité en haut est mis à jour automatiquement en fonction des enregistrements en retard",
       "useAllRecords": "Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les enregistrements.",
       "showing": "Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les enregistrements.",
-      "of": "Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les enregistrements."
+      "of": "Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les enregistrements.",
+      "configureAnInspection": "1. Configurer une inspection",
+      "clickConfigureInspection": "a. Cliquez sur « Configurer l'inspection » pour définir un nouveau type",
+      "selectTheLinkedChecklist": "c. Sélectionnez la liste de contrôle liée à cette inspection",
+      "chooseHowOftenRecordRepeatsStepD": "d. Choisissez la fréquence de répétition de l'enregistrement — tous les 3, 6, 12 mois ou personnalisé",
+      "configureInspection": "Configurer l'inspection"
     },
     "validationFE": {
       "recordsAre": "les enregistrements sont en retard",
@@ -17497,7 +17550,8 @@
       "another": "un autre",
       "current": "Actuel",
       "wazeIsNotInstalled": "Waze n’est pas installé",
-      "googleMapsNotInstalled": "Google Maps n’est pas installé"
+      "googleMapsNotInstalled": "Google Maps n’est pas installé",
+      "noRecordsAvailableTitle": "Aucun enregistrement disponible"
     },
     "currency": {
       "australianDollar": "EUR",

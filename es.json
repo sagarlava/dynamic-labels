@@ -1146,7 +1146,14 @@
       "serialNumberContain": "El número de serie solo debe contener letras y números.",
       "temporarySerialNumberGenerationFailed": "La generación del número de serie temporal ha fallado. Por favor, inténtelo de nuevo.",
       "warrantyEndDateMustBeGreater": "La fecha de fin de la garantía debe ser posterior a la fecha de inicio.",
-      "warrantyStartDateMustBeEarlier": "La fecha de inicio de la garantía debe ser anterior a la fecha de fin."
+      "warrantyStartDateMustBeEarlier": "La fecha de inicio de la garantía debe ser anterior a la fecha de fin.",
+      "checklistRecordGeneratedSuccessfully": "El registro de la lista de verificación se ha generado correctamente.",
+      "couldNotRenderQrCodes": "No se pudieron generar los códigos QR.",
+      "invalidFileType": "¡Tipo de archivo no válido!",
+      "max100Characters": "Máximo 100 caracteres.",
+      "noPermissionToCreateJobOrder": "Sin permiso para crear una orden de trabajo",
+      "onlyPdfDocxJpgAllowed": "Solo se permiten archivos con las extensiones *.pdf, *.docx y *.jpg.",
+      "onlyLettersNumbersSpacesDashes": "Solo se permiten letras, números, espacios y guiones."
     },
     "validationBE": {
       "assetIdNotFound": "ID no encontrado",
@@ -1497,7 +1504,12 @@
       "youCanCheckOnceOneFilterSelected": "Solo puedes marcar esto cuando hayas seleccionado al menos un filtro. Todos los activos filtrados serán seleccionados. Nota: Solo se pueden exportar 500 activos a la vez.",
       "alsoUpdateComponentStatus": "También actualizar los estados de los componentes",
       "wouldYouAlsoUpdateFields": "¿También desea actualizar los campos correspondientes en este",
-      "component": "componente"
+      "component": "componente",
+      "setupAutomatedInspectionTracking": "Configure el seguimiento automático de inspecciones. Los registros se generan en cada programación y los recordatorios se envían a las personas correctas antes de las fechas de vencimiento.",
+      "expandAnyRowToSeeRecords": "a. Expanda cualquier fila para ver sus registros; haga clic en «Marcar como completado» para cerrar uno",
+      "complianceStatusUpdatesAutomatically": "b. El estado de cumplimiento de la parte superior se actualiza automáticamente según los registros vencidos",
+      "useAllRecordsAtTheBottom": "c. Use «Todos los registros» en la parte inferior para buscar, filtrar o auditar en todos los tipos.",
+      "warrantStartDate": "Fecha de inicio de la garantía"
     }
   },
   "analytic": {
@@ -6143,7 +6155,11 @@
       "changeOwner": "Cambiar propietario",
       "areYouSureWantToMakeOwner": "¿Estás seguro de que deseas cambiar al propietario?",
       "generateJobOrderForThisTask": "Se generará una orden de trabajo para esta tarea",
-      "selectDateRange": "Seleccionar rango de fechas"
+      "selectDateRange": "Seleccionar rango de fechas",
+      "selectDay": "Seleccionar día",
+      "selectStartLocationAndTime": "Seleccione la ubicación y la hora de inicio",
+      "selectTeams": "Seleccionar equipos",
+      "taskSchedulingMovedToJobScheduler": "La programación de tareas se ha trasladado al planificador de órdenes de trabajo. La vista de programación de tareas se eliminará el"
     }
   },
   "site": {
@@ -6608,7 +6624,12 @@
       "pleaseCreateSelect": "Por favor cree/seleccione un",
       "defineTheBuilding": "Definir la estructura del edificio.",
       "defineTheLevels": "Definir los niveles en el edificio.",
-      "defineTheAreas": "Definir las áreas dentro del nivel."
+      "defineTheAreas": "Definir las áreas dentro del nivel.",
+      "areasWithSchedulesExportRows": "Las áreas que ya tienen programaciones exportan esas filas para que pueda revisarlas o editarlas.",
+      "everyAreaGetsOneBlankRow": "Cada área obtiene una fila en blanco, para un reinicio limpio.",
+      "needFixingBeforeYouCanContinue": "deben corregirse antes de poder continuar — o marque la casilla para omitirlos.",
+      "selectArea": "Seleccionar área",
+      "selectBlocks": "Seleccionar bloques"
     }
   },
   "bulkSchedule": {
@@ -6903,7 +6924,9 @@
       "pleaseSelectA": "Seleccione un",
       "selectDateRangeRemoveScheduledJobs": "Seleccione un rango de fechas para eliminar los trabajos programados dentro de él",
       "toSearchA": "para buscar un",
-      "transferAssignedJobs": "Transferir trabajos asignados de un usuario a otro"
+      "transferAssignedJobs": "Transferir trabajos asignados de un usuario a otro",
+      "pleaseSelectCustomerToSearchContract": "Seleccione un cliente para buscar un contrato",
+      "pleaseSelectCustomerToSearchSite": "Seleccione un cliente para buscar un sitio"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Solo se permiten letras y números",
@@ -6911,7 +6934,8 @@
       "noJobsScheduledFor": "No hay trabajos programados para",
       "scheduleToView": "programe para verlos aquí",
       "thisActionWillDelete": "Esta acción eliminará",
-      "withTheStatuses": "con los estados 'Nuevo' o 'Programado'"
+      "withTheStatuses": "con los estados 'Nuevo' o 'Programado'",
+      "jobOrdersGeneratedSuccessfully": "Las órdenes de trabajo se han generado correctamente."
     }
   },
   "salesOrder": {
@@ -10743,7 +10767,9 @@
       "errorSendingEmail": "Error al enviar el correo",
       "noPdfReceived": "No se recibió ningún PDF",
       "failedToGeneratePdf": "No se pudo generar el PDF",
-      "colorSavedSuccessfully": "Color guardado correctamente"
+      "colorSavedSuccessfully": "Color guardado correctamente",
+      "failedToGenerateInvoiceInQuickBooks": "No se pudo generar la factura en QuickBooks",
+      "recipientEmailRequired": "El correo del destinatario es obligatorio"
     },
     "validationBE": {
       "jobOrderStatusNotFound": "Estado No Encontrado",
@@ -10948,7 +10974,23 @@
       "newJobOrder": "Nueva orden de trabajo",
       "sitesHierarchy": "Jerarquía del sitio",
       "viewProfile": "Ver perfil",
-      "selectGrouping": "Seleccionar agrupación"
+      "selectGrouping": "Seleccionar agrupación",
+      "addBriefDescriptionOfReason": "Agregue una breve descripción del motivo de la generación",
+      "bulkDownloadForms": "Descarga masiva de formularios",
+      "confirmDt": "Confirmar DT",
+      "enterEmailAddresses": "Introduzca direcciones de correo...",
+      "enterRecipientName": "Introduzca el nombre del destinatario",
+      "finlyGettingYourSummary": "Un momento, Finly está preparando su resumen",
+      "noOwnerAssigned": "Sin responsable asignado",
+      "removeName": "Quitar nombre",
+      "repeatJobOnThisAsset": "Repetir trabajo en este activo",
+      "requestToCancel": "Solicitud de cancelación",
+      "requestToClose": "Solicitud de cierre",
+      "selectAContact": "Seleccione un contacto...",
+      "selectARecipient": "Seleccione un destinatario...",
+      "selectBinToUtilizePartsFrom": "Seleccionar contenedor del que utilizar piezas",
+      "viewPreviousJobOrder": "Ver orden de trabajo anterior",
+      "generateInvoiceForQuickBooks": "Generar factura para QuickBooks"
     }
   },
   "inventory": {
@@ -14291,7 +14333,13 @@
       "complianceStatus": "El estado de cumplimiento en la parte superior se actualiza automáticamente según los registros vencidos",
       "useAllRecords": "Use 'Todos los registros' en la parte inferior para buscar, filtrar o auditar todos los",
       "sendCompleteNotification": "Enviar notificación de finalización",
-      "recordingCompletion": "Registrando finalización para"
+      "recordingCompletion": "Registrando finalización para",
+      "configureACertification": "1. Configurar una certificación",
+      "clickConfigureCertification": "a. Haga clic en «Configurar certificación» para definir un nuevo tipo",
+      "chooseHowOftenRecordRepeats": "c. Elija con qué frecuencia debe repetirse el registro — cada 3, 6, 12 meses o personalizado",
+      "setTheAuthorityStep": "d. Establezca la autoridad (p. ej., TÜV SÜD) y quién debe ser notificado",
+      "addUpTo3Reminders": "e. Agregue hasta 3 recordatorios (p. ej., 60, 30 y 7 días antes de cada fecha de vencimiento)",
+      "configureCertificate": "Configurar certificado"
     },
     "validationFE": {
       "recordsAre": "registros están vencidos",
@@ -14415,7 +14463,12 @@
       "complianceStatus": "El estado de cumplimiento en la parte superior se actualiza automáticamente según los registros vencidos",
       "useAllRecords": "Use 'Todos los registros' en la parte inferior para buscar, filtrar o auditar todos los",
       "showing": "Mostrando",
-      "of": "de"
+      "of": "de",
+      "configureAnInspection": "1. Configurar una inspección",
+      "clickConfigureInspection": "a. Haga clic en «Configurar inspección» para definir un nuevo tipo",
+      "selectTheLinkedChecklist": "c. Seleccione la lista de verificación vinculada para esta inspección",
+      "chooseHowOftenRecordRepeatsStepD": "d. Elija con qué frecuencia debe repetirse el registro — cada 3, 6, 12 meses o personalizado",
+      "configureInspection": "Configurar inspección"
     },
     "validationFE": {
       "recordsAre": "registros están vencidos",
@@ -17496,7 +17549,8 @@
       "toViewScheduledJobsForToday": "para ver los trabajos programados de hoy",
       "enterA": "Ingrese un",
       "another": "otro",
-      "current": "Actual"
+      "current": "Actual",
+      "noRecordsAvailableTitle": "No hay registros disponibles"
     },
     "currency": {
       "australianDollar": "AUD",
