@@ -10753,6 +10753,13 @@
         "plural": "Temps de trajet",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "Notes internes",
+        "plural": "Notes internes",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -11003,7 +11010,8 @@
       "generateInvoiceForQuickBooks": "Générer la facture pour QuickBooks",
       "joJourney": "Parcours JO",
       "jobJourney": "Parcours du travail",
-      "newJobJourney": "Nouveau parcours du travail"
+      "newJobJourney": "Nouveau parcours du travail",
+      "isRequiredToAdd": "Doit être ajouté"
     }
   },
   "inventory": {

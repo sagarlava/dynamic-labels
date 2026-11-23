@@ -10753,6 +10753,13 @@
         "plural": "Fahrzeit",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "Interne Notizen",
+        "plural": "Interne Notizen",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -11003,7 +11010,8 @@
       "generateInvoiceForQuickBooks": "Rechnung für QuickBooks erstellen",
       "joJourney": "JO-Verlauf",
       "jobJourney": "Auftragsverlauf",
-      "newJobJourney": "Neuer Auftragsverlauf"
+      "newJobJourney": "Neuer Auftragsverlauf",
+      "isRequiredToAdd": "Muss hinzugefügt werden"
     }
   },
   "inventory": {

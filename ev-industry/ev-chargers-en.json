@@ -10469,6 +10469,13 @@
         "plural": "Travel Time",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "Internal Notes",
+        "plural": "Internal Notes",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -10719,7 +10726,8 @@
       "generateInvoiceForQuickBooks": "Generate Invoice for QuickBooks",
       "joJourney": "JO Journey",
       "jobJourney": "Job Journey",
-      "newJobJourney": "New Job Journey"
+      "newJobJourney": "New Job Journey",
+      "isRequiredToAdd": "Is required to add"
     }
   },
   "binTransfer": {

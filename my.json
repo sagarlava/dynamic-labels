@@ -10753,6 +10753,13 @@
         "plural": "Masa Perjalanan",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "Nota Dalaman",
+        "plural": "Nota Dalaman",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -11003,7 +11010,8 @@
       "generateInvoiceForQuickBooks": "Jana Invois untuk QuickBooks",
       "joJourney": "Perjalanan JO",
       "jobJourney": "Perjalanan Kerja",
-      "newJobJourney": "Perjalanan Kerja Baharu"
+      "newJobJourney": "Perjalanan Kerja Baharu",
+      "isRequiredToAdd": "Perlu ditambah"
     }
   },
   "inventory": {

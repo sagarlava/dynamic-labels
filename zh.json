@@ -10761,6 +10761,13 @@
         "plural": "行程时间",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "内部备注",
+        "plural": "内部备注",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -11011,7 +11018,8 @@
       "generateInvoiceForQuickBooks": "为 QuickBooks 生成发票",
       "joJourney": "JO 行程",
       "jobJourney": "工作行程",
-      "newJobJourney": "新建工作行程"
+      "newJobJourney": "新建工作行程",
+      "isRequiredToAdd": "必须添加"
     }
   },
   "inventory": {

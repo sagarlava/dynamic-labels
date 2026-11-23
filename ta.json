@@ -10753,6 +10753,13 @@
         "plural": "பயண நேரம்",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "உள் குறிப்புகள்",
+        "plural": "உள் குறிப்புகள்",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -11003,7 +11010,8 @@
       "generateInvoiceForQuickBooks": "QuickBooks-க்கான விலைப்பட்டியலை உருவாக்கு",
       "joJourney": "JO பயணம்",
       "jobJourney": "வேலைப் பயணம்",
-      "newJobJourney": "புதிய வேலைப் பயணம்"
+      "newJobJourney": "புதிய வேலைப் பயணம்",
+      "isRequiredToAdd": "சேர்க்க வேண்டும்"
     }
   },
   "inventory": {

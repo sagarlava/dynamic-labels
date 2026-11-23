@@ -10753,6 +10753,13 @@
         "plural": "Tiempo de viaje",
         "setupEdit": false,
         "setupVisible": false
+      },
+      "internalNotes": {
+        "original": "Internal Notes",
+        "singular": "Notas internas",
+        "plural": "Notas internas",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
@@ -11004,7 +11011,8 @@
       "generateInvoiceForQuickBooks": "Generar factura para QuickBooks",
       "joJourney": "Recorrido JO",
       "jobJourney": "Recorrido del trabajo",
-      "newJobJourney": "Nuevo recorrido del trabajo"
+      "newJobJourney": "Nuevo recorrido del trabajo",
+      "isRequiredToAdd": "Es obligatorio añadir"
     }
   },
   "inventory": {
