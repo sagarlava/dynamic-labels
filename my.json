@@ -6930,7 +6930,10 @@
       "toSearchA": "untuk mencari",
       "transferAssignedJobs": "Pindahkan kerja yang ditugaskan dari satu pengguna ke pengguna lain",
       "pleaseSelectCustomerToSearchContract": "Sila pilih pelanggan untuk mencari kontrak",
-      "pleaseSelectCustomerToSearchSite": "Sila pilih pelanggan untuk mencari tapak"
+      "pleaseSelectCustomerToSearchSite": "Sila pilih pelanggan untuk mencari tapak",
+      "schedulingActionsHint": "Jana, tetapkan secara automatik atau kosongkan tempahan kerja bulan ini, kemudian gunakan penapis di bawah untuk mengecilkan tempahan berulang yang disertakan.",
+      "toViewScheduledJobsForToday": "untuk melihat tempahan kerja yang dijadualkan untuk hari ini",
+      "leaveUnassigned": "Biarkan tidak ditetapkan"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Hanya abjad dan nombor dibenarkan",
@@ -34686,7 +34689,11 @@
         "doNotShowAgain": "Jangan tunjukkan lagi",
         "areYouSure": "Adakah anda pasti mahu berhenti memaparkan halaman ini lagi?",
         "inBulkStreaming": "secara pukal untuk memudahkan perancangan, mengurangkan ralat, dan menjimatkan masa penyediaan",
-        "yourProTrialEndsIn": "Percubaan Pro anda akan tamat dalam"
+        "yourProTrialEndsIn": "Percubaan Pro anda akan tamat dalam",
+        "addYourFirst": "Tambah yang pertama",
+        "issuesGettingStarted": "Kami mahu anda bersedia secepat mungkin. Jika anda menghadapi masalah untuk bermula, hubungi kami. Kami sentiasa sedia membantu.",
+        "excitedToHaveYouOnBoard": "Kami gembira anda bersama kami. Sebelum bermula, luangkan seminit untuk menonton video pengenalan ringkas ini. Ia memberi gambaran pantas tentang apa yang FieldEx boleh lakukan untuk anda.",
+        "readyToPutFieldexToWork": "Bersedia menggunakan FieldEx? Klik butang di bawah untuk mula menyediakan ruang kerja anda."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Hanya fail CSV sahaja yang boleh dimuat naik",

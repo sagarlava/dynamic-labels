@@ -4658,7 +4658,10 @@
       "toSearchA": "to search for a",
       "transferAssignedJobs": "Transfer assigned jobs from one user to another",
       "pleaseSelectCustomerToSearchContract": "Please select a customer to search for a contract",
-      "pleaseSelectCustomerToSearchSite": "Please select a customer to search for a site"
+      "pleaseSelectCustomerToSearchSite": "Please select a customer to search for a site",
+      "schedulingActionsHint": "Generate, auto-assign or clear jobs for the month, then use the filters below to narrow which recurring jobs are included.",
+      "toViewScheduledJobsForToday": "to view scheduled jobs for today",
+      "leaveUnassigned": "Leave Unassigned"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Only alphabets and numbers are allowed",
@@ -30348,7 +30351,11 @@
         "doNotShowAgain": "Do not show again",
         "areYouSure": "Are you sure you want to stop showing this page again?",
         "inBulkStreaming": "in bulk to streamline planning, reduce errors, and save setup time",
-        "yourProTrialEndsIn": "Your Pro trial ends in"
+        "yourProTrialEndsIn": "Your Pro trial ends in",
+        "addYourFirst": "Add your first",
+        "issuesGettingStarted": "We want you up and running as soon as possible. If you have any issues getting started, get in touch. We’re always ready to help.",
+        "excitedToHaveYouOnBoard": "We’re excited to have you on board. Before diving in, take a minute to watch this short intro video. It’ll give you a quick overview of what FieldEx can do for you.",
+        "readyToPutFieldexToWork": "Ready to put FieldEx to work? Click the button below to start setting up your workspace."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Only CSV files can be uploaded",

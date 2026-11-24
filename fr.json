@@ -6930,7 +6930,10 @@
       "toSearchA": "pour rechercher un",
       "transferAssignedJobs": "Transférer les travaux assignés d’un utilisateur à un autre",
       "pleaseSelectCustomerToSearchContract": "Veuillez sélectionner un client pour rechercher un contrat",
-      "pleaseSelectCustomerToSearchSite": "Veuillez sélectionner un client pour rechercher un site"
+      "pleaseSelectCustomerToSearchSite": "Veuillez sélectionner un client pour rechercher un site",
+      "schedulingActionsHint": "Générez, attribuez automatiquement ou effacez les ordres de travail du mois, puis utilisez les filtres ci-dessous pour préciser quels ordres récurrents sont inclus.",
+      "toViewScheduledJobsForToday": "pour voir les ordres de travail planifiés pour aujourd’hui",
+      "leaveUnassigned": "Laisser non attribué"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Seuls les lettres et les chiffres sont autorisés",
@@ -34686,7 +34689,11 @@
         "doNotShowAgain": "Ne plus afficher",
         "areYouSure": "Êtes-vous sûr de vouloir à nouveau arrêter d'afficher cette page ?",
         "inBulkStreaming": "en masse pour rationaliser la planification, réduire les erreurs et gagner du temps de configuration",
-        "yourProTrialEndsIn": "Votre essai Pro se termine dans"
+        "yourProTrialEndsIn": "Votre essai Pro se termine dans",
+        "addYourFirst": "Ajoutez votre premier",
+        "issuesGettingStarted": "Nous voulons que vous soyez opérationnel le plus vite possible. Si vous rencontrez des difficultés pour commencer, contactez-nous. Nous sommes toujours prêts à vous aider.",
+        "excitedToHaveYouOnBoard": "Nous sommes ravis de vous accueillir. Avant de commencer, prenez une minute pour regarder cette courte vidéo d’introduction. Elle vous donnera un aperçu rapide de ce que FieldEx peut faire pour vous.",
+        "readyToPutFieldexToWork": "Prêt à mettre FieldEx au travail ? Cliquez sur le bouton ci-dessous pour commencer à configurer votre espace de travail."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Seuls les fichiers CSV peuvent être téléchargés",

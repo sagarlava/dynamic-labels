@@ -6930,7 +6930,10 @@
       "toSearchA": "para buscar un",
       "transferAssignedJobs": "Transferir trabajos asignados de un usuario a otro",
       "pleaseSelectCustomerToSearchContract": "Seleccione un cliente para buscar un contrato",
-      "pleaseSelectCustomerToSearchSite": "Seleccione un cliente para buscar un sitio"
+      "pleaseSelectCustomerToSearchSite": "Seleccione un cliente para buscar un sitio",
+      "schedulingActionsHint": "Genere, asigne automáticamente o borre las órdenes de trabajo del mes y, después, use los filtros de abajo para acotar qué órdenes recurrentes se incluyen.",
+      "toViewScheduledJobsForToday": "para ver las órdenes de trabajo programadas para hoy",
+      "leaveUnassigned": "Dejar sin asignar"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Solo se permiten letras y números",
@@ -34685,7 +34688,11 @@
         "doNotShowAgain": "No volver a mostrar",
         "areYouSure": "¿Estás seguro de que quieres dejar de mostrar esta página?",
         "inBulkStreaming": "en masa para agilizar la planificación, reducir errores y ahorrar tiempo de configuración",
-        "yourProTrialEndsIn": "Tu prueba Pro termina en"
+        "yourProTrialEndsIn": "Tu prueba Pro termina en",
+        "addYourFirst": "Añada su primer",
+        "issuesGettingStarted": "Queremos que esté en marcha lo antes posible. Si tiene algún problema para empezar, póngase en contacto. Siempre estamos listos para ayudar.",
+        "excitedToHaveYouOnBoard": "Nos alegra tenerle a bordo. Antes de empezar, tómese un minuto para ver este breve vídeo de introducción. Le dará una visión rápida de lo que FieldEx puede hacer por usted.",
+        "readyToPutFieldexToWork": "¿Listo para poner FieldEx a trabajar? Haga clic en el botón de abajo para empezar a configurar su espacio de trabajo."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Solo se pueden subir archivos CSV",

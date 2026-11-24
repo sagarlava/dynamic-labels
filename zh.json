@@ -6938,7 +6938,10 @@
       "toSearchA": "以搜索",
       "transferAssignedJobs": "将已指派的工作从一个用户转移到另一个用户",
       "pleaseSelectCustomerToSearchContract": "请选择客户以搜索合同",
-      "pleaseSelectCustomerToSearchSite": "请选择客户以搜索站点"
+      "pleaseSelectCustomerToSearchSite": "请选择客户以搜索站点",
+      "schedulingActionsHint": "生成、自动分配或清除本月的工作订单，然后使用下方的筛选来缩小包含哪些重复工作订单。",
+      "toViewScheduledJobsForToday": "以查看今天已排程的工作订单",
+      "leaveUnassigned": "保持未分配"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "只允许字母和数字",
@@ -34694,7 +34697,11 @@
         "doNotShowAgain": "不再显示",
         "areYouSure": "您确定不再显示此页面吗？",
         "inBulkStreaming": "批量操作以简化规划、减少错误并节省设置时间",
-        "yourProTrialEndsIn": "您的专业版试用将在以下时间结束"
+        "yourProTrialEndsIn": "您的专业版试用将在以下时间结束",
+        "addYourFirst": "添加您的第一个",
+        "issuesGettingStarted": "我们希望您尽快开始使用。如果在入门时遇到问题，请联系我们。我们随时乐意帮忙。",
+        "excitedToHaveYouOnBoard": "很高兴您加入我们。开始之前，请花一分钟观看这段简短的介绍视频。它会让您快速了解 FieldEx 能为您做什么。",
+        "readyToPutFieldexToWork": "准备好使用 FieldEx 了吗？点击下面的按钮，开始设置您的工作区。"
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "只能上传 CSV 文件",

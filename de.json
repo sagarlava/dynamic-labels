@@ -6930,7 +6930,10 @@
       "toSearchA": "um einen zu suchen",
       "transferAssignedJobs": "Zugewiesene Aufträge von einem Benutzer zu einem anderen übertragen",
       "pleaseSelectCustomerToSearchContract": "Bitte wählen Sie einen Kunden, um einen Vertrag zu suchen",
-      "pleaseSelectCustomerToSearchSite": "Bitte wählen Sie einen Kunden, um einen Standort zu suchen"
+      "pleaseSelectCustomerToSearchSite": "Bitte wählen Sie einen Kunden, um einen Standort zu suchen",
+      "schedulingActionsHint": "Erstellen, automatisch zuweisen oder löschen Sie die Aufträge des Monats, und nutzen Sie dann die Filter unten, um einzugrenzen, welche wiederkehrenden Aufträge enthalten sind.",
+      "toViewScheduledJobsForToday": "um die für heute geplanten Aufträge anzuzeigen",
+      "leaveUnassigned": "Nicht zugewiesen lassen"
     },
     "validationFE": {
       "onlyTextNumberAllowed": "Nur Buchstaben und Zahlen sind erlaubt",
@@ -34686,7 +34689,11 @@
         "doNotShowAgain": "Nicht erneut anzeigen",
         "areYouSure": "Möchten Sie diese Seite wirklich nicht mehr anzeigen?",
         "inBulkStreaming": "in großen Mengen zur Optimierung der Planung, Reduzierung von Fehlern und Zeitersparnis bei der Einrichtung",
-        "yourProTrialEndsIn": "Ihre Pro-Testversion endet in"
+        "yourProTrialEndsIn": "Ihre Pro-Testversion endet in",
+        "addYourFirst": "Fügen Sie das erste hinzu",
+        "issuesGettingStarted": "Wir möchten, dass Sie so schnell wie möglich startklar sind. Wenn Sie beim Einstieg Probleme haben, melden Sie sich. Wir helfen Ihnen gerne.",
+        "excitedToHaveYouOnBoard": "Wir freuen uns, Sie an Bord zu haben. Sehen Sie sich vor dem Start dieses kurze Einführungsvideo an. Es gibt Ihnen einen schnellen Überblick darüber, was FieldEx für Sie tun kann.",
+        "readyToPutFieldexToWork": "Bereit, FieldEx einzusetzen? Klicken Sie auf die Schaltfläche unten, um Ihren Arbeitsbereich einzurichten."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Nur CSV-Dateien können hochgeladen werden",
