@@ -1509,7 +1509,19 @@
       "expandAnyRowToSeeRecords": "a. Kembangkan mana-mana baris untuk melihat rekodnya; klik “Tandakan Selesai” untuk menutup satu",
       "complianceStatusUpdatesAutomatically": "b. Status pematuhan di atas dikemas kini secara automatik berdasarkan rekod tertunggak",
       "useAllRecordsAtTheBottom": "c. Gunakan “Semua Rekod” di bawah untuk mencari, menapis atau mengaudit semua jenis.",
-      "warrantStartDate": "Tarikh mula waranti"
+      "warrantStartDate": "Tarikh mula waranti",
+      "meterType": "Jenis Meter",
+      "permissionDetails": "Butiran Kebenaran",
+      "viewQr": "Lihat QR",
+      "upgradeNow": "Naik Taraf Sekarang",
+      "locationTransfers": "Pemindahan Lokasi",
+      "assetOverview": "Gambaran Aset",
+      "assetUpdates": "Kemas Kini Aset",
+      "fileCannotBePreviewed": "Jenis fail ini tidak boleh dipratonton di sini. Gunakan Muat Turun untuk membukanya.",
+      "attachmentPreview": "Pratonton lampiran",
+      "vehicle": "Kenderaan",
+      "building": "Bangunan",
+      "updateComponentsWithStatus": "Ini akan mengemas kini komponen yang mempunyai status ini. Komponen tanpa status ini tidak akan dikemas kini"
     }
   },
   "analytic": {
@@ -3279,7 +3291,16 @@
       "afterConsideredOverdue": "selepas dianggap tertunggak.",
       "businessHours": "Waktu perniagaan",
       "scheduleJobOrdersUsing": "Jadualkan pesanan kerja menggunakan",
-      "theseAreMarkedWith": "Ini ditandakan dengan"
+      "theseAreMarkedWith": "Ini ditandakan dengan",
+      "timePlusMeterBased": "Berasaskan Masa + Meter",
+      "planStatus": "Status Pelan",
+      "scheduleMode": "Mod Jadual",
+      "toggleWhenToStart": "Togol bila pelan bermula",
+      "assetStatus": "Status Aset",
+      "discontinued": "Dihentikan",
+      "immediately": "Serta-merta",
+      "afterAllOpenJosAreClosed": "Selepas semua tempahan terbuka ditutup",
+      "autoApplyAssets": "Auto-Guna Aset"
     },
     "validationFE": {
       "enterValueOfOne": "Masukkan nilai 1 atau lebih.",
@@ -3588,7 +3609,9 @@
       "selectedQtyGreater": "Kuantiti Terpilih lebih besar daripada Kuantiti Tersedia",
       "removeItems": "Keluarkan item yang perlu dikembalikan",
       "pleaseSelectAssetName": "Sila pilih Nama Aset",
-      "qtyGreaterThanZero": "Kuantiti hendaklah lebih besar daripada 0"
+      "qtyGreaterThanZero": "Kuantiti hendaklah lebih besar daripada 0",
+      "scheduledTask": "Tugas Berjadual",
+      "scheduledTasks": "Tugas Berjadual"
     }
   },
   "contractMaintenance": {
@@ -6159,7 +6182,19 @@
       "selectDay": "Pilih Hari",
       "selectStartLocationAndTime": "Pilih lokasi dan masa mula",
       "selectTeams": "Pilih Pasukan",
-      "taskSchedulingMovedToJobScheduler": "Penjadualan tugas telah dipindahkan ke Penjadual Kerja. Paparan Jadual Tugas akan dialih keluar pada"
+      "taskSchedulingMovedToJobScheduler": "Penjadualan tugas telah dipindahkan ke Penjadual Kerja. Paparan Jadual Tugas akan dialih keluar pada",
+      "selectStatus": "Pilih Status",
+      "taskTemplatesSelection": "Pemilihan Templat Tugas",
+      "exitMap": "Keluar Peta",
+      "updateLocationOfTheFollowingTasks": "Kemas kini lokasi tugas berikut",
+      "checkInLocation": "Lokasi Daftar Masuk",
+      "checkOutLocation": "Lokasi Daftar Keluar",
+      "busy": "Sibuk",
+      "color": "Warna",
+      "min": "min",
+      "mins": "min",
+      "hours": "jam",
+      "hazards": "Bahaya"
     }
   },
   "site": {
@@ -6633,7 +6668,8 @@
       "dailyFrequency": "Kekerapan Harian",
       "onlyLettersAndNumbersAllowed": "Hanya huruf dan nombor dibenarkan",
       "issuesToFix": "Isu untuk dibetulkan",
-      "todaysDatePlusOneDay": "Tarikh Hari Ini + 1 Hari"
+      "todaysDatePlusOneDay": "Tarikh Hari Ini + 1 Hari",
+      "selectLevel": "Pilih Tahap"
     }
   },
   "bulkSchedule": {
@@ -11014,7 +11050,27 @@
       "joJourney": "Perjalanan JO",
       "jobJourney": "Perjalanan Kerja",
       "newJobJourney": "Perjalanan Kerja Baharu",
-      "isRequiredToAdd": "Perlu ditambah"
+      "isRequiredToAdd": "Perlu ditambah",
+      "settings": "Tetapan",
+      "table": "Jadual",
+      "calendar": "Kalendar",
+      "quantityToUtilize": "Kuantiti untuk Digunakan",
+      "projectMilestone": "Pencapaian Projek",
+      "gotIt": "Faham",
+      "newRecipient": "Penerima Baharu",
+      "completionSummary": "Ringkasan Penyiapan",
+      "collapseExpand": "Kuncup / kembangkan",
+      "templateCategories": "Kategori Templat",
+      "searchTemplates": "Cari templat",
+      "editContact": "Edit kenalan",
+      "sitesHierarchy": "Hierarki Tapak:",
+      "timeJourneyDetails": "Butiran Masa & Perjalanan",
+      "totalDistanceTravelled": "Jumlah Jarak Dilalui:",
+      "totalTimeSpent": "Jumlah Masa Digunakan:",
+      "latestDocument": "Dokumen Terkini:",
+      "version": "Versi:",
+      "editName": "Edit nama",
+      "providedByFinly": "Disediakan oleh Finly"
     }
   },
   "inventory": {
@@ -11469,7 +11525,23 @@
       "transferFrom": "Pindah dari",
       "selectCategory": "Pilih Kategori",
       "selectSubCategory": "Pilih Subkategori",
-      "selectStatus": "Pilih Status"
+      "selectStatus": "Pilih Status",
+      "transferForm": "Borang Pemindahan",
+      "downloadedFile": "Fail Dimuat Turun",
+      "generatedBy": "Dijana Oleh",
+      "itemsInBin": "Item dalam Bin",
+      "binInventory": "Inventori Bin",
+      "adjustment": "Pelarasan",
+      "utilized": "Digunakan",
+      "removal": "Pengeluaran",
+      "serviceRepair": "Servis/Pembaikan",
+      "onLoanReturn": "Pinjaman/Pemulangan",
+      "replacement": "Penggantian",
+      "normal": "Biasa",
+      "urgent": "Segera",
+      "thirdPartyRepair": "Pembaikan Pihak Ketiga",
+      "onLoan": "Pinjaman",
+      "additionalEquipmentSparePart": "Peralatan/Alat Ganti Tambahan"
     }
   },
   "bin": {
@@ -14363,7 +14435,10 @@
       "chooseHowOftenRecordRepeats": "c. Pilih kekerapan rekod perlu diulang — setiap 3, 6, 12 bulan, atau tersuai",
       "setTheAuthorityStep": "d. Tetapkan pihak berkuasa (cth., TÜV SÜD) dan siapa yang perlu dimaklumkan",
       "addUpTo3Reminders": "e. Tambah sehingga 3 peringatan (cth., 60, 30 dan 7 hari sebelum setiap tarikh tamat)",
-      "configureCertificate": "Konfigurasi Sijil"
+      "configureCertificate": "Konfigurasi Sijil",
+      "certificationType": "Jenis Pensijilan",
+      "lastPerformed": "Terakhir Dilakukan",
+      "allCertificationRecords": "Semua Rekod Pensijilan"
     },
     "validationFE": {
       "recordsAre": "rekod tertunggak",
@@ -14492,7 +14567,15 @@
       "clickConfigureInspection": "a. Klik \"Konfigurasi Pemeriksaan\" untuk mentakrif jenis baharu",
       "selectTheLinkedChecklist": "c. Pilih senarai semak yang dipautkan untuk pemeriksaan ini",
       "chooseHowOftenRecordRepeatsStepD": "d. Pilih kekerapan rekod perlu diulang — setiap 3, 6, 12 bulan, atau tersuai",
-      "configureInspection": "Konfigurasi Pemeriksaan"
+      "configureInspection": "Konfigurasi Pemeriksaan",
+      "inspectionName": "Nama Pemeriksaan",
+      "linkedChecklist": "Senarai Semak Dipautkan",
+      "allInspectionRecords": "Semua Rekod Pemeriksaan",
+      "generateChecklist": "Jana Senarai Semak",
+      "biWeekly": "Dua Minggu Sekali",
+      "every3Months": "Setiap 3 Bulan",
+      "every6Months": "Setiap 6 Bulan",
+      "annually": "Tahunan"
     },
     "validationFE": {
       "recordsAre": "rekod tertunggak",
@@ -14772,6 +14855,34 @@
         "setupEdit": true,
         "setupVisible": false
       },
+      "deutsch": {
+        "original": "Deutsch",
+        "singular": "Deutsch",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "spanish": {
+        "original": "Español",
+        "singular": "Español",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "french": {
+        "original": "French",
+        "singular": "Perancis",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "tamil": {
+        "original": "Tamil",
+        "singular": "தமிழ்",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
       "myProfile": {
         "original": "My Profile",
         "singular": "Profil Saya",
@@ -14797,7 +14908,12 @@
     "messages": {
       "at": "di",
       "areYouSureToLogout": "Adakah anda pasti mahu log keluar?",
-      "cantLogoutWhileJourneyIsRunning": "Tidak boleh log keluar semasa perjalanan sedang berjalan, sila hentikan perjalanan dahulu"
+      "cantLogoutWhileJourneyIsRunning": "Tidak boleh log keluar semasa perjalanan sedang berjalan, sila hentikan perjalanan dahulu",
+      "paymentIssueDetected": "Masalah pembayaran dikesan",
+      "paymentIssueDetectedExclamation": "Masalah pembayaran dikesan!",
+      "organizationWillBeDowngradedIn": "Organisasi anda akan diturunkan taraf dalam",
+      "days": "hari",
+      "unlessPaymentIsUpdated": "melainkan pembayaran dikemas kini."
     }
   },
   "general": {
@@ -17680,7 +17796,10 @@
       "typeOfSecondaryWork": "Jenis kerja sekunder",
       "nameOfWork": "Nama kerja",
       "machineUsed": "Mesin digunakan",
-      "evitNo": "No. EVIT"
+      "evitNo": "No. EVIT",
+      "due": "Perlu",
+      "closed": "Ditutup",
+      "markComplete": "Tanda Selesai"
     },
     "currency": {
       "australianDollar": "AUD",
@@ -32918,7 +33037,12 @@
       "thisScheduleForThis": "Jadual untuk ini",
       "willBeRemoved": "akan dibuang",
       "editingFieldsInSection": "Mengedit medan dalam bahagian ini akan menyebabkan ini",
-      "onlyBeingSentOut": "hanya dihantar setelah syarat baharu dipenuhi."
+      "onlyBeingSentOut": "hanya dihantar setelah syarat baharu dipenuhi.",
+      "updateRequiredFilterValues": "Kemas kini diperlukan: Satu atau lebih nilai penapis telah berubah. Sila edit laporan ini dan kemas kini penapis yang dipilih sebelum menjalankannya.",
+      "reportName": "Nama laporan",
+      "saveReportName": "Simpan nama laporan",
+      "noValuesAvailableToSelect": "Tiada nilai tersedia untuk dipilih.",
+      "fourth": "Keempat"
     }
   },
   "academy": {
@@ -34537,7 +34661,7 @@
           "setupVisible": false
         },
         "sec3": {
-          "original": "Setup Work Orders",
+          "original": "Setup Job Orders",
           "singular": "Tetapan Arahan Kerja",
           "plural": "Tetapan Arahan Kerja",
           "setupEdit": false,
@@ -34741,7 +34865,94 @@
         "issuesGettingStarted": "Kami mahu anda bersedia secepat mungkin. Jika anda menghadapi masalah untuk bermula, hubungi kami. Kami sentiasa sedia membantu.",
         "excitedToHaveYouOnBoard": "Kami gembira anda bersama kami. Sebelum bermula, luangkan seminit untuk menonton video pengenalan ringkas ini. Ia memberi gambaran pantas tentang apa yang FieldEx boleh lakukan untuk anda.",
         "readyToPutFieldexToWork": "Bersedia menggunakan FieldEx? Klik butang di bawah untuk mula menyediakan ruang kerja anda.",
-        "areYouSureDoNotShowThisAgain": "Adakah anda pasti mahu tidak menunjukkan ini lagi?"
+        "areYouSureDoNotShowThisAgain": "Adakah anda pasti mahu tidak menunjukkan ini lagi?",
+        "proTrial": "Percubaan Pro",
+        "daysLeft": "hari lagi",
+        "twelveMin": "12 min",
+        "learnFieldEx": "Belajar FieldEx",
+        "newToFieldEx": "Baru dengan FieldEx? Kami sediakan segala-galanya untuk anda bermula dengan pantas.",
+        "bookADemoSession": "Tempah Sesi Demo",
+        "bookADemoSessionDesc": "Tempah sesi dengan pakar produk kami dan pelajari cara meningkatkan kecekapan operasi lapangan anda, percuma.",
+        "bookADemoNow": "Tempah Demo Sekarang",
+        "smoothOperationsStarts": "Operasi lancar bermula dengan pasukan yang kukuh. Jemput pengurus, perancang dan juruteknik anda untuk:",
+        "handleTeamSchedules": "Urus jadual dan beban kerja pasukan di satu tempat",
+        "keepYourselfUpdated": "Ikuti kemajuan tempahan kerja",
+        "inviteYourTeamToFieldEx": "Jemput pasukan anda ke FieldEx",
+        "noTeamMembersYet": "Belum ada ahli pasukan",
+        "inviteTeam": "Jemput Pasukan",
+        "enterEmailHere": "Masukkan e-mel di sini...",
+        "invite": "Jemput",
+        "selectARole": "Pilih Peranan",
+        "manageUsersComma": "Urus pengguna,",
+        "andSettings": "dan tetapan",
+        "adminRoleDesc": "Akses penuh untuk mengurus tetapan, pengguna dan laporan",
+        "managerRoleDesc": "Cipta dan tugaskan tempahan, jejak kemajuan dan optimumkan jadual",
+        "fieldTechnicianRoleDesc": "Terima tempahan di mudah alih, kemas kini status dan muat naik foto",
+        "teamRole": "Peranan pasukan",
+        "enterKeyInfo": "Masukkan maklumat utama",
+        "addDetails": "Tambah butiran",
+        "likeLocationSpecs": "– seperti lokasi, spesifikasi dan penjejakan.",
+        "nameTypeAndSerial": "nama, jenis dan nombor siri.",
+        "reviewAndSave": "Semak & Simpan",
+        "startAssigningToJobs": "– mula tugaskan",
+        "toJobs": "kepada tempahan.",
+        "wantToAddMany": "Mahu tambah banyak sekali gus? Klik ‘Import",
+        "buttonBelowCsv": "’ untuk muat naik senarai melalui CSV.",
+        "uploadData": "Muat Naik Data",
+        "importFile": "Import Fail",
+        "downloadAssetTemplate": "Muat Turun Templat Aset",
+        "downloadWorkOrderTemplate": "Muat Turun Templat Tempahan Kerja",
+        "orClickToBrowse": "atau klik untuk pilih fail anda",
+        "acceptsCsvAssets": "Terima fail .csv sehingga 10MB • Maksimum 200 aset setiap import",
+        "acceptsCsvWorkOrders": "Terima fail .csv sehingga 10MB • Maksimum 200 tempahan setiap import",
+        "mapYourColumns": "Padankan Lajur",
+        "yourColumn": "LAJUR ANDA",
+        "fieldexField": "MEDAN FIELDEX",
+        "statusHeader": "STATUS",
+        "ignore": "Abaikan",
+        "confirmed": "Disahkan",
+        "ignored": "Diabaikan",
+        "columnMatchHelp": "Di bawah ialah nama lajur fail anda. Sebahagian telah dipadankan dengan medan FieldEx. Pilih medan yang betul jika belum dipadankan. Jika lajur tidak diperlukan, pilih “Abaikan”.",
+        "configureDropdowns": "Konfigurasi Senarai Jatuh",
+        "assetStatuses": "Status Aset",
+        "customizeDropdownOptions": "Sesuaikan pilihan. Anda boleh namakan semula pilihan sedia ada, buang yang tidak digunakan, atau kekalkan nilai lalai. Nilai baharu daripada fail akan ditambah secara automatik.",
+        "detectedFromImportFile": "Dikesan daripada fail import",
+        "addAnotherStatus": "Tambah status lain",
+        "addAnotherType": "Tambah jenis lain",
+        "addAnotherFault": "Tambah kerosakan lain",
+        "addAnotherResolution": "Tambah penyelesaian lain",
+        "assetType": "Jenis Aset",
+        "reviewAndConfirm": "Semak & Sahkan",
+        "columnsToBeImported": "Lajur untuk diimport",
+        "columnsToBeIgnored": "Lajur untuk diabaikan",
+        "recordsToBeAdded": "Rekod untuk ditambah",
+        "confirmMatchedFields": "Sahkan medan yang dipadankan",
+        "ignoreUnmappedFields": "Abaikan medan yang tidak dipadankan",
+        "uploadCsvImage": "Imej muat naik CSV",
+        "enterStatusName": "Masukkan nama status",
+        "addYourFirstWorkOrder": "Tambah tempahan kerja pertama",
+        "workOrdersHelp": "Tempahan kerja membantu anda tugaskan kerja, urus aset dan jejak kemajuan di satu tempat.",
+        "whatYoullDo": "Apa yang anda akan lakukan:",
+        "enterTaskDetails": "Masukkan butiran tugas",
+        "whatNeedsToBeDone": "– Apa yang perlu dibuat, oleh siapa, dan bila.",
+        "attachAnAsset": "Lampirkan aset",
+        "chooseTheEquipment": "– Pilih peralatan untuk tempahan ini.",
+        "assignAnOrderOwner": "Tugaskan pemilik tempahan",
+        "chooseWhosResponsible": "– Pilih siapa yang bertanggungjawab untuk tempahan ini.",
+        "createWorkOrder": "Cipta Tempahan Kerja",
+        "workOrderStatuses": "Status Tempahan Kerja",
+        "workOrderTypes": "Jenis Tempahan Kerja",
+        "workOrderFaults": "Kerosakan Tempahan Kerja",
+        "workOrderResolutions": "Penyelesaian Tempahan Kerja",
+        "workOrderType": "Jenis Tempahan Kerja",
+        "workOrderFault": "Kerosakan Tempahan Kerja",
+        "likePrefix": "– seperti",
+        "matchFoundFor": "Padanan ditemui untuk",
+        "matchNotDetected": "Padanan tidak dikesan secara automatik",
+        "fieldLower": "medan",
+        "rowsHaveValue": "baris anda mempunyai nilai untuk medan ini",
+        "letsSetUpYourFirst": "Sediakan ",
+        "enterItManuallyOrImport": " pertama anda. Anda boleh masukkan secara manual atau import senarai untuk mula lebih pantas."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Hanya fail CSV sahaja yang boleh dimuat naik",
@@ -34799,7 +35010,15 @@
         "wed": "RAB",
         "thu": "KHA",
         "fri": "JUM",
-        "sat": "SAB"
+        "sat": "SAB",
+        "previousMonth": "Bulan sebelumnya",
+        "nextMonth": "Bulan seterusnya",
+        "statusLegend": "Legenda status",
+        "noData": "Tiada data",
+        "emptyData": "Tiada data",
+        "approveThisJmp": "Adakah anda pasti mahu meluluskan JMP ini",
+        "rejectThisJmp": "Adakah anda pasti mahu menolak JMP ini",
+        "backToChubbDashboard": "Kembali ke papan pemuka Chubb"
       }
     }
   },

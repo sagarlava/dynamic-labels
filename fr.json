@@ -1029,7 +1029,7 @@
       },
       "parent": {
         "original": "Parent",
-        "singular": "Mère",
+        "singular": "Parent",
         "plural": "Parents",
         "setupEdit": false,
         "setupVisible": false
@@ -1509,7 +1509,19 @@
       "expandAnyRowToSeeRecords": "a. Développez une ligne pour voir ses enregistrements ; cliquez sur « Marquer comme terminé » pour en clôturer un",
       "complianceStatusUpdatesAutomatically": "b. Le statut de conformité en haut se met à jour automatiquement selon les enregistrements en retard",
       "useAllRecordsAtTheBottom": "c. Utilisez « Tous les enregistrements » en bas pour rechercher, filtrer ou auditer tous les types.",
-      "warrantStartDate": "Date de début de garantie"
+      "warrantStartDate": "Date de début de garantie",
+      "meterType": "Type de compteur",
+      "permissionDetails": "Détails de l'autorisation",
+      "viewQr": "Voir le QR",
+      "upgradeNow": "Mettre à niveau",
+      "locationTransfers": "Transferts d'emplacement",
+      "assetOverview": "Aperçu de l'actif",
+      "assetUpdates": "Mises à jour de l'actif",
+      "fileCannotBePreviewed": "Ce type de fichier ne peut pas être prévisualisé ici. Utilisez Télécharger pour l'ouvrir.",
+      "attachmentPreview": "Aperçu de la pièce jointe",
+      "vehicle": "Véhicule",
+      "building": "Bâtiment",
+      "updateComponentsWithStatus": "Cela mettra à jour les composants qui ont ce statut. Les composants sans ce statut ne seront pas mis à jour"
     }
   },
   "analytic": {
@@ -3279,7 +3291,16 @@
       "afterConsideredOverdue": "après qu'elle soit considérée en retard.",
       "businessHours": "Heures ouvrables",
       "scheduleJobOrdersUsing": "Planifier les ordres de travail avec",
-      "theseAreMarkedWith": "Ceux-ci sont marqués avec"
+      "theseAreMarkedWith": "Ceux-ci sont marqués avec",
+      "timePlusMeterBased": "Basé sur le temps et le compteur",
+      "planStatus": "Statut du plan",
+      "scheduleMode": "Mode de planification",
+      "toggleWhenToStart": "Basculer le début du plan",
+      "assetStatus": "Statut de l'actif",
+      "discontinued": "Arrêté",
+      "immediately": "Immédiatement",
+      "afterAllOpenJosAreClosed": "Une fois tous les ordres ouverts fermés",
+      "autoApplyAssets": "Appliquer automatiquement les actifs"
     },
     "validationFE": {
       "enterValueOfOne": "Entrez une valeur de 1 ou plus.",
@@ -3588,7 +3609,9 @@
       "selectedQtyGreater": "La « Quantité » sélectionnée est supérieure à la « Quantité disponible »",
       "removeItems": "Supprimer les articles qui doivent être retournés",
       "pleaseSelectAssetName": "Veuillez sélectionner un nom d'actif",
-      "qtyGreaterThanZero": "La quantité doit être supérieure à 0"
+      "qtyGreaterThanZero": "La quantité doit être supérieure à 0",
+      "scheduledTask": "Tâche planifiée",
+      "scheduledTasks": "Tâches planifiées"
     }
   },
   "contractMaintenance": {
@@ -6159,7 +6182,19 @@
       "selectDay": "Sélectionner le jour",
       "selectStartLocationAndTime": "Sélectionnez le lieu et l'heure de début",
       "selectTeams": "Sélectionner les équipes",
-      "taskSchedulingMovedToJobScheduler": "La planification des tâches a été déplacée vers le planificateur d'ordres de travail. La vue Planification des tâches sera retirée le"
+      "taskSchedulingMovedToJobScheduler": "La planification des tâches a été déplacée vers le planificateur d'ordres de travail. La vue Planification des tâches sera retirée le",
+      "selectStatus": "Sélectionner le statut",
+      "taskTemplatesSelection": "Sélection des modèles de tâches",
+      "exitMap": "Quitter la carte",
+      "updateLocationOfTheFollowingTasks": "Mettre à jour le site des tâches suivantes",
+      "checkInLocation": "Site d'arrivée",
+      "checkOutLocation": "Site de départ",
+      "busy": "Occupé",
+      "color": "Couleur",
+      "min": "min",
+      "mins": "min",
+      "hours": "heures",
+      "hazards": "Dangers"
     }
   },
   "site": {
@@ -6633,7 +6668,8 @@
       "dailyFrequency": "Fréquence quotidienne",
       "onlyLettersAndNumbersAllowed": "Seules les lettres et les chiffres sont autorisés",
       "issuesToFix": "Problèmes à corriger",
-      "todaysDatePlusOneDay": "Date du jour + 1 jour"
+      "todaysDatePlusOneDay": "Date du jour + 1 jour",
+      "selectLevel": "Sélectionner le niveau"
     }
   },
   "bulkSchedule": {
@@ -11014,7 +11050,26 @@
       "joJourney": "Parcours JO",
       "jobJourney": "Parcours du travail",
       "newJobJourney": "Nouveau parcours du travail",
-      "isRequiredToAdd": "Doit être ajouté"
+      "isRequiredToAdd": "Doit être ajouté",
+      "settings": "Paramètres",
+      "table": "Tableau",
+      "calendar": "Calendrier",
+      "quantityToUtilize": "Quantité à utiliser",
+      "projectMilestone": "Jalon du projet",
+      "gotIt": "Compris",
+      "newRecipient": "Nouveau destinataire",
+      "completionSummary": "Résumé d'achèvement",
+      "collapseExpand": "Réduire / développer",
+      "templateCategories": "Catégories de modèles",
+      "searchTemplates": "Rechercher des modèles",
+      "editContact": "Modifier le contact",
+      "timeJourneyDetails": "Détails du temps et du trajet",
+      "totalDistanceTravelled": "Distance totale parcourue :",
+      "totalTimeSpent": "Temps total passé :",
+      "latestDocument": "Dernier document :",
+      "version": "Version :",
+      "editName": "Modifier le nom",
+      "providedByFinly": "Fourni par Finly"
     }
   },
   "inventory": {
@@ -11469,7 +11524,23 @@
       "transferFrom": "Transfert de",
       "selectCategory": "Sélectionnez une catégorie",
       "selectSubCategory": "Sélectionnez une sous-catégorie",
-      "selectStatus": "Sélectionnez le statut"
+      "selectStatus": "Sélectionnez le statut",
+      "transferForm": "Formulaire de transfert",
+      "downloadedFile": "Fichier téléchargé",
+      "generatedBy": "Généré par",
+      "itemsInBin": "Articles dans le bac",
+      "binInventory": "Inventaire du bac",
+      "adjustment": "Ajustement",
+      "utilized": "Utilisé",
+      "removal": "Retrait",
+      "serviceRepair": "Service/Réparation",
+      "onLoanReturn": "Prêt/Retour",
+      "replacement": "Remplacement",
+      "normal": "Normal",
+      "urgent": "Urgent",
+      "thirdPartyRepair": "Réparation par un tiers",
+      "onLoan": "En prêt",
+      "additionalEquipmentSparePart": "Équipement/pièce supplémentaire"
     }
   },
   "bin": {
@@ -14363,7 +14434,10 @@
       "chooseHowOftenRecordRepeats": "c. Choisissez la fréquence de répétition de l'enregistrement — tous les 3, 6, 12 mois ou personnalisé",
       "setTheAuthorityStep": "d. Définissez l'autorité (p. ex. TÜV SÜD) et qui doit être notifié",
       "addUpTo3Reminders": "e. Ajoutez jusqu'à 3 rappels (p. ex. 60, 30 et 7 jours avant chaque échéance)",
-      "configureCertificate": "Configurer le certificat"
+      "configureCertificate": "Configurer le certificat",
+      "certificationType": "Type de certification",
+      "lastPerformed": "Dernière exécution",
+      "allCertificationRecords": "Tous les enregistrements de certification"
     },
     "validationFE": {
       "recordsAre": "les enregistrements sont en retard",
@@ -14492,7 +14566,15 @@
       "clickConfigureInspection": "a. Cliquez sur « Configurer l'inspection » pour définir un nouveau type",
       "selectTheLinkedChecklist": "c. Sélectionnez la liste de contrôle liée à cette inspection",
       "chooseHowOftenRecordRepeatsStepD": "d. Choisissez la fréquence de répétition de l'enregistrement — tous les 3, 6, 12 mois ou personnalisé",
-      "configureInspection": "Configurer l'inspection"
+      "configureInspection": "Configurer l'inspection",
+      "inspectionName": "Nom de l'inspection",
+      "linkedChecklist": "Liste de contrôle liée",
+      "allInspectionRecords": "Tous les enregistrements d'inspection",
+      "generateChecklist": "Générer la liste de contrôle",
+      "biWeekly": "Bimensuel",
+      "every3Months": "Tous les 3 mois",
+      "every6Months": "Tous les 6 mois",
+      "annually": "Annuellement"
     },
     "validationFE": {
       "recordsAre": "les enregistrements sont en retard",
@@ -14772,6 +14854,34 @@
         "setupEdit": true,
         "setupVisible": false
       },
+      "deutsch": {
+        "original": "Deutsch",
+        "singular": "Allemand",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "spanish": {
+        "original": "Español",
+        "singular": "Espagnol",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "french": {
+        "original": "French",
+        "singular": "Français",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "tamil": {
+        "original": "Tamil",
+        "singular": "Tamoul",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
       "myProfile": {
         "original": "My Profile",
         "singular": "Mon profil",
@@ -14797,7 +14907,12 @@
     "messages": {
       "at": "à",
       "areYouSureToLogout": "Êtes-vous sûr de vouloir vous déconnecter ?",
-      "cantLogoutWhileJourneyIsRunning": "Impossible de se déconnecter pendant le déroulement du voyage. Veuillez d'abord arrêter le voyage."
+      "cantLogoutWhileJourneyIsRunning": "Impossible de se déconnecter pendant le déroulement du voyage. Veuillez d'abord arrêter le voyage.",
+      "paymentIssueDetected": "Problème de paiement détecté",
+      "paymentIssueDetectedExclamation": "Problème de paiement détecté !",
+      "organizationWillBeDowngradedIn": "Votre organisation sera rétrogradée dans",
+      "days": "jours",
+      "unlessPaymentIsUpdated": "sauf si le paiement est mis à jour."
     }
   },
   "general": {
@@ -17680,7 +17795,10 @@
       "typeOfSecondaryWork": "Type de travail secondaire",
       "nameOfWork": "Nom du travail",
       "machineUsed": "Machine utilisée",
-      "evitNo": "N° EVIT"
+      "evitNo": "N° EVIT",
+      "due": "À échéance",
+      "closed": "Fermé",
+      "markComplete": "Marquer comme terminé"
     },
     "currency": {
       "australianDollar": "EUR",
@@ -21450,7 +21568,7 @@
           },
           "parent": {
             "original": "Parent",
-            "singular": "Mère",
+            "singular": "Parent",
             "plural": "Parents",
             "setupEdit": true,
             "setupVisible": false
@@ -32918,7 +33036,12 @@
       "thisScheduleForThis": "Le calendrier pour cela",
       "willBeRemoved": "sera supprimé",
       "editingFieldsInSection": "La modification des champs de cette section entraînera ceci",
-      "onlyBeingSentOut": "ne sera envoyé qu’une fois les nouvelles conditions remplies."
+      "onlyBeingSentOut": "ne sera envoyé qu’une fois les nouvelles conditions remplies.",
+      "updateRequiredFilterValues": "Mise à jour requise : Une ou plusieurs valeurs de filtre ont changé. Veuillez modifier ce rapport et mettre à jour les filtres sélectionnés avant de l'exécuter.",
+      "reportName": "Nom du rapport",
+      "saveReportName": "Enregistrer le nom du rapport",
+      "noValuesAvailableToSelect": "Aucune valeur disponible à sélectionner.",
+      "fourth": "Quatrième"
     }
   },
   "academy": {
@@ -34537,7 +34660,7 @@
           "setupVisible": false
         },
         "sec3": {
-          "original": "Setup Work Orders",
+          "original": "Setup Job Orders",
           "singular": "Configurer les bons de travail",
           "plural": "Configurer les bons de travail",
           "setupEdit": false,
@@ -34741,7 +34864,94 @@
         "issuesGettingStarted": "Nous voulons que vous soyez opérationnel le plus vite possible. Si vous rencontrez des difficultés pour commencer, contactez-nous. Nous sommes toujours prêts à vous aider.",
         "excitedToHaveYouOnBoard": "Nous sommes ravis de vous accueillir. Avant de commencer, prenez une minute pour regarder cette courte vidéo d’introduction. Elle vous donnera un aperçu rapide de ce que FieldEx peut faire pour vous.",
         "readyToPutFieldexToWork": "Prêt à mettre FieldEx au travail ? Cliquez sur le bouton ci-dessous pour commencer à configurer votre espace de travail.",
-        "areYouSureDoNotShowThisAgain": "Êtes-vous sûr de ne plus vouloir afficher ceci ?"
+        "areYouSureDoNotShowThisAgain": "Êtes-vous sûr de ne plus vouloir afficher ceci ?",
+        "proTrial": "Essai Pro",
+        "daysLeft": "jours restants",
+        "twelveMin": "12 min",
+        "learnFieldEx": "Apprendre FieldEx",
+        "newToFieldEx": "Nouveau sur FieldEx ? Nous avons tout pour vous lancer rapidement.",
+        "bookADemoSession": "Réserver une session de démo",
+        "bookADemoSessionDesc": "Réservez une session avec nos spécialistes et apprenez à améliorer l’efficacité de vos opérations terrain, gratuitement.",
+        "bookADemoNow": "Réserver une démo",
+        "smoothOperationsStarts": "Des opérations fluides commencent par une bonne équipe. Invitez vos responsables, planificateurs et techniciens pour :",
+        "handleTeamSchedules": "Gérer les plannings et la charge au même endroit",
+        "keepYourselfUpdated": "Suivre l’avancement des ordres",
+        "inviteYourTeamToFieldEx": "Invitez votre équipe sur FieldEx",
+        "noTeamMembersYet": "Aucun membre pour le moment",
+        "inviteTeam": "Inviter l’équipe",
+        "enterEmailHere": "Saisir l’e-mail ici...",
+        "invite": "Inviter",
+        "selectARole": "Sélectionner un rôle",
+        "manageUsersComma": "Gérer les utilisateurs,",
+        "andSettings": "et les paramètres",
+        "adminRoleDesc": "Accès complet pour gérer les paramètres, les utilisateurs et les rapports",
+        "managerRoleDesc": "Créer et assigner des ordres, suivre l’avancement et optimiser les plannings",
+        "fieldTechnicianRoleDesc": "Reçoit les ordres sur mobile, met à jour les statuts et envoie des photos",
+        "teamRole": "Rôle d’équipe",
+        "enterKeyInfo": "Saisir les infos clés",
+        "addDetails": "Ajouter des détails",
+        "likeLocationSpecs": "– comme le site, les caractéristiques et le suivi.",
+        "nameTypeAndSerial": "nom, type et numéro de série.",
+        "reviewAndSave": "Vérifier et enregistrer",
+        "startAssigningToJobs": "– commencez à assigner",
+        "toJobs": "aux ordres.",
+        "wantToAddMany": "Vous voulez en ajouter plusieurs ? Cliquez sur « Importer",
+        "buttonBelowCsv": " » pour charger une liste CSV.",
+        "uploadData": "Charger les données",
+        "importFile": "Importer le fichier",
+        "downloadAssetTemplate": "Télécharger le modèle d’actif",
+        "downloadWorkOrderTemplate": "Télécharger le modèle d’ordre",
+        "orClickToBrowse": "ou cliquez pour choisir votre fichier",
+        "acceptsCsvAssets": "Accepte les fichiers .csv jusqu’à 10 Mo • 200 actifs maximum par import",
+        "acceptsCsvWorkOrders": "Accepte les fichiers .csv jusqu’à 10 Mo • 200 ordres maximum par import",
+        "mapYourColumns": "Associer les colonnes",
+        "yourColumn": "VOTRE COLONNE",
+        "fieldexField": "CHAMP FIELDEX",
+        "statusHeader": "STATUT",
+        "ignore": "Ignorer",
+        "confirmed": "Confirmé",
+        "ignored": "Ignoré",
+        "columnMatchHelp": "Vous verrez ci-dessous les colonnes de votre fichier. Certaines sont déjà associées aux champs FieldEx. Choisissez le bon champ pour celles qui manquent. Si une colonne est inutile, choisissez « Ignorer ».",
+        "configureDropdowns": "Configurer les listes",
+        "assetStatuses": "Statuts de l’actif",
+        "customizeDropdownOptions": "Personnalisez les options. Vous pouvez renommer les options existantes, retirer celles qui ne servent pas ou garder les valeurs par défaut. Les nouvelles valeurs du fichier sont ajoutées automatiquement.",
+        "detectedFromImportFile": "Détecté dans le fichier importé",
+        "addAnotherStatus": "Ajouter un autre statut",
+        "addAnotherType": "Ajouter un autre type",
+        "addAnotherFault": "Ajouter un autre défaut",
+        "addAnotherResolution": "Ajouter une autre résolution",
+        "assetType": "Type d’actif",
+        "reviewAndConfirm": "Vérifier et confirmer",
+        "columnsToBeImported": "Colonnes à importer",
+        "columnsToBeIgnored": "Colonnes à ignorer",
+        "recordsToBeAdded": "Enregistrements à ajouter",
+        "confirmMatchedFields": "Confirmer les champs associés",
+        "ignoreUnmappedFields": "Ignorer les champs non associés",
+        "uploadCsvImage": "Image de chargement CSV",
+        "enterStatusName": "Saisir le nom du statut",
+        "addYourFirstWorkOrder": "Ajouter votre premier ordre",
+        "workOrdersHelp": "Les ordres vous aident à assigner le travail, gérer les actifs et suivre l’avancement au même endroit.",
+        "whatYoullDo": "Voici ce que vous ferez :",
+        "enterTaskDetails": "Saisir les détails de la tâche",
+        "whatNeedsToBeDone": "– Ce qu’il faut faire, par qui et quand.",
+        "attachAnAsset": "Joindre un actif",
+        "chooseTheEquipment": "– Choisissez l’équipement concerné par cet ordre.",
+        "assignAnOrderOwner": "Assigner un responsable",
+        "chooseWhosResponsible": "– Choisissez qui est responsable de cet ordre.",
+        "createWorkOrder": "Créer un ordre",
+        "workOrderStatuses": "Statuts de l’ordre",
+        "workOrderTypes": "Types d’ordre",
+        "workOrderFaults": "Défauts de l’ordre",
+        "workOrderResolutions": "Résolutions de l’ordre",
+        "workOrderType": "Type d’ordre",
+        "workOrderFault": "Défaut de l’ordre",
+        "likePrefix": "– comme",
+        "matchFoundFor": "Correspondance trouvée pour",
+        "matchNotDetected": "Correspondance non détectée automatiquement",
+        "fieldLower": "champ",
+        "rowsHaveValue": "de vos lignes ont une valeur pour ce champ",
+        "letsSetUpYourFirst": "Configurez votre premier ",
+        "enterItManuallyOrImport": ". Vous pouvez le saisir manuellement ou importer une liste pour aller plus vite."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Seuls les fichiers CSV peuvent être téléchargés",
@@ -34799,7 +35009,15 @@
         "wed": "MER",
         "thu": "JEU",
         "fri": "VEN",
-        "sat": "SAM"
+        "sat": "SAM",
+        "previousMonth": "Mois précédent",
+        "nextMonth": "Mois suivant",
+        "statusLegend": "Légende des statuts",
+        "noData": "Aucune donnée",
+        "emptyData": "Aucune donnée",
+        "approveThisJmp": "Voulez-vous vraiment approuver ce JMP",
+        "rejectThisJmp": "Voulez-vous vraiment rejeter ce JMP",
+        "backToChubbDashboard": "Retour au tableau de bord Chubb"
       }
     }
   },

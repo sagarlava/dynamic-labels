@@ -1509,7 +1509,19 @@
       "expandAnyRowToSeeRecords": "a. பதிவுகளைக் காண எந்த வரிசையையும் விரிவாக்குங்கள்; ஒன்றை மூட “முடிந்ததாகக் குறி” என்பதைக் கிளிக் செய்யவும்",
       "complianceStatusUpdatesAutomatically": "b. மேலே உள்ள இணக்க நிலை காலாவதியான பதிவுகளின் அடிப்படையில் தானாகப் புதுப்பிக்கப்படும்",
       "useAllRecordsAtTheBottom": "c. அனைத்து வகைகளிலும் தேட, வடிகட்ட அல்லது தணிக்கை செய்ய கீழே உள்ள “அனைத்து பதிவுகள்” என்பதைப் பயன்படுத்தவும்.",
-      "warrantStartDate": "உத்தரவாத தொடக்க தேதி"
+      "warrantStartDate": "உத்தரவாத தொடக்க தேதி",
+      "meterType": "மீட்டர் வகை",
+      "permissionDetails": "அனுமதி விவரங்கள்",
+      "viewQr": "QR காண்",
+      "upgradeNow": "இப்போது மேம்படுத்து",
+      "locationTransfers": "இருப்பிட இடமாற்றங்கள்",
+      "assetOverview": "சொத்து கண்ணோட்டம்",
+      "assetUpdates": "சொத்து புதுப்பிப்புகள்",
+      "fileCannotBePreviewed": "இந்த கோப்பு வகையை இங்கே முன்காட்ட முடியாது. திறக்க பதிவிறக்கத்தைப் பயன்படுத்தவும்.",
+      "attachmentPreview": "இணைப்பு முன்காட்சி",
+      "vehicle": "வாகனம்",
+      "building": "கட்டிடம்",
+      "updateComponentsWithStatus": "இந்த நிலையைக் கொண்ட கூறுகள் புதுப்பிக்கப்படும். இந்த நிலை இல்லாத கூறுகள் புதுப்பிக்கப்படாது"
     }
   },
   "analytic": {
@@ -3279,7 +3291,16 @@
       "afterConsideredOverdue": "காலாவதியானதாகக் கருதப்பட்ட பிறகு.",
       "businessHours": "வணிக நேரம்",
       "scheduleJobOrdersUsing": "பணி ஆணைகளை இதைப் பயன்படுத்தி திட்டமிடு",
-      "theseAreMarkedWith": "இவை இதனால் குறிக்கப்பட்டுள்ளன"
+      "theseAreMarkedWith": "இவை இதனால் குறிக்கப்பட்டுள்ளன",
+      "timePlusMeterBased": "நேரம் + மீட்டர் அடிப்படை",
+      "planStatus": "திட்ட நிலை",
+      "scheduleMode": "அட்டவணை முறை",
+      "toggleWhenToStart": "திட்டம் எப்போது தொடங்கும் என்பதை மாற்று",
+      "assetStatus": "சொத்து நிலை",
+      "discontinued": "நிறுத்தப்பட்டது",
+      "immediately": "உடனடியாக",
+      "afterAllOpenJosAreClosed": "திறந்த பணி ஆணைகள் அனைத்தும் மூடப்பட்ட பின்",
+      "autoApplyAssets": "சொத்துகளை தானாகப் பயன்படுத்து"
     },
     "validationFE": {
       "enterValueOfOne": "1 அல்லது அதற்கு மேற்பட்ட மதிப்பை உள்ளிடவும்.",
@@ -3588,7 +3609,9 @@
       "selectedQtyGreater": "தேர்ந்தெடுக்கப்பட்ட 'அளவு' 'கிடைக்கும் அளவு' விட அதிகமாக உள்ளது",
       "removeItems": "திரும்பப் பெற வேண்டிய பொருட்களை அகற்றவும்",
       "pleaseSelectAssetName": "சொத்துப் பெயரைத் தேர்ந்தெடுக்கவும்",
-      "qtyGreaterThanZero": "அளவு 0 ஐ விட அதிகமாக இருக்க வேண்டும்"
+      "qtyGreaterThanZero": "அளவு 0 ஐ விட அதிகமாக இருக்க வேண்டும்",
+      "scheduledTask": "திட்டமிடப்பட்ட பணி",
+      "scheduledTasks": "திட்டமிடப்பட்ட பணிகள்"
     }
   },
   "contractMaintenance": {
@@ -6159,7 +6182,19 @@
       "selectDay": "நாளைத் தேர்ந்தெடு",
       "selectStartLocationAndTime": "தொடக்க இடம் மற்றும் நேரத்தைத் தேர்ந்தெடுக்கவும்",
       "selectTeams": "அணிகளைத் தேர்ந்தெடு",
-      "taskSchedulingMovedToJobScheduler": "பணி அட்டவணைப்படுத்தல் ஜாப் திட்டமிடுபவருக்கு மாற்றப்பட்டது. பணி அட்டவணை காட்சி அகற்றப்படும் தேதி"
+      "taskSchedulingMovedToJobScheduler": "பணி அட்டவணைப்படுத்தல் ஜாப் திட்டமிடுபவருக்கு மாற்றப்பட்டது. பணி அட்டவணை காட்சி அகற்றப்படும் தேதி",
+      "selectStatus": "நிலையைத் தேர்ந்தெடு",
+      "taskTemplatesSelection": "பணி வார்ப்புரு தேர்வு",
+      "exitMap": "வரைபடத்திலிருந்து வெளியேறு",
+      "updateLocationOfTheFollowingTasks": "பின்வரும் பணிகளின் இருப்பிடத்தைப் புதுப்பி",
+      "checkInLocation": "செக்-இன் இருப்பிடம்",
+      "checkOutLocation": "செக்-அவுட் இருப்பிடம்",
+      "busy": "பிஸி",
+      "color": "நிறம்",
+      "min": "நிமி",
+      "mins": "நிமி",
+      "hours": "மணி",
+      "hazards": "அபாயங்கள்"
     }
   },
   "site": {
@@ -6633,7 +6668,8 @@
       "dailyFrequency": "தினசரி இடைவெளி",
       "onlyLettersAndNumbersAllowed": "எழுத்துகளும் எண்களும் மட்டுமே அனுமதி",
       "issuesToFix": "சரிசெய்ய வேண்டிய சிக்கல்கள்",
-      "todaysDatePlusOneDay": "இன்றைய தேதி + 1 நாள்"
+      "todaysDatePlusOneDay": "இன்றைய தேதி + 1 நாள்",
+      "selectLevel": "நிலையைத் தேர்ந்தெடு"
     }
   },
   "bulkSchedule": {
@@ -11014,7 +11050,27 @@
       "joJourney": "JO பயணம்",
       "jobJourney": "வேலைப் பயணம்",
       "newJobJourney": "புதிய வேலைப் பயணம்",
-      "isRequiredToAdd": "சேர்க்க வேண்டும்"
+      "isRequiredToAdd": "சேர்க்க வேண்டும்",
+      "settings": "அமைப்புகள்",
+      "table": "அட்டவணை",
+      "calendar": "நாட்காட்டி",
+      "quantityToUtilize": "பயன்படுத்த வேண்டிய அளவு",
+      "projectMilestone": "திட்ட மைல்கல்",
+      "gotIt": "புரிந்தது",
+      "newRecipient": "புதிய பெறுநர்",
+      "completionSummary": "நிறைவுச் சுருக்கம்",
+      "collapseExpand": "சுருக்கு / விரி",
+      "templateCategories": "வார்ப்புரு வகைகள்",
+      "searchTemplates": "வார்ப்புருக்களைத் தேடு",
+      "editContact": "தொடர்பைத் திருத்து",
+      "sitesHierarchy": "சைட் படிநிலை:",
+      "timeJourneyDetails": "நேரம் மற்றும் பயண விவரங்கள்",
+      "totalDistanceTravelled": "மொத்த பயணித்த தூரம்:",
+      "totalTimeSpent": "மொத்த செலவிட்ட நேரம்:",
+      "latestDocument": "சமீபத்திய ஆவணம்:",
+      "version": "பதிப்பு:",
+      "editName": "பெயரைத் திருத்து",
+      "providedByFinly": "Finly வழங்கியது"
     }
   },
   "inventory": {
@@ -11469,7 +11525,23 @@
       "transferFrom": "இடமாற்றம்",
       "selectCategory": "வகையைத் தேர்ந்தெடுக்கவும்",
       "selectSubCategory": "துணை வகையைத் தேர்ந்தெடுக்கவும்",
-      "selectStatus": "நிலையைத் தேர்ந்தெடுக்கவும்"
+      "selectStatus": "நிலையைத் தேர்ந்தெடுக்கவும்",
+      "transferForm": "பரிமாற்ற படிவம்",
+      "downloadedFile": "பதிவிறக்கிய கோப்பு",
+      "generatedBy": "உருவாக்கியவர்",
+      "itemsInBin": "பின்-இல் உள்ள பொருட்கள்",
+      "binInventory": "பின் இருப்பு",
+      "adjustment": "சரிசெய்தல்",
+      "utilized": "பயன்படுத்தப்பட்டது",
+      "removal": "அகற்றல்",
+      "serviceRepair": "சேவை/பழுது",
+      "onLoanReturn": "கடன்/திருப்பம்",
+      "replacement": "மாற்றீடு",
+      "normal": "இயல்பு",
+      "urgent": "அவசரம்",
+      "thirdPartyRepair": "மூன்றாம் தரப்பு பழுது",
+      "onLoan": "கடன்",
+      "additionalEquipmentSparePart": "கூடுதல் உபகரணம்/உதிரிபாகம்"
     }
   },
   "bin": {
@@ -14363,7 +14435,10 @@
       "chooseHowOftenRecordRepeats": "c. பதிவு எவ்வளவு அடிக்கடி மீண்டும் நிகழ வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும் — ஒவ்வொரு 3, 6, 12 மாதங்களுக்கும் அல்லது தனிப்பயன்",
       "setTheAuthorityStep": "d. அதிகார அமைப்பை அமைக்கவும் (எ.கா., TÜV SÜD) மற்றும் யாருக்கு அறிவிக்க வேண்டும்",
       "addUpTo3Reminders": "e. ஒவ்வொரு நிலுவைத் தேதிக்கும் 60, 30 மற்றும் 7 நாட்களுக்கு முன் போன்ற 3 நினைவூட்டல்கள் வரை சேர்க்கவும்",
-      "configureCertificate": "சான்றிதழை உள்ளமை"
+      "configureCertificate": "சான்றிதழை உள்ளமை",
+      "certificationType": "சான்றிதழ் வகை",
+      "lastPerformed": "கடைசியாக செய்யப்பட்டது",
+      "allCertificationRecords": "அனைத்து சான்றிதழ் பதிவுகள்"
     },
     "validationFE": {
       "recordsAre": "பதிவுகள் தாமதமாகின்றன",
@@ -14492,7 +14567,15 @@
       "clickConfigureInspection": "a. புதிய வகையை வரையறுக்க \"ஆய்வை உள்ளமை\" என்பதைக் கிளிக் செய்யவும்",
       "selectTheLinkedChecklist": "c. இந்த ஆய்வுக்கான இணைக்கப்பட்ட சரிபார்ப்புப் பட்டியலைத் தேர்ந்தெடுக்கவும்",
       "chooseHowOftenRecordRepeatsStepD": "d. பதிவு எவ்வளவு அடிக்கடி மீண்டும் நிகழ வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும் — ஒவ்வொரு 3, 6, 12 மாதங்களுக்கும் அல்லது தனிப்பயன்",
-      "configureInspection": "ஆய்வை உள்ளமை"
+      "configureInspection": "ஆய்வை உள்ளமை",
+      "inspectionName": "ஆய்வு பெயர்",
+      "linkedChecklist": "இணைக்கப்பட்ட சரிபார்ப்புப் பட்டியல்",
+      "allInspectionRecords": "அனைத்து ஆய்வு பதிவுகள்",
+      "generateChecklist": "சரிபார்ப்புப் பட்டியலை உருவாக்கு",
+      "biWeekly": "இரண்டு வாரங்களுக்கு ஒருமுறை",
+      "every3Months": "ஒவ்வொரு 3 மாதங்களும்",
+      "every6Months": "ஒவ்வொரு 6 மாதங்களும்",
+      "annually": "ஆண்டுதோறும்"
     },
     "validationFE": {
       "recordsAre": "பதிவுகள் தாமதமாகின்றன",
@@ -14772,6 +14855,34 @@
         "setupEdit": true,
         "setupVisible": false
       },
+      "deutsch": {
+        "original": "Deutsch",
+        "singular": "ஜெர்மன்",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "spanish": {
+        "original": "Español",
+        "singular": "ஸ்பானிஷ்",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "french": {
+        "original": "French",
+        "singular": "பிரெஞ்சு",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "tamil": {
+        "original": "Tamil",
+        "singular": "தமிழ்",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
       "myProfile": {
         "original": "My Profile",
         "singular": "எனது சுயவிவரம்",
@@ -14797,7 +14908,12 @@
     "messages": {
       "at": "மணிக்கு",
       "areYouSureToLogout": "நிச்சயமாக வெளியேற விரும்புகிறீர்களா?",
-      "cantLogoutWhileJourneyIsRunning": "பயணம் நடந்து கொண்டிருக்கும் போது வெளியேற முடியாது, முதலில் பயணத்தை நிறுத்தவும்"
+      "cantLogoutWhileJourneyIsRunning": "பயணம் நடந்து கொண்டிருக்கும் போது வெளியேற முடியாது, முதலில் பயணத்தை நிறுத்தவும்",
+      "paymentIssueDetected": "கட்டணச் சிக்கல் கண்டறியப்பட்டது",
+      "paymentIssueDetectedExclamation": "கட்டணச் சிக்கல் கண்டறியப்பட்டது!",
+      "organizationWillBeDowngradedIn": "உங்கள் நிறுவனம்",
+      "days": "நாட்களில்",
+      "unlessPaymentIsUpdated": "தரமிறக்கப்படும், கட்டணம் புதுப்பிக்கப்படாவிட்டால்."
     }
   },
   "general": {
@@ -17680,7 +17796,10 @@
       "typeOfSecondaryWork": "இரண்டாம் நிலை வேலை வகை",
       "nameOfWork": "வேலையின் பெயர்",
       "machineUsed": "பயன்படுத்திய இயந்திரம்",
-      "evitNo": "EVIT எண்"
+      "evitNo": "EVIT எண்",
+      "due": "நிலுவை",
+      "closed": "மூடப்பட்டது",
+      "markComplete": "நிறைவு எனக் குறி"
     },
     "currency": {
       "australianDollar": "AUD",
@@ -32918,7 +33037,12 @@
       "thisScheduleForThis": "இதற்கான அட்டவணை",
       "willBeRemoved": "அகற்றப்படும்",
       "editingFieldsInSection": "இந்த பிரிவில் உள்ள புலங்களைத் திருத்துவது இதற்கு வழிவகுக்கும்",
-      "onlyBeingSentOut": "புதிய நிபந்தனைகள் பூர்த்தி செய்யப்பட்டவுடன் மட்டுமே அனுப்பப்படும்."
+      "onlyBeingSentOut": "புதிய நிபந்தனைகள் பூர்த்தி செய்யப்பட்டவுடன் மட்டுமே அனுப்பப்படும்.",
+      "updateRequiredFilterValues": "புதுப்பிப்பு தேவை: ஒன்று அல்லது அதற்கு மேற்பட்ட வடிகட்டி மதிப்புகள் மாறியுள்ளன. இயக்குவதற்கு முன் இந்த அறிக்கையைத் திருத்தி தேர்ந்தெடுத்த வடிகட்டிகளைப் புதுப்பிக்கவும்.",
+      "reportName": "அறிக்கை பெயர்",
+      "saveReportName": "அறிக்கை பெயரைச் சேமி",
+      "noValuesAvailableToSelect": "தேர்ந்தெடுக்க மதிப்புகள் இல்லை.",
+      "fourth": "நான்காவது"
     }
   },
   "academy": {
@@ -34537,7 +34661,7 @@
           "setupVisible": false
         },
         "sec3": {
-          "original": "Setup Work Orders",
+          "original": "Setup Job Orders",
           "singular": "பணி ஆணைகளை அமைக்கவும்",
           "plural": "பணி ஆணைகளை அமைக்கவும்",
           "setupEdit": false,
@@ -34741,7 +34865,94 @@
         "issuesGettingStarted": "நீங்கள் விரைவில் தொடங்க வேண்டும் என்று நாங்கள் விரும்புகிறோம். தொடங்குவதில் சிக்கல் இருந்தால், தொடர்பு கொள்ளுங்கள். நாங்கள் எப்போதும் உதவ தயாராக இருக்கிறோம்.",
         "excitedToHaveYouOnBoard": "உங்களை வரவேற்பதில் நாங்கள் மகிழ்கிறோம். தொடங்குவதற்கு முன், இந்தச் சிறிய அறிமுக வீடியோவை ஒரு நிமிடம் பாருங்கள். FieldEx உங்களுக்காக என்ன செய்யும் என்பதற்கான விரைவான பார்வையை இது தரும்.",
         "readyToPutFieldexToWork": "FieldEx-ஐ பயன்படுத்த தயாரா? உங்கள் பணியிடத்தை அமைக்க கீழே உள்ள பொத்தானைக் கிளிக் செய்யுங்கள்.",
-        "areYouSureDoNotShowThisAgain": "இதை மீண்டும் காட்ட வேண்டாம் என்று நிச்சயமாக விரும்புகிறீர்களா?"
+        "areYouSureDoNotShowThisAgain": "இதை மீண்டும் காட்ட வேண்டாம் என்று நிச்சயமாக விரும்புகிறீர்களா?",
+        "proTrial": "Pro சோதனை",
+        "daysLeft": "நாட்கள் மீதம்",
+        "twelveMin": "12 min",
+        "learnFieldEx": "FieldEx கற்றுக்கொள்",
+        "newToFieldEx": "FieldEx-க்கு புதியவரா? விரைவாகத் தொடங்க தேவையான அனைத்தும் உள்ளன.",
+        "bookADemoSession": "டெமோ அமர்வை முன்பதிவு செய்",
+        "bookADemoSessionDesc": "எங்கள் தயாரிப்பு நிபுணர்களுடன் அமர்வை முன்பதிவு செய்து, களப் பணிகளை திறம்பட நடத்த கற்றுக்கொள்ளுங்கள். இலவசம்.",
+        "bookADemoNow": "இப்போது டெமோ முன்பதிவு செய்",
+        "smoothOperationsStarts": "வலுவான குழுவுடன் செயல்பாடுகள் சீராக இயங்கும். உங்கள் மேலாளர்கள், திட்டமிடுபவர்கள் மற்றும் தொழில்நுட்ப வல்லுநர்களை அழைக்கவும்:",
+        "handleTeamSchedules": "குழு அட்டவணை மற்றும் பணிச்சுமையை ஒரே இடத்தில் நிர்வகிக்க",
+        "keepYourselfUpdated": "பணி ஆணை முன்னேற்றத்தைக் கண்காணிக்க",
+        "inviteYourTeamToFieldEx": "உங்கள் குழுவை FieldEx-க்கு அழைக்கவும்",
+        "noTeamMembersYet": "இன்னும் குழு உறுப்பினர்கள் இல்லை",
+        "inviteTeam": "குழுவை அழை",
+        "enterEmailHere": "மின்னஞ்சலை இங்கே உள்ளிடவும்...",
+        "invite": "அழை",
+        "selectARole": "பங்கைத் தேர்ந்தெடு",
+        "manageUsersComma": "பயனர்களை நிர்வகி,",
+        "andSettings": "மற்றும் அமைப்புகள்",
+        "adminRoleDesc": "அமைப்புகள், பயனர்கள் மற்றும் அறிக்கைகளை நிர்வகிக்க முழு அணுகல்",
+        "managerRoleDesc": "பணி ஆணைகளை உருவாக்கி ஒதுக்கவும், முன்னேற்றத்தைக் கண்காணிக்கவும், அட்டவணையை மேம்படுத்தவும்",
+        "fieldTechnicianRoleDesc": "மொபைலில் பணி ஆணைகளைப் பெறுகிறார், நிலையைப் புதுப்பிக்கிறார், புகைப்படங்களைப் பதிவேற்றுகிறார்",
+        "teamRole": "குழு பங்கு",
+        "enterKeyInfo": "முக்கிய தகவலை உள்ளிடு",
+        "addDetails": "விவரங்களைச் சேர்",
+        "likeLocationSpecs": "– இருப்பிடம், விவரக்குறிப்பு மற்றும் கண்காணிப்பு போன்றவை.",
+        "nameTypeAndSerial": "பெயர், வகை மற்றும் வரிசை எண்.",
+        "reviewAndSave": "மதிப்பாய்வு & சேமி",
+        "startAssigningToJobs": "– ஒதுக்கத் தொடங்கு",
+        "toJobs": "பணி ஆணைகளுக்கு.",
+        "wantToAddMany": "பலவற்றை ஒரே நேரத்தில் சேர்க்கவா? ‘இறக்குமதி",
+        "buttonBelowCsv": "’ பொத்தானை அழுத்தி CSV பட்டியலைப் பதிவேற்றவும்.",
+        "uploadData": "தரவைப் பதிவேற்று",
+        "importFile": "கோப்பை இறக்குமதி செய்",
+        "downloadAssetTemplate": "சொத்து வார்ப்புருவைப் பதிவிறக்கு",
+        "downloadWorkOrderTemplate": "பணி ஆணை வார்ப்புருவைப் பதிவிறக்கு",
+        "orClickToBrowse": "அல்லது கோப்பைத் தேர்ந்தெடுக்க கிளிக் செய்யவும்",
+        "acceptsCsvAssets": ".csv கோப்புகள் 10MB வரை • இறக்குமதிக்கு அதிகபட்சம் 200 சொத்துகள்",
+        "acceptsCsvWorkOrders": ".csv கோப்புகள் 10MB வரை • இறக்குமதிக்கு அதிகபட்சம் 200 பணி ஆணைகள்",
+        "mapYourColumns": "நெடுவரிசைகளைப் பொருத்து",
+        "yourColumn": "உங்கள் நெடுவரிசை",
+        "fieldexField": "FIELDEX புலம்",
+        "statusHeader": "நிலை",
+        "ignore": "புறக்கணி",
+        "confirmed": "உறுதிசெய்யப்பட்டது",
+        "ignored": "புறக்கணிக்கப்பட்டது",
+        "columnMatchHelp": "கீழே உங்கள் கோப்பின் நெடுவரிசைப் பெயர்கள் உள்ளன. சிலவற்றை FieldEx புலங்களுடன் பொருத்தியுள்ளோம். பொருந்தாதவற்றுக்கு சரியான புலத்தைத் தேர்ந்தெடுக்கவும். நெடுவரிசை தேவையில்லை என்றால் “புறக்கணி” என்பதைத் தேர்ந்தெடுக்கவும்.",
+        "configureDropdowns": "கீழ்விரி பட்டியல்களை அமை",
+        "assetStatuses": "சொத்து நிலைகள்",
+        "customizeDropdownOptions": "விருப்பங்களைத் தனிப்பயனாக்கவும். உள்ளவற்றை மறுபெயரிடலாம், பயன்படாதவற்றை நீக்கலாம் அல்லது இயல்பு மதிப்புகளை வைத்திருக்கலாம். கோப்பில் உள்ள புதிய மதிப்புகள் தானாகச் சேர்க்கப்படும்.",
+        "detectedFromImportFile": "இறக்குமதி கோப்பிலிருந்து கண்டறியப்பட்டது",
+        "addAnotherStatus": "மற்றொரு நிலையைச் சேர்",
+        "addAnotherType": "மற்றொரு வகையைச் சேர்",
+        "addAnotherFault": "மற்றொரு பிழையைச் சேர்",
+        "addAnotherResolution": "மற்றொரு தீர்வைச் சேர்",
+        "assetType": "சொத்து வகை",
+        "reviewAndConfirm": "மதிப்பாய்வு & உறுதிசெய்",
+        "columnsToBeImported": "இறக்குமதி செய்யப்படும் நெடுவரிசைகள்",
+        "columnsToBeIgnored": "புறக்கணிக்கப்படும் நெடுவரிசைகள்",
+        "recordsToBeAdded": "சேர்க்கப்படும் பதிவுகள்",
+        "confirmMatchedFields": "பொருந்திய புலங்களை உறுதிசெய்",
+        "ignoreUnmappedFields": "பொருந்தாத புலங்களைப் புறக்கணி",
+        "uploadCsvImage": "CSV பதிவேற்றப் படம்",
+        "enterStatusName": "நிலைப் பெயரை உள்ளிடவும்",
+        "addYourFirstWorkOrder": "முதல் பணி ஆணையைச் சேர்",
+        "workOrdersHelp": "பணி ஆணைகள் வேலையை ஒதுக்க, சொத்துகளை நிர்வகிக்க, முன்னேற்றத்தை ஒரே இடத்தில் கண்காணிக்க உதவும்.",
+        "whatYoullDo": "நீங்கள் செய்வது:",
+        "enterTaskDetails": "பணி விவரங்களை உள்ளிடு",
+        "whatNeedsToBeDone": "– என்ன செய்ய வேண்டும், யார், எப்போது.",
+        "attachAnAsset": "சொத்தை இணை",
+        "chooseTheEquipment": "– இந்த பணி ஆணைக்கான உபகரணத்தைத் தேர்ந்தெடுக்கவும்.",
+        "assignAnOrderOwner": "பணி ஆணை உரிமையாளரை ஒதுக்கு",
+        "chooseWhosResponsible": "– இந்த பணி ஆணைக்கு யார் பொறுப்பு என்பதைத் தேர்ந்தெடுக்கவும்.",
+        "createWorkOrder": "பணி ஆணையை உருவாக்கு",
+        "workOrderStatuses": "பணி ஆணை நிலைகள்",
+        "workOrderTypes": "பணி ஆணை வகைகள்",
+        "workOrderFaults": "பணி ஆணை பிழைகள்",
+        "workOrderResolutions": "பணி ஆணை தீர்வுகள்",
+        "workOrderType": "பணி ஆணை வகை",
+        "workOrderFault": "பணி ஆணை பிழை",
+        "likePrefix": "– போன்ற",
+        "matchFoundFor": "பொருத்தம் கண்டறியப்பட்டது",
+        "matchNotDetected": "பொருத்தம் தானாகக் கண்டறியப்படவில்லை",
+        "fieldLower": "புலம்",
+        "rowsHaveValue": "உங்கள் வரிசைகளில் இந்த புலத்திற்கு மதிப்பு உள்ளது",
+        "letsSetUpYourFirst": "உங்கள் முதல் ",
+        "enterItManuallyOrImport": "ஐ அமைப்போம். கைமுறையாக உள்ளிடலாம் அல்லது விரைவாகத் தொடங்க பட்டியலை இறக்குமதி செய்யலாம்."
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "CSV கோப்புகளை மட்டுமே பதிவேற்ற முடியும்",
@@ -34799,7 +35010,15 @@
         "wed": "பு",
         "thu": "வி",
         "fri": "வெ",
-        "sat": "ச"
+        "sat": "ச",
+        "previousMonth": "முந்தைய மாதம்",
+        "nextMonth": "அடுத்த மாதம்",
+        "statusLegend": "நிலை விளக்கம்",
+        "noData": "தரவு இல்லை",
+        "emptyData": "தரவு இல்லை",
+        "approveThisJmp": "இந்த JMP-ஐ அங்கீகரிக்க விரும்புகிறீர்களா",
+        "rejectThisJmp": "இந்த JMP-ஐ நிராகரிக்க விரும்புகிறீர்களா",
+        "backToChubbDashboard": "Chubb டாஷ்போர்டுக்குத் திரும்பு"
       }
     }
   },

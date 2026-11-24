@@ -1517,7 +1517,19 @@
       "expandAnyRowToSeeRecords": "a. 展开任意行以查看其记录；点击“标记完成”以关闭一条",
       "complianceStatusUpdatesAutomatically": "b. 顶部的合规状态会根据逾期记录自动更新",
       "useAllRecordsAtTheBottom": "c. 使用底部的“所有记录”在所有类型中搜索、筛选或审计。",
-      "warrantStartDate": "保修开始日期"
+      "warrantStartDate": "保修开始日期",
+      "meterType": "仪表类型",
+      "permissionDetails": "权限详情",
+      "viewQr": "查看二维码",
+      "upgradeNow": "立即升级",
+      "locationTransfers": "库位转移",
+      "assetOverview": "资产概览",
+      "assetUpdates": "资产更新",
+      "fileCannotBePreviewed": "此文件类型无法在此预览。请使用下载打开。",
+      "attachmentPreview": "附件预览",
+      "vehicle": "车辆",
+      "building": "建筑",
+      "updateComponentsWithStatus": "这将更新具有此状态的组件。没有此状态的组件不会被更新"
     }
   },
   "analytic": {
@@ -3287,7 +3299,16 @@
       "afterConsideredOverdue": "在被视为逾期之后。",
       "businessHours": "营业时间",
       "scheduleJobOrdersUsing": "使用以下时间安排工单",
-      "theseAreMarkedWith": "这些标记为"
+      "theseAreMarkedWith": "这些标记为",
+      "timePlusMeterBased": "基于时间和仪表",
+      "planStatus": "计划状态",
+      "scheduleMode": "计划模式",
+      "toggleWhenToStart": "切换计划开始时间",
+      "assetStatus": "资产状态",
+      "discontinued": "已停用",
+      "immediately": "立即",
+      "afterAllOpenJosAreClosed": "所有未完成的工作订单关闭后",
+      "autoApplyAssets": "自动应用资产"
     },
     "validationFE": {
       "enterValueOfOne": "请输入 1 或更大的值。",
@@ -3596,7 +3617,9 @@
       "selectedQtyGreater": "选择的“数量”大于“可用数量”",
       "removeItems": "移除需要退回的项目",
       "pleaseSelectAssetName": "请选择资产名称",
-      "qtyGreaterThanZero": "数量应大于0"
+      "qtyGreaterThanZero": "数量应大于0",
+      "scheduledTask": "计划任务",
+      "scheduledTasks": "计划任务"
     }
   },
   "contractMaintenance": {
@@ -6167,7 +6190,19 @@
       "selectDay": "选择日期",
       "selectStartLocationAndTime": "选择开始地点和时间",
       "selectTeams": "选择团队",
-      "taskSchedulingMovedToJobScheduler": "任务排程已移至工作订单计划器。任务排程视图将于"
+      "taskSchedulingMovedToJobScheduler": "任务排程已移至工作订单计划器。任务排程视图将于",
+      "selectStatus": "选择状态",
+      "taskTemplatesSelection": "任务模板选择",
+      "exitMap": "退出地图",
+      "updateLocationOfTheFollowingTasks": "更新以下任务的位置",
+      "checkInLocation": "签到位置",
+      "checkOutLocation": "签退位置",
+      "busy": "忙碌",
+      "color": "颜色",
+      "min": "分钟",
+      "mins": "分钟",
+      "hours": "小时",
+      "hazards": "危险"
     }
   },
   "site": {
@@ -6641,7 +6676,8 @@
       "dailyFrequency": "每日频率",
       "onlyLettersAndNumbersAllowed": "只允许字母和数字",
       "issuesToFix": "待修复的问题",
-      "todaysDatePlusOneDay": "今天的日期 + 1 天"
+      "todaysDatePlusOneDay": "今天的日期 + 1 天",
+      "selectLevel": "选择等级"
     }
   },
   "bulkSchedule": {
@@ -11022,7 +11058,26 @@
       "joJourney": "JO 行程",
       "jobJourney": "工作行程",
       "newJobJourney": "新建工作行程",
-      "isRequiredToAdd": "必须添加"
+      "isRequiredToAdd": "必须添加",
+      "settings": "设置",
+      "table": "表格",
+      "calendar": "日历",
+      "quantityToUtilize": "待使用数量",
+      "projectMilestone": "项目里程碑",
+      "gotIt": "知道了",
+      "newRecipient": "新收件人",
+      "completionSummary": "完成摘要",
+      "collapseExpand": "折叠 / 展开",
+      "templateCategories": "模板类别",
+      "searchTemplates": "搜索模板",
+      "editContact": "编辑联系人",
+      "timeJourneyDetails": "时间与行程详情",
+      "totalDistanceTravelled": "总行驶距离：",
+      "totalTimeSpent": "总耗时：",
+      "latestDocument": "最新文档：",
+      "version": "版本：",
+      "editName": "编辑名称",
+      "providedByFinly": "由 Finly 提供"
     }
   },
   "inventory": {
@@ -11477,7 +11532,23 @@
       "transferFrom": "从",
       "selectCategory": "选择类别",
       "selectSubCategory": "选择子类别",
-      "selectStatus": "选择状态"
+      "selectStatus": "选择状态",
+      "transferForm": "转移表单",
+      "downloadedFile": "已下载文件",
+      "generatedBy": "生成者",
+      "itemsInBin": "仓位中的物品",
+      "binInventory": "仓位库存",
+      "adjustment": "调整",
+      "utilized": "已使用",
+      "removal": "移除",
+      "serviceRepair": "服务/维修",
+      "onLoanReturn": "借出/归还",
+      "replacement": "更换",
+      "normal": "普通",
+      "urgent": "紧急",
+      "thirdPartyRepair": "第三方维修",
+      "onLoan": "借出",
+      "additionalEquipmentSparePart": "额外设备/备件"
     }
   },
   "bin": {
@@ -14371,7 +14442,10 @@
       "chooseHowOftenRecordRepeats": "c. 选择记录应重复的频率 — 每 3、6、12 个月或自定义",
       "setTheAuthorityStep": "d. 设置机构（例如 TÜV SÜD）以及应通知的人员",
       "addUpTo3Reminders": "e. 最多添加 3 个提醒（例如在每个到期日前 60、30 和 7 天）",
-      "configureCertificate": "配置证书"
+      "configureCertificate": "配置证书",
+      "certificationType": "认证类型",
+      "lastPerformed": "上次执行",
+      "allCertificationRecords": "全部认证记录"
     },
     "validationFE": {
       "recordsAre": "条记录已逾期",
@@ -14500,7 +14574,15 @@
       "clickConfigureInspection": "a. 点击“配置检查”以定义新类型",
       "selectTheLinkedChecklist": "c. 选择此检查关联的检查清单",
       "chooseHowOftenRecordRepeatsStepD": "d. 选择记录应重复的频率 — 每 3、6、12 个月或自定义",
-      "configureInspection": "配置检查"
+      "configureInspection": "配置检查",
+      "inspectionName": "检查名称",
+      "linkedChecklist": "关联检查清单",
+      "allInspectionRecords": "全部检查记录",
+      "generateChecklist": "生成检查清单",
+      "biWeekly": "每两周",
+      "every3Months": "每 3 个月",
+      "every6Months": "每 6 个月",
+      "annually": "每年"
     },
     "validationFE": {
       "recordsAre": "条记录已逾期",
@@ -14780,6 +14862,34 @@
         "setupEdit": true,
         "setupVisible": false
       },
+      "deutsch": {
+        "original": "Deutsch",
+        "singular": "Deutsch",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "spanish": {
+        "original": "Español",
+        "singular": "Español",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "french": {
+        "original": "French",
+        "singular": "French",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
+      "tamil": {
+        "original": "Tamil",
+        "singular": "தமிழ்",
+        "plural": "",
+        "setupEdit": true,
+        "setupVisible": false
+      },
       "myProfile": {
         "original": "My Profile",
         "singular": "我的资料",
@@ -14805,7 +14915,12 @@
     "messages": {
       "at": "在",
       "areYouSureToLogout": "您确定要登出吗？",
-      "cantLogoutWhileJourneyIsRunning": "行程运行时无法登出，请先停止行程"
+      "cantLogoutWhileJourneyIsRunning": "行程运行时无法登出，请先停止行程",
+      "paymentIssueDetected": "检测到付款问题",
+      "paymentIssueDetectedExclamation": "检测到付款问题！",
+      "organizationWillBeDowngradedIn": "您的组织将在",
+      "days": "天",
+      "unlessPaymentIsUpdated": "后降级，除非付款已更新。"
     }
   },
   "general": {
@@ -17688,7 +17803,10 @@
       "typeOfSecondaryWork": "次要工作类型",
       "nameOfWork": "工作名称",
       "machineUsed": "使用的机器",
-      "evitNo": "EVIT 编号"
+      "evitNo": "EVIT 编号",
+      "due": "到期",
+      "closed": "已关闭",
+      "markComplete": "标记完成"
     },
     "currency": {
       "australianDollar": "AUD",
@@ -32926,7 +33044,12 @@
       "thisScheduleForThis": "此项的计划",
       "willBeRemoved": "将被移除",
       "editingFieldsInSection": "编辑此部分中的字段将导致其",
-      "onlyBeingSentOut": "仅在满足新条件后才会发送。"
+      "onlyBeingSentOut": "仅在满足新条件后才会发送。",
+      "updateRequiredFilterValues": "需要更新：一个或多个筛选值已更改。请在运行前编辑此报表并更新所选筛选条件。",
+      "reportName": "报表名称",
+      "saveReportName": "保存报表名称",
+      "noValuesAvailableToSelect": "没有可供选择的值。",
+      "fourth": "第四"
     }
   },
   "academy": {
@@ -34545,7 +34668,7 @@
           "setupVisible": false
         },
         "sec3": {
-          "original": "Setup Work Orders",
+          "original": "Setup Job Orders",
           "singular": "设置工单",
           "plural": "设置工单",
           "setupEdit": false,
@@ -34749,7 +34872,94 @@
         "issuesGettingStarted": "我们希望您尽快开始使用。如果在入门时遇到问题，请联系我们。我们随时乐意帮忙。",
         "excitedToHaveYouOnBoard": "很高兴您加入我们。开始之前，请花一分钟观看这段简短的介绍视频。它会让您快速了解 FieldEx 能为您做什么。",
         "readyToPutFieldexToWork": "准备好使用 FieldEx 了吗？点击下面的按钮，开始设置您的工作区。",
-        "areYouSureDoNotShowThisAgain": "您确定不再显示这个吗？"
+        "areYouSureDoNotShowThisAgain": "您确定不再显示这个吗？",
+        "proTrial": "Pro 试用",
+        "daysLeft": "天剩余",
+        "twelveMin": "12 min",
+        "learnFieldEx": "了解 FieldEx",
+        "newToFieldEx": "刚开始用 FieldEx？我们准备好了一切，帮你快速上手。",
+        "bookADemoSession": "预约演示",
+        "bookADemoSessionDesc": "预约与产品专员的会话，了解如何提升现场作业效率，免费。",
+        "bookADemoNow": "立即预约演示",
+        "smoothOperationsStarts": "顺畅的运营从一支好团队开始。邀请你的经理、计划员和技术员来：",
+        "handleTeamSchedules": "在一处管理团队日程和工作量",
+        "keepYourselfUpdated": "跟踪工作订单进度",
+        "inviteYourTeamToFieldEx": "邀请你的团队加入 FieldEx",
+        "noTeamMembersYet": "还没有团队成员",
+        "inviteTeam": "邀请团队",
+        "enterEmailHere": "在此输入电子邮件...",
+        "invite": "邀请",
+        "selectARole": "选择角色",
+        "manageUsersComma": "管理用户、",
+        "andSettings": "和设置",
+        "adminRoleDesc": "完全访问权限，可管理设置、用户和报表",
+        "managerRoleDesc": "创建并分配工作订单，跟踪进度并优化日程",
+        "fieldTechnicianRoleDesc": "在手机上接收工作订单、更新状态并上传照片",
+        "teamRole": "团队角色",
+        "enterKeyInfo": "填写关键信息",
+        "addDetails": "添加详情",
+        "likeLocationSpecs": "– 例如位置、规格和跟踪信息。",
+        "nameTypeAndSerial": "名称、类型和序列号。",
+        "reviewAndSave": "审核并保存",
+        "startAssigningToJobs": "– 开始将",
+        "toJobs": "分配到工作订单。",
+        "wantToAddMany": "想一次添加多个？点击“导入",
+        "buttonBelowCsv": "”按钮，通过 CSV 上传列表。",
+        "uploadData": "上传数据",
+        "importFile": "导入文件",
+        "downloadAssetTemplate": "下载资产模板",
+        "downloadWorkOrderTemplate": "下载工作订单模板",
+        "orClickToBrowse": "或点击浏览并选择文件",
+        "acceptsCsvAssets": "接受不超过 10MB 的 .csv 文件 • 每次导入最多 200 个资产",
+        "acceptsCsvWorkOrders": "接受不超过 10MB 的 .csv 文件 • 每次导入最多 200 个工作订单",
+        "mapYourColumns": "映射列",
+        "yourColumn": "你的列",
+        "fieldexField": "FIELDEX 字段",
+        "statusHeader": "状态",
+        "ignore": "忽略",
+        "confirmed": "已确认",
+        "ignored": "已忽略",
+        "columnMatchHelp": "下面是文件中的列名。我们已将部分列匹配到 FieldEx 字段。尚未匹配的列请选择正确字段。不需要的列请选择“忽略”。",
+        "configureDropdowns": "配置下拉选项",
+        "assetStatuses": "资产状态",
+        "customizeDropdownOptions": "自定义下拉选项。你可以重命名现有选项、移除不用的选项，或保留默认值。导入文件中的新值会自动加入。",
+        "detectedFromImportFile": "从导入文件中检测到",
+        "addAnotherStatus": "再添加一个状态",
+        "addAnotherType": "再添加一个类型",
+        "addAnotherFault": "再添加一个故障",
+        "addAnotherResolution": "再添加一个解决方案",
+        "assetType": "资产类型",
+        "reviewAndConfirm": "审核并确认",
+        "columnsToBeImported": "将导入的列",
+        "columnsToBeIgnored": "将忽略的列",
+        "recordsToBeAdded": "将添加的记录",
+        "confirmMatchedFields": "确认已匹配的字段",
+        "ignoreUnmappedFields": "忽略未映射的字段",
+        "uploadCsvImage": "CSV 上传图片",
+        "enterStatusName": "输入状态名称",
+        "addYourFirstWorkOrder": "添加第一个工作订单",
+        "workOrdersHelp": "工作订单帮助你分配工作、管理资产，并在一处跟踪进度。",
+        "whatYoullDo": "你将要做的事：",
+        "enterTaskDetails": "填写任务详情",
+        "whatNeedsToBeDone": "– 需要做什么、由谁做、何时做。",
+        "attachAnAsset": "关联资产",
+        "chooseTheEquipment": "– 选择此工作订单对应的设备。",
+        "assignAnOrderOwner": "指定工作订单负责人",
+        "chooseWhosResponsible": "– 选择此工作订单的负责人。",
+        "createWorkOrder": "创建工作订单",
+        "workOrderStatuses": "工作订单状态",
+        "workOrderTypes": "工作订单类型",
+        "workOrderFaults": "工作订单故障",
+        "workOrderResolutions": "工作订单解决方案",
+        "workOrderType": "工作订单类型",
+        "workOrderFault": "工作订单故障",
+        "likePrefix": "– 例如",
+        "matchFoundFor": "已找到匹配",
+        "matchNotDetected": "未自动检测到匹配",
+        "fieldLower": "字段",
+        "rowsHaveValue": "的行在此字段中有值",
+        "letsSetUpYourFirst": "来设置你的第一个",
+        "enterItManuallyOrImport": "。你可以手动输入，或导入列表以便更快开始。"
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "只能上传 CSV 文件",
@@ -34807,7 +35017,15 @@
         "wed": "三",
         "thu": "四",
         "fri": "五",
-        "sat": "六"
+        "sat": "六",
+        "previousMonth": "上个月",
+        "nextMonth": "下个月",
+        "statusLegend": "状态图例",
+        "noData": "暂无数据",
+        "emptyData": "暂无数据",
+        "approveThisJmp": "确定要批准此 JMP 吗",
+        "rejectThisJmp": "确定要拒绝此 JMP 吗",
+        "backToChubbDashboard": "返回 Chubb 仪表板"
       }
     }
   },
