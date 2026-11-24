@@ -17633,7 +17633,54 @@
       "wazeIsNotInstalled": "Waze n’est pas installé",
       "googleMapsNotInstalled": "Google Maps n’est pas installé",
       "noRecordsAvailableTitle": "Aucun enregistrement disponible",
-      "needHelpGetInTouch": "Nous voulons que vous soyez opérationnel au plus vite. Contactez-nous, nous sommes là pour aider."
+      "needHelpGetInTouch": "Nous voulons que vous soyez opérationnel au plus vite. Contactez-nous, nous sommes là pour aider.",
+      "timeAndDate": "Heure et date",
+      "estate": "Domaine",
+      "dateTime": "Date et heure",
+      "outurnCode": "Code Outurn",
+      "runningNo": "N° courant",
+      "dateAdded": "Date d'ajout",
+      "noOfAssets": "Nombre d'actifs",
+      "machine": "Machine",
+      "attendanceNo": "N° de présence",
+      "noOfProducts": "N° de produits",
+      "overtimeNo": "N° d'heures supplémentaires",
+      "otHours": "Heures supplémentaires",
+      "defaultPrimaryMachine": "Machine principale par défaut",
+      "productivityRunningNo": "N° courant de productivité",
+      "outturnCode": "Code de rendement",
+      "visitNo": "N° de visite",
+      "visitTimeAndDate": "Heure et date de la visite",
+      "id": "ID",
+      "ladang": "Ladang",
+      "openTasks": "Tâches ouvertes",
+      "closedTasks": "Tâches fermées",
+      "pendingTasks": "Tâches en attente",
+      "incompleteTasks": "Tâches incomplètes",
+      "completedTasks": "Tâches terminées",
+      "jobOrderId": "ID d'ordre de travail",
+      "scheduledMaintenanceId": "ID de maintenance planifiée",
+      "agencyAsset": "Actif de l'agence",
+      "overTimeHours": "Heures supplémentaires",
+      "scheduledTaskNumber": "Numéro de tâche planifiée",
+      "scheduledTaskName": "Nom de la tâche planifiée",
+      "autoGeneration": "Génération automatique",
+      "priceBookNumber": "Numéro de livret de prix",
+      "requisitionType": "Type de réquisition",
+      "consignmentType": "Type de consignation",
+      "dueTime": "Heure d'échéance",
+      "slaPackages": "Forfait(s) SLA",
+      "ticketNo": "N° de ticket",
+      "customerReferenceId": "ID de référence client",
+      "leaveNo": "N° de congé",
+      "fromDate": "Date de début",
+      "toDate": "Date de fin",
+      "primaryNo": "N° principal",
+      "secondaryNo": "N° secondaire",
+      "typeOfSecondaryWork": "Type de travail secondaire",
+      "nameOfWork": "Nom du travail",
+      "machineUsed": "Machine utilisée",
+      "evitNo": "N° EVIT"
     },
     "currency": {
       "australianDollar": "EUR",
@@ -32888,8 +32935,8 @@
     "setupVisible": false,
     "label": {
       "original": "Leave",
-      "singular": "Partir",
-      "plural": "Feuilles",
+      "singular": "Congé",
+      "plural": "Congés",
       "setupEdit": true,
       "setupVisible": true
     },
@@ -32919,14 +32966,14 @@
       "sec3": {
         "original": "My Leaves",
         "singular": "Mon congé",
-        "plural": "Mes feuilles",
+        "plural": "Mes congés",
         "setupEdit": true,
         "setupVisible": true
       },
       "sec4": {
         "original": "My Staff Leaves",
-        "singular": "Mon personnel part",
-        "plural": "Mon personnel part",
+        "singular": "Congé de mon personnel",
+        "plural": "Congés de mon personnel",
         "setupEdit": true,
         "setupVisible": true
       },
@@ -32946,7 +32993,7 @@
       },
       "sec7": {
         "original": "Leave Details",
-        "singular": "Laisser les détails",
+        "singular": "Détails du congé",
         "plural": "",
         "setupEdit": true,
         "setupVisible": true
@@ -32970,7 +33017,7 @@
       },
       "leaveDateRange": {
         "original": "Leave Date Range",
-        "singular": "Plage de dates de départ",
+        "singular": "Plage de dates de congé",
         "plural": "",
         "setupEdit": true,
         "setupVisible": true
@@ -33047,21 +33094,21 @@
       },
       "leaveOutturnCode": {
         "original": "Leave Outturn Code",
-        "singular": "Laisser le code de résultat",
-        "plural": "Laisser le code de résultat",
+        "singular": "Code de résultat de congé",
+        "plural": "Code de résultat de congé",
         "setupEdit": true,
         "setupVisible": true
       },
       "leaveNo": {
         "original": "Leave No.",
-        "singular": "Laisser Non.",
-        "plural": "Laisser Non.",
+        "singular": "N° de congé",
+        "plural": "N° de congé",
         "setupEdit": true,
         "setupVisible": true
       }
     },
     "validationBE": {
-      "userLeaveUserNotFound": "Utilisateur Quitter Utilisateur introuvable",
+      "userLeaveUserNotFound": "Utilisateur du congé introuvable",
       "userLeaveIdExists": "Un nouveau congé d'utilisateur ne peut pas déjà avoir un identifiant",
       "userLeaveCannotBeDeleted": "Le congé de l'utilisateur ne peut pas être supprimé",
       "userLeaveNotFound": "Congé d'utilisateur introuvable",
@@ -33083,7 +33130,7 @@
       "confirmLeaveAction": "Êtes-vous sûr de vouloir accepter ce congé ?",
       "confirmLeaveRejectAction": "Êtes-vous sûr de vouloir refuser ce congé ?",
       "viewLeave": "Afficher les congés",
-      "leaveApprovedSuccessfully": "Laisser approuvé avec succès",
+      "leaveApprovedSuccessfully": "Congé approuvé avec succès",
       "leaveRejectedSuccessfully": "Congé rejeté avec succès",
       "editLeave": "Modifier le congé",
       "optional": "Facultatif",
@@ -34693,7 +34740,8 @@
         "addYourFirst": "Ajoutez votre premier",
         "issuesGettingStarted": "Nous voulons que vous soyez opérationnel le plus vite possible. Si vous rencontrez des difficultés pour commencer, contactez-nous. Nous sommes toujours prêts à vous aider.",
         "excitedToHaveYouOnBoard": "Nous sommes ravis de vous accueillir. Avant de commencer, prenez une minute pour regarder cette courte vidéo d’introduction. Elle vous donnera un aperçu rapide de ce que FieldEx peut faire pour vous.",
-        "readyToPutFieldexToWork": "Prêt à mettre FieldEx au travail ? Cliquez sur le bouton ci-dessous pour commencer à configurer votre espace de travail."
+        "readyToPutFieldexToWork": "Prêt à mettre FieldEx au travail ? Cliquez sur le bouton ci-dessous pour commencer à configurer votre espace de travail.",
+        "areYouSureDoNotShowThisAgain": "Êtes-vous sûr de ne plus vouloir afficher ceci ?"
       },
       "validationFE": {
         "onlyCsvFilesAllowed": "Seuls les fichiers CSV peuvent être téléchargés",
