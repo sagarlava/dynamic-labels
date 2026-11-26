@@ -10807,6 +10807,13 @@
         "plural": "内部备注",
         "setupEdit": true,
         "setupVisible": true
+      },
+      "publicNotes": {
+        "original": "Public Notes",
+        "singular": "公开备注",
+        "plural": "公开备注",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {

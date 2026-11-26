@@ -10799,6 +10799,13 @@
         "plural": "உள் குறிப்புகள்",
         "setupEdit": true,
         "setupVisible": true
+      },
+      "publicNotes": {
+        "original": "Public Notes",
+        "singular": "பொது குறிப்புகள்",
+        "plural": "பொது குறிப்புகள்",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {

@@ -10799,6 +10799,13 @@
         "plural": "Notes internes",
         "setupEdit": true,
         "setupVisible": true
+      },
+      "publicNotes": {
+        "original": "Public Notes",
+        "singular": "Notes publiques",
+        "plural": "Notes publiques",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {

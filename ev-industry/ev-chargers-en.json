@@ -10515,6 +10515,13 @@
         "plural": "Internal Notes",
         "setupEdit": true,
         "setupVisible": true
+      },
+      "publicNotes": {
+        "original": "Public Notes",
+        "singular": "Public Notes",
+        "plural": "Public Notes",
+        "setupEdit": true,
+        "setupVisible": true
       }
     },
     "validationFE": {
