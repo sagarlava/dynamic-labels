@@ -32439,6 +32439,8 @@
       "passwordMustMatch": "La contraseña debe coincidir"
     },
     "validationBE": {
+      "firstNameEmoji": "No se permiten emojis en el nombre",
+      "lastNameEmoji": "No se permiten emojis en el apellido",
       "profileNameExists": "El nombre del perfil ya existe",
       "profileNotFound": "Perfil no encontrado",
       "userRoleNotFound": "Rol de usuario no encontrado",
@@ -33345,6 +33347,8 @@
       "downloadApp": "Para obtener la mayor cantidad de funciones y funcionalidades de FieldEx sobre la marcha, descargue nuestra aplicación móvil."
     },
     "validationBE": {
+      "firstNameEmoji": "No se permiten emojis en el nombre",
+      "lastNameEmoji": "No se permiten emojis en el apellido",
       "invalidCredentials": "Por favor, proporcione credenciales correctas e intente nuevamente.",
       "subscriptionExpired": "Su suscripción ha expirado, comuníquese con su administrador.",
       "userNotActive": "El usuario no fue activado.",
