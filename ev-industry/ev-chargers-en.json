@@ -30598,6 +30598,8 @@
       "passwordMustMatch": "Password must match"
     },
     "validationBE": {
+      "firstNameEmoji": "Emoji not allowed in first name",
+      "lastNameEmoji": "Emoji not allowed in last name",
       "profileNameExists": "Profile name already exist",
       "profileNotFound": "Profile not found",
       "userRoleNotFound": "User Role not found",

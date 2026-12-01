@@ -32440,6 +32440,8 @@
       "passwordMustMatch": "Le mot de passe doit correspondre"
     },
     "validationBE": {
+      "firstNameEmoji": "Les émojis ne sont pas autorisés dans le prénom",
+      "lastNameEmoji": "Les émojis ne sont pas autorisés dans le nom de famille",
       "profileNameExists": "Le nom du profil existe déjà",
       "profileNotFound": "Profil introuvable",
       "userRoleNotFound": "Rôle utilisateur introuvable",
@@ -33346,6 +33348,8 @@
       "downloadApp": "Pour bénéficier de la plupart des fonctionnalités de FieldEx en déplacement, veuillez télécharger notre application mobile."
     },
     "validationBE": {
+      "firstNameEmoji": "Les émojis ne sont pas autorisés dans le prénom",
+      "lastNameEmoji": "Les émojis ne sont pas autorisés dans le nom de famille",
       "invalidCredentials": "Veuillez fournir les informations d'identification correctes et réessayer",
       "subscriptionExpired": "Votre abonnement a expiré, veuillez contacter votre administrateur.",
       "userNotActive": "L'utilisateur n'a pas été activé",

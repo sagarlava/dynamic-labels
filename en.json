@@ -32216,6 +32216,8 @@
       "passwordMustMatch": "Password must match"
     },
     "validationBE": {
+      "firstNameEmoji": "Emoji not allowed in first name",
+      "lastNameEmoji": "Emoji not allowed in last name",
       "profileNameExists": "Profile name already exist",
       "profileNotFound": "Profile not found",
       "userRoleNotFound": "User Role not found",
@@ -33122,6 +33124,8 @@
       "downloadApp": "For the most features and functionality of FieldEx on the go, please download our mobile app."
     },
     "validationBE": {
+      "firstNameEmoji": "Emoji not allowed in first name",
+      "lastNameEmoji": "Emoji not allowed in last name",
       "invalidCredentials": "Please provide correct credentials and try again",
       "subscriptionExpired": "Your subscription has expired, please contact your admin.",
       "userNotActive": "User was not activated",

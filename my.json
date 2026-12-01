@@ -32440,6 +32440,8 @@
       "passwordMustMatch": "Kata laluan mesti sepadan"
     },
     "validationBE": {
+      "firstNameEmoji": "Emoji tidak dibenarkan dalam nama pertama",
+      "lastNameEmoji": "Emoji tidak dibenarkan dalam nama akhir",
       "profileNameExists": "Nama profil sudah wujud",
       "profileNotFound": "Profil tidak dijumpai",
       "userRoleNotFound": "Peranan Pengguna tidak dijumpai",
@@ -33346,6 +33348,8 @@
       "downloadApp": "Untuk ciri dan fungsi FieldEx yang paling banyak semasa dalam perjalanan, sila muat turun aplikasi mudah alih kami."
     },
     "validationBE": {
+      "firstNameEmoji": "Emoji tidak dibenarkan dalam nama pertama",
+      "lastNameEmoji": "Emoji tidak dibenarkan dalam nama akhir",
       "invalidCredentials": "Sila berikan kelayakan yang betul dan cuba lagi",
       "subscriptionExpired": "Langganan anda telah tamat tempoh, sila hubungi pentadbir anda.",
       "userNotActive": "Pengguna tidak diaktifkan",
