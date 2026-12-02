@@ -32440,6 +32440,7 @@
       "passwordMustMatch": "Kata laluan mesti sepadan"
     },
     "validationBE": {
+      "atLeastOneAdminRequired": "Sekurang-kurangnya seorang pengguna dengan akses Admin mesti sentiasa wujud",
       "firstNameEmoji": "Emoji tidak dibenarkan dalam nama pertama",
       "lastNameEmoji": "Emoji tidak dibenarkan dalam nama akhir",
       "profileNameExists": "Nama profil sudah wujud",

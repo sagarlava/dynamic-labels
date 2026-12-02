@@ -32448,6 +32448,7 @@
       "passwordMustMatch": "密码必须匹配"
     },
     "validationBE": {
+      "atLeastOneAdminRequired": "必须始终至少有一名拥有管理员权限的用户",
       "firstNameEmoji": "名字中不允许使用表情符号",
       "lastNameEmoji": "姓氏中不允许使用表情符号",
       "profileNameExists": "配置文件名称已存在",

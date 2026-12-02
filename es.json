@@ -32439,6 +32439,7 @@
       "passwordMustMatch": "La contraseña debe coincidir"
     },
     "validationBE": {
+      "atLeastOneAdminRequired": "Debe existir en todo momento al menos un usuario con acceso de administrador",
       "firstNameEmoji": "No se permiten emojis en el nombre",
       "lastNameEmoji": "No se permiten emojis en el apellido",
       "profileNameExists": "El nombre del perfil ya existe",

@@ -32216,6 +32216,7 @@
       "passwordMustMatch": "Password must match"
     },
     "validationBE": {
+      "atLeastOneAdminRequired": "At least one user with Admin access must exist at all times",
       "firstNameEmoji": "Emoji not allowed in first name",
       "lastNameEmoji": "Emoji not allowed in last name",
       "profileNameExists": "Profile name already exist",

@@ -32440,6 +32440,7 @@
       "passwordMustMatch": "Passwort muss übereinstimmen"
     },
     "validationBE": {
+      "atLeastOneAdminRequired": "Es muss jederzeit mindestens ein Benutzer mit Administratorzugriff vorhanden sein",
       "firstNameEmoji": "Emojis sind im Vornamen nicht erlaubt",
       "lastNameEmoji": "Emojis sind im Nachnamen nicht erlaubt",
       "profileNameExists": "Profilname existiert bereits",
