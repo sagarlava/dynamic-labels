@@ -19481,7 +19481,7 @@
         "messages": {
           "highestLevelInTheOrganization": "N/A - Dies ist die höchste Hierarchie in der Organisation",
           "searchUsers": "Benutzer suchen",
-          "cannotAssignUserToNoHierarchy": "Kann einen Benutzer nicht von keiner Hierarchie abmelden, aber Sie können den Benutzer einer anderen Hierarchie zuweisen"
+          "cannotAssignUserToNoHierarchy": "Jeder Benutzer muss einer Hierarchie angehören. Um jemanden von hier zu entfernen, verschieben Sie ihn in eine andere Hierarchie."
         }
       },
       "skills": {

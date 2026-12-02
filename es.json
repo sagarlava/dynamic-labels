@@ -19480,7 +19480,7 @@
         "messages": {
           "highestLevelInTheOrganization": "N/A - Este es el nivel más alto en la organización",
           "searchUsers": "Buscar usuario",
-          "cannotAssignUserToNoHierarchy": "No se puede desasignar un usuario de ninguna jerarquía, pero puede asignar al usuario a otra jerarquía"
+          "cannotAssignUserToNoHierarchy": "Cada usuario debe pertenecer a una jerarquía. Para quitar a alguien de aquí, muévalo a otra jerarquía."
         }
       },
       "skills": {
