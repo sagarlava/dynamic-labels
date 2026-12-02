@@ -19481,7 +19481,7 @@
         "messages": {
           "highestLevelInTheOrganization": "N/A - Ini adalah hierarki tertinggi dalam organisasi",
           "searchUsers": "Cari Pengguna",
-          "cannotAssignUserToNoHierarchy": "Tidak boleh menyahuntukkan pengguna kepada tiada hierarki, tetapi anda boleh menetapkan pengguna kepada hierarki lain"
+          "cannotAssignUserToNoHierarchy": "Setiap pengguna mesti tergolong dalam satu hierarki. Untuk mengeluarkan seseorang dari sini, pindahkan mereka ke hierarki lain."
         }
       },
       "skills": {

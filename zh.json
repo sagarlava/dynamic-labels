@@ -19489,7 +19489,7 @@
         "messages": {
           "highestLevelInTheOrganization": "N/A - 这是组织中的最高层级",
           "searchUsers": "搜索用户",
-          "cannotAssignUserToNoHierarchy": "不能将用户分配到没有层次结构，但您可以将用户分配到另一个层次结构"
+          "cannotAssignUserToNoHierarchy": "每个用户都必须属于某个层次结构。若要将某人从此处移除，请将其移至另一个层次结构。"
         }
       },
       "skills": {

@@ -19481,7 +19481,7 @@
         "messages": {
           "highestLevelInTheOrganization": "N/A – Il s’agit de la plus haute hiérarchie de l’organisation",
           "searchUsers": "Rechercher un utilisateur",
-          "cannotAssignUserToNoHierarchy": "Impossible de désaffecter un utilisateur à aucune hiérarchie, mais vous pouvez affecter l'utilisateur à une autre hiérarchie"
+          "cannotAssignUserToNoHierarchy": "Chaque utilisateur doit appartenir à une hiérarchie. Pour retirer quelqu'un d'ici, déplacez-le vers une autre hiérarchie."
         }
       },
       "skills": {
