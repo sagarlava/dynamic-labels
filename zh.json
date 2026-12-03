@@ -12355,6 +12355,8 @@
       "pleaseSelectBinTransferType": "请选择仓位转移类型",
       "pleaseSelectToTransJoType": "请选择要转移的工作订单类型",
       "pleaseSelectToTransfer": "请选择要转移到的目标。",
+      "pleaseSelectToBin": "请选择{{field}}（{{type}}）",
+      "pleaseSelectFromBin": "请选择{{field}}（{{type}}）",
       "pleaseSelectAtLeastOneTransItem": "请至少选择一个转移项目。",
       "binTransfer": "仓位转移",
       "transferQtyIsGreaterThanAvailableQuantityFor": "转移数量大于可用数量的一个或多个转移。",

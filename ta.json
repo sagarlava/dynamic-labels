@@ -12348,6 +12348,8 @@
       "pleaseSelectBinTransferType": "பின் பரிமாற்ற வகையைத் தேர்ந்தெடுக்கவும்",
       "pleaseSelectToTransJoType": "பணியிட ஆர்டர் வகையைத் தேர்ந்தெடுக்கவும்",
       "pleaseSelectToTransfer": "மாற்றுவதற்கு தேர்ந்தெடுக்கவும்.",
+      "pleaseSelectToBin": "{{field}} ({{type}}) ஐத் தேர்ந்தெடுக்கவும்",
+      "pleaseSelectFromBin": "{{field}} ({{type}}) ஐத் தேர்ந்தெடுக்கவும்",
       "pleaseSelectAtLeastOneTransItem": "குறைந்தபட்சம் ஒரு பரிமாற்ற உருப்படியைத் தேர்ந்தெடுக்கவும்.",
       "binTransfer": "தொட்டி பரிமாற்றம்",
       "transferQtyIsGreaterThanAvailableQuantityFor": "ஒன்று அல்லது அதற்கு மேற்பட்ட பரிமாற்றத்திற்கு கிடைக்கும் அளவை விட பரிமாற்ற அளவு அதிகமாக உள்ளது.",

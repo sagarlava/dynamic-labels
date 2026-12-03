@@ -9565,6 +9565,8 @@
       "pleaseSelectBinTransferType": "Please select to  bin transfer type",
       "pleaseSelectToTransJoType": "Please select to transfer job order type",
       "pleaseSelectToTransfer": "Please select to transfer.",
+      "pleaseSelectToBin": "Please select a {{field}} ({{type}})",
+      "pleaseSelectFromBin": "Please select a {{field}} ({{type}})",
       "pleaseSelectAtLeastOneTransItem": "Please select at least one transfer item.",
       "binTransfer": "Bin Transfer",
       "transferQtyIsGreaterThanAvailableQuantityFor": "Transfer quantity is greater than available quantity for one or more transfer.",

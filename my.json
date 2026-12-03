@@ -12347,6 +12347,8 @@
       "pleaseSelectBinTransferType": "Sila pilih jenis pemindahan bin",
       "pleaseSelectToTransJoType": "Sila pilih untuk memindahkan jenis pesanan kerja",
       "pleaseSelectToTransfer": "Sila pilih untuk dipindahkan.",
+      "pleaseSelectToBin": "Sila pilih {{field}} ({{type}})",
+      "pleaseSelectFromBin": "Sila pilih {{field}} ({{type}})",
       "pleaseSelectAtLeastOneTransItem": "Sila pilih sekurang-kurangnya satu item pemindahan.",
       "binTransfer": "Pemindahan Bin",
       "transferQtyIsGreaterThanAvailableQuantityFor": "Kuantiti pemindahan lebih besar daripada kuantiti yang tersedia untuk satu atau lebih pemindahan.",

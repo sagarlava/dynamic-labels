@@ -12347,6 +12347,8 @@
       "pleaseSelectBinTransferType": "Veuillez sélectionner le type de transfert de bac",
       "pleaseSelectToTransJoType": "Veuillez sélectionner pour transférer le type de commande de travail",
       "pleaseSelectToTransfer": "Veuillez sélectionner pour transférer.",
+      "pleaseSelectToBin": "Veuillez sélectionner {{field}} ({{type}})",
+      "pleaseSelectFromBin": "Veuillez sélectionner {{field}} ({{type}})",
       "pleaseSelectAtLeastOneTransItem": "Veuillez sélectionner au moins un élément de transfert.",
       "binTransfer": "Transfert de bac",
       "transferQtyIsGreaterThanAvailableQuantityFor": "La quantité transférée est supérieure à la quantité disponible pour un ou plusieurs transferts.",

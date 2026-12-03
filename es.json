@@ -12348,6 +12348,8 @@
       "pleaseSelectBinTransferType": "Por favor selecciona el tipo de transferencia de contenedor",
       "pleaseSelectToTransJoType": "Por favor selecciona el tipo de orden de trabajo para transferir",
       "pleaseSelectToTransfer": "Por favor selecciona para transferir.",
+      "pleaseSelectToBin": "Por favor, selecciona {{field}} ({{type}})",
+      "pleaseSelectFromBin": "Por favor, selecciona {{field}} ({{type}})",
       "pleaseSelectAtLeastOneTransItem": "Por favor selecciona al menos un ítem de transferencia.",
       "binTransfer": "Transferencia de Contenedor",
       "transferQtyIsGreaterThanAvailableQuantityFor": "La cantidad de transferencia es mayor que la cantidad disponible para una o más transferencias.",

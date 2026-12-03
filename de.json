@@ -12347,6 +12347,8 @@
       "pleaseSelectBinTransferType": "Bitte wählen Sie den Typ der Lagerübertragung aus",
       "pleaseSelectToTransJoType": "Bitte wählen Sie den Typ des Übertragungsauftrags aus",
       "pleaseSelectToTransfer": "Bitte wählen Sie aus, was übertragen werden soll.",
+      "pleaseSelectToBin": "Bitte {{field}} ({{type}}) auswählen",
+      "pleaseSelectFromBin": "Bitte {{field}} ({{type}}) auswählen",
       "pleaseSelectAtLeastOneTransItem": "Bitte wählen Sie mindestens ein Übertragungselement aus.",
       "binTransfer": "Lagerübertragung",
       "transferQtyIsGreaterThanAvailableQuantityFor": "Übertragungsmenge ist größer als die verfügbare Menge für eine oder mehrere Übertragungen.",
